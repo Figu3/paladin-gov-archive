@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PURe RFP : Creation and election of an Incentive Allocation Committee — Paladin Governance</title>
+<meta name="description" content="Summary : Hand off incentive management to a community multisig of 2 elected members and one core team representative. Context : After introducing LM and adjusting it has become ob">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/research/13/">Research</a>
+      
+    </div>
+    <h1>PURe RFP : Creation and election of an Incentive Allocation Committee</h1>
+    <p class="tmeta mono">
+      12 January 2022 &middot;
+      8 posts &middot;
+      769 views &middot;
+      6 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2022-01-12T22:49:00.525Z">12 Jan 2022</time>
+      <span class="likes" title="5 likes">&hearts; 5</span>
+    </div>
+  </div>
+  <div class="cooked"><p><em>Summary : Hand off incentive management to a community multisig of 2 elected members and one core team representative.</em></p>
+<p><strong>Context :</strong><br>
+<a href="../../../t/pgm-3-liquidity-mining-adjustment-1-and-optimistic-governance-formerly-pgp-3/126/#post-6">After introducing LM and adjusting it has become obvious that we had to accelerate the decentralization of the control over the DAO</a>. As such, we recommend the creation of a committee that will manage the allocation of incentives (after the budget has been validated by the DAO).</p>
+<p><strong>Rationale :</strong><br>
+Controlling allocation is a huge factor of success for a protocol, and one of the main centers of costs of a DAO. By relinquishing control over this key part of development, the core team hopes to empower the community and let them participate more heavily in the operations of the protocol.</p>
+<p><strong>Means :</strong><br>
+Create a new PaladinController Implementation exclusively for LM allocation.</p>
+<p><strong>Sustainability :</strong><br>
+This proposal is not only valid for the ongoing campaign but also for the ones coming afterwards. Furthermore, the committee’s responsibility will increase as incentives will extend to other options as the protocol grows.</p>
+<p>Thoughts ? Once we have found a suitable solution we will move on pushing it out after we’re sure it doesn’t compromise the current operations of the protocol</p></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c258fd8c5b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">source3v17</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2022-01-12T23:21:22.644Z">12 Jan 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>How will you judge trustability? How will you ‘vet’ these community members? I’m all ears.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/43d7d6730d-119_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Will</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2022-01-13T19:17:34.481Z">13 Jan 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I support this proposal.</p>
+<p>Further decentralizing the protocol and empowering the community are wins.</p>
+<p>What will the election process look like? Also - what is the threshold on the multisig?</p>
+<p><span class="mention" title="source3v17">@source3v17</span> once we know the multisig threshold I can try to answer your question.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/a8065072bc-34_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">jakelynch</span><span class="realname">Jake Lynch</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2022-01-14T02:08:39.459Z">14 Jan 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Your concern is valid here. The best way to approach this is to limit powers without handcuffing the committee (which would make it meaningless). I suggest that we have some <em>max allocation</em>, which the community is comfortable with over some period (I recommend weekly or monthly). We then enumerate all the areas we would like rewards to be directed to (e.g. aave, stkaave, idle, comp, uni pool, etc.) and the committee is responsible for allocating the <em>max allocation</em> among those pools.</p>
+<p>For example:<br>
+<strong>Note: numbers are just hypothetical</strong></p>
+<h3><a name="p-279-community-driven-parameters-1" class="anchor" href="#p-279-community-driven-parameters-1"></a>Community Driven Parameters</h3>
+<p>Max Allocation: 100k PAL / month</p>
+<hr>
+<h3><a name="p-279-committee-driven-parameters-2" class="anchor" href="#p-279-committee-driven-parameters-2"></a>Committee Driven Parameters</h3>
+<p>Aave: 20%<br>
+stkAave: 10%<br>
+Comp: 10%<br>
+Uni: 10%<br>
+Idle: 10%<br>
+Unallocated: 50%</p>
+<hr>
+<p>This will make the committee’s job more straight forward and mitigate the risk to the community while avoiding handcuffing them. If the committee wants to change the max rewards, the can ask the community and provide justification. There should also be a financial incentive to be a committee member, although I expect it would not be a full time job - so either we consider adding responsibilities or we make it a modest monthly pay.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/a68b3b4b69-84_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">stiegler</span><span class="realname">Kschonscho</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2022-01-14T20:48:23.681Z">14 Jan 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><ol>
+<li>
+<p>I also support this proposal - moving in the right direction (further decentralization)</p>
+</li>
+<li>
+<p>I like the approach of <span class="mention" title="jakelynch">@jakelynch</span> regarding the limit of power and probably we would also need to have some incentives for the committee. Additionally, there could always be the possibility to do an “emergency vote” by the community.</p>
+</li>
+<li>
+<p><span class="mention" title="figue">@Figue</span>: How did you come up with the # of committee members?</p>
+</li>
+<li>
+<p>Adding on the election/running process:<br>
+How long should be members part of the committee (e.g. do we want to have a rotation after a certain period of time?)<br>
+How should a replacement process be ( e.g. if a member voluntarily wants to leave the DAO)?</p>
+</li>
+</ol></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2022-01-15T15:20:47.937Z">15 Jan 2022</time>
+      <span class="likes" title="5 likes">&hearts; 5</span>
+    </div>
+  </div>
+  <div class="cooked"><p>My general thought is that we should avoid creating over administration, let’s not recreate TradFI.</p>
+<p>Of course, committee member would receive PAL payment since their job will be to create a bi-weekly proposal of incentive balancing. I think 3 members would be the right amount, enough to be operationally active. Every proposal would be ran through optimistic governance and it would be possible to run a veto vote to replace committee members at any moment. (this is my personal view of how it would work)</p>
+<p>Right now this committee is talked of for the remaining 2 months of the LM campaign. There is no more incentives currently planned, it will be up to governance to decide if more are needed, imo, no need to over distribute if we reach our goals.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/d09bb6be3f-42_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">philh</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2022-01-16T18:25:08.367Z">16 Jan 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I support the general idea, all good!</p>
+<p>Regarding veto vs. max allocation, it’s one or the other I guess. I tend to favor veto since it reduces friction (having to vote on a max value, possibly change it over time). However, if “bi-weekly” means twice a week and not every other week, the veto safety mechanism might be tricky (friction is back for the core team or whoever has veto power). Plus if you need to adjust this setting twice a week, the veto window may slow down things too much.</p>
+<p>One last thought:</p>
+<blockquote>
+<p>Of course, committee members would receive PAL payment since their job will be to create a bi-weekly proposal of incentive balancing</p>
+</blockquote>
+<p>Why would they submit a proposal, if optimistic governance is being used? It would be easier to have them triggering a multisig tx, using for instance Gnosis Zodiac modules for veto or max spending.</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/a8065072bc-34_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">jakelynch</span><span class="realname">Jake Lynch</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2022-01-16T19:01:08.675Z">16 Jan 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Think it’s safe to assume biweekly = every other week in this context.</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/gas-refund-for-warden-depositor/130/"><span class="pn-l">Previous</span>Gas refund for Warden depositor</a><a class="pn next" href="../../../t/pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4/136/"><span class="pn-l">Next</span>PGM-4 : Allocate PAL rewards for palStkAave on APWine (Formerly PGP-4)</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-30: Treasury Management #4 — Paladin Governance</title>
+<meta name="description" content="Summary: Update the treasury management of non strategic holdings Context: Quest &amp;amp; Warden protocols are generating fees, which were initially accumulated. As explained in PEP-1">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-approved/28/">PGM - Approved</a>
+      <span class="code mono">PGM-30</span>
+    </div>
+    <h1>PGM-30: Treasury Management #4</h1>
+    <p class="tmeta mono">
+      09 March 2023 &middot;
+      29 posts &middot;
+      1104 views &middot;
+      8 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-03-09T09:24:06.308Z">09 Mar 2023</time>
+      <span class="likes" title="5 likes">&hearts; 5</span>
+    </div>
+  </div>
+  <div class="cooked"><p><strong>Summary:</strong> Update the treasury management of non strategic holdings</p>
+<p><strong>Context:</strong> Quest &amp; Warden protocols are generating fees, which were initially accumulated.</p>
+<p>As explained in <a href="../../../t/pep-01-refinancing-the-angle-loan/377/#post-10">PEP-1 Recap</a>, most of the non-strategic assets held by the DAO were sold for USDC to complete the loan repayment to Angle &amp; secure most of the interest cost.</p>
+<p>However, the DAO has to pay back 320,000 USDC after 1 year, meaning that a maximum of 324,000 USDC are still missing.</p>
+<p><strong>Rationale:</strong><br>
+This post will present a treasury overview and discuss the following topics:</p>
+<ul>
+<li>Transfer of assets to the corresponding multisigs</li>
+<li>Allocation of the remaining non-strategic assets holdings</li>
+<li>USDC accumulation to reduce the debt exposure over time.</li>
+</ul>
+<p><em><strong>Treasury Overview (update March 8th):</strong></em></p>
+<p><strong>Community Multisig:</strong><br>
+<img src="../../../assets/d396ff322b-288fe68884b9f6e6618cd58485199dfeae17fd63.png" alt="" data-base62-sha1="5MPp3YPl9eKyx9fEmRv2IHAYuAP" width="595" height="316" role="presentation"><br>
+<img src="../../../assets/64d51f7b44-186153ba368e34938f4427147c92aeed221c29e6.png" alt="" data-base62-sha1="3tFYR68LEafdKd1RzE0yzqUSkCi" width="595" height="238" role="presentation"></p>
+<p><strong>Locked Tokens Multisig (aka Warlord Mainnet Multisig):</strong><br>
+<img src="../../../assets/912595608a-c7cb7e03f638ad6bacab347cfde126a06bc2d9bf.png" alt="" data-base62-sha1="svsZNvp8REawgSjk9Fuc9gMHS8f" width="583" height="403" role="presentation"><br>
+<strong>Collateral Multisig:</strong></p>
+<p><img src="../../../assets/f72fcf7400-1737f504114547b032e13b58e583cada8c704632.png" alt="" data-base62-sha1="3joRTK1z0A1FcRmuXiFkpPKWhkC" width="582" height="275" role="presentation"><br>
+<strong>Locked Tokens Polygon Multisig (aka Warlord Polygon Multisig)</strong><br>
+<img src="../../../assets/2df24a48fc-793b7c36fb6048fa3f3c8a64eb26613b67846817.png" alt="" data-base62-sha1="hitdFfgJmk2VzOny6SjrwLJ5i2b" width="582" height="67" role="presentation"><br>
+<strong>Quest Fees Collector contract:</strong></p>
+<p><img src="../../../assets/4292673496-dd4e5b8bbbc0fe5ab6599b11128f18b364c95d0b.png" alt="" data-base62-sha1="vzLoSO7rT6Ud16MDUDUOsyB4OhR" width="594" height="277" role="presentation"></p>
+<p><strong>I) Transfer assets to the corresponding multisigs:</strong></p>
+<p><strong>Warlord Mainnet Multisig:</strong></p>
+<ul>
+<li>Swap cvxCRV for st-yCRV</li>
+<li>Swap CLEV + cvxFXS + bb-a-USD to USDC</li>
+<li>Send PAL &amp; USDC to Community Multisig</li>
+</ul>
+<p>The CVX &amp; AURA strategies updates related to Warlord release will be discussed in the next PGM.</p>
+<p><strong>Collateral Multisig:</strong></p>
+<ul>
+<li>Reminder to swap sdCRV to st-yCRV</li>
+<li>Swap CRV to st-yCRV (increasing the Health Factor of the position)</li>
+<li>Send CVX to Warlord Mainnet Multisig</li>
+</ul>
+<p><strong>Community Multisig:</strong></p>
+<ul>
+<li>Send CRV &amp; APW to the Warlord Mainnet Multisig</li>
+<li>Keep MIMO &amp; SAFE for now (low balance &amp; not transferable)</li>
+<li>Consider how to allocate the remaining assets (D2D from swap &amp; USDC - see II)</li>
+</ul>
+<p>As voted on <a href="../../../t/pgm-23-treasury-management-2-formerly-pgp-23/327/">PGM-23</a>, all strategic assets farmed with the POL are transferred to the Warlord Mainnet Multisig every end of month, at the same time as the yield claimed on all strategies.</p>
+<p><strong>II) Allocation of the remaining non-strategic assets holdings:</strong></p>
+<p>The community multisig holds 44,150 USDC (11 months of loan interests) + 73,200 D2D from token swap with Prime DAO (+80$ of MIMO + SAFE airdrop). .</p>
+<p><em>D2D:</em> Prime DAO deployed a pool on Balancer V2: B-80D2D-20USDC and is creating vote incentives to improve the base yield. The current yield on Aura for this pool is ~ 110% APR.</p>
+<p>Considering the D2D holdings value (1900$), it would only require 478 USDC as equivalent.<br>
+This additional strategy would allow to increase the strategic assets accumulation by 200$/month.</p>
+<p><img src="../../../assets/48c128a8c2-a46ccbf05c3a893bc77ea9ba11d0da08da6999c6.png" alt="" data-base62-sha1="nszoQX1yo5l1SOYsrh6ZxUHvtR4" width="360" height="235" role="presentation"><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/e7648cc8cb-e818212813032b2a8c8c25407610d152022f2987.png" data-download-href="../../../assets/48a99689c8-x7ctacTxyAjMcjzRtebd2GUK0nB.png" title="" rel="noopener nofollow ugc"><img src="../../../assets/e88f76ea6d-e818212813032b2a8c8c25407610d152022f2987_2_602x32.png" alt="" data-base62-sha1="x7ctacTxyAjMcjzRtebd2GUK0nB" width="602" height="32" role="presentation" srcset="../../../assets/e88f76ea6d-e818212813032b2a8c8c25407610d152022f2987_2_602x32.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/e818212813032b2a8c8c25407610d152022f2987_2_903x48.png 1.5x, ../../../assets/e7648cc8cb-e818212813032b2a8c8c25407610d152022f2987.png 2x" data-dominant-color="263143"><div class="meta">
+<svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1040×55 4.68 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg>
+</div></a></div></p>
+<p><em>USDC:</em> As explained above, the 44,150 USDC have been accumulated by selling the non-strategic assets to cover the loan interest costs. If the D2D LP is created, the remaining balance would be 43,670 USDC.</p>
+<p>While these funds should remain in USDC and easily available, the DAO could consider the following strategy:</p>
+<ul>
+<li>Deposit USDC on Morpho-Aave V2 and earn 1.44% APR + 1310 MORPHO/year at the current rate (token not transferable)</li>
+<li>Withdraw 4,000 USDC / month to pay the interests (if not earned during the month)</li>
+<li>Migrate the position to Morpho-Aave V3 once live with gauges.</li>
+</ul>
+<p><strong>III) USDC accumulation to reduce the debt exposure over time:</strong></p>
+<p>As described in PEP-1 Recap, selling the protocol fees was part of emergency actions taken to avoid liquidation on the Angle loan. However, the DAO still needs to accumulate up to 324,000 USDC over the coming year to repay the principal.</p>
+<p><em>Some possibilities:</em></p>
+<ul>
+<li>Periodically (monthly ?) sell the non-strategic assets obtained from Quest and Warden fees to increase the USDC holdings.</li>
+<li>Deposit on a lending Market like Morpho to generate around 1.4% APR</li>
+<li>Swap any non strategic airdrop received to USDC</li>
+<li>Partially pay back in anticipation to reduce the total amount to pay</li>
+</ul>
+<p><strong>Means:</strong> None</p>
+<p><strong>Technical Implementation:</strong> None</p>
+<p><strong>Voting Options:</strong></p>
+<ul>
+<li>Yes, let’s update these strategies</li>
+<li>No, rework the proposal</li>
+<li>Abstain</li>
+</ul>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div>
+<div class="poll-container">
+<div class="poll-title">Should we update the strategies described above ?</div>
+<ul>
+<li data-poll-option-id="ca59159f76cbb2af30ed08032d028cf7">Yes, let’s update these strategies</li>
+<li data-poll-option-id="13400bb710c47499258c2d5beab9ef3f">No, rework the proposal</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<p>
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</p>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-03-13T15:14:05.966Z">13 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Well this is a timely proposal.<br>
+I’m okay with most ideas here except:</p>
+<ul>
+<li>We should start thinking about another main treasury currency for our DAO (GHO?)</li>
+<li>Euler’s hack is reminder main treasury should NEVER be deposited in another protocol and should remain avaialble and safe at any time;</li>
+</ul>
+<p>I hope more people will participate here since there’s quite a few important topics at hand.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-03-13T17:59:57.893Z">13 Mar 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Totally agree with treasury diversification, GHO is a potential solution, crvUSD &amp; LUSD too.<br>
+The reason I suggested to swap &amp; hold USDC is because the debt is denominated in this currency, and we have to pay monthly interests on it.</p>
+<p>However, considering what happened over the past few days, I think we’ll all agree that it’s better to do a few more tx / month if it allows to have safe holdings.</p>
+<p>We could consider to keep only 1-2months of interest &amp; convert everything else to LUSD until other decentralized stablecoins options are available.</p>
+<p>Saying that funds should never be deposited seems a bit extreme, but the due diligence on the protocol should always be done, and as you mentioned, diversification is also important on this point.</p>
+<p>The proposed strategy to deposit on Aave through Morpho could still be considered imo, as these are two protocols were audited several times. We could also consider Aave only which is well battle tested + have the safety Module and a good stable treasury, but I’ll also understand if the community rather keep these funds sitting on the multisig as these are owed by the DAO.</p>
+<p>My thinking on this point will be very different for the stable treasury accumulated over time, as we should to generate yield on it, but we’ll need to be very careful on the strategies selected.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/f387be3ee5-243_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">NelsonRodMar</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-03-15T09:37:51.405Z">15 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I’m okay with what you say except on the point   <strong>Euler’s hack is reminder main treasury should NEVER be deposited in another protocol and should remain avaialble and safe at any time</strong>. This is right but avoiding some yield from protocol multi-battle tested like Aave would not be the best decision. Or even Morpho who has a TVL of $183.81m according to <a href="https://defillama.com/protocol/morpho" rel="noopener nofollow ugc">DeFi Llama</a> and they have been audited multiple times, even recently, last time was 1/03/2023 for the Morpho V1 and 24 August 2022  for Morpho-Aave V2 according to their <a href="https://docs.morpho.xyz/security/audits" rel="noopener nofollow ugc">doc</a>.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-03-15T10:48:46.990Z">15 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I understand the pushback for this, not everyone in the DAO has the same level of risk management.<br>
+In the current setting, it seems overboard to take additional risk on our whole stablecoin stash for 2% APR. We’d basically be risking everything for 1000$ per year…<br>
+Additionally gas fees to move the funds in and out (let’s say 20$ a tx, one deposit monthly and two withdraws, one for the loan and one for potential contributors) would amount to an extra 700$ in gas.</p>
+<p>I would love to focus on LP mgmt and treasury structure instead of investment for now. Maybe we could revisit it once stablecoin treasury is over 500,000$ ?</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/f387be3ee5-243_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">NelsonRodMar</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-03-15T12:00:49.216Z">15 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Taking into account the fee for each tx is not worth it, you right. But in the meantime, it’s sad to see this amount not getting back some yield. But the best is not to take risks to not lose money with fees + other things.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-03-17T10:21:17.615Z">17 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I agree with everything you said</p>
+<p>I think it would be good to find a compromise. Right now the treasury is not big enough to take the risk of farming with, but later, it might be a good idea.</p>
+<p>It could be interesting to be able to farm as much as we spend for the loan for example, but we are far from there</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c46a9c858b-211_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Tomo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2023-03-17T14:49:47.700Z">17 Mar 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="3" data-topic="396">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>We could consider to keep only 1-2months of interest &amp; convert everything else to LUSD until other decentralized stablecoins options are available.</p>
+</blockquote>
+</aside>
+<p>I support this, let’s reduce USDC exposure but continue to have the interests prepared.</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c46a9c858b-211_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Tomo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2023-03-17T14:51:28.205Z">17 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I also agree with Figue’s and Starny’s sentiment that we shouldn’t push to farm with our stables at their current size.</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2023-03-18T03:14:02.228Z">18 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="5" data-topic="396">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Maybe we could revisit it once stablecoin treasury is over 500,000$ ?</p>
+</blockquote>
+</aside>
+<p>If you count the loan + interets in this amount yes it make sense, otherwise once the DAO finishes to pay back &amp; have 50-100K+ in stables the question should already be reconsidered imo, but  we’re not there yet.</p>
+<aside class="quote no-group" data-username="Tomo" data-post="9" data-topic="396" data-full="true">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/e0b385de10-211_2.png" class="avatar"> Tomo:</div>
+<blockquote>
+<p>I also agree with Figue’s and Starny’s sentiment that we shouldn’t push to farm with our stables at their current size.</p>
+</blockquote>
+</aside>
+<p>Makes sense, especially since it’s not really “our stables” but a debt.</p>
+<p>However, if enough funds are generated by the protocol and especially if the loan funds are not allocated, we should consider the following repayment plan or a similar one reducing the loan time and amount of interest paid (this is assuming ~ 31k monthly earnings):</p>
+<p>Month 1 = 4k interests (paid)<br>
+Month 2 = 4k interests<br>
+Month 3 = 100k anticipated pay back + 4k interest</p>
+<p>Month 4 = 2.75k interests ((320k - 100k) * 0,15)/12<br>
+Month 5 = 2,75k interests<br>
+Month 6 = 100k anticipated pay back + 2,75k interests</p>
+<p>Month 7 = 1,5k interests ((320k - 200k) * 0,15)/12<br>
+Month 8 = 1,5k interests<br>
+Month 9 = 1,5k interests<br>
+Month 10 = 120k + 1,5k interests</p>
+<p>This would allow to:</p>
+<ul>
+<li>Reduce the interest paid by 21,75k$ (Lowering the effective loan APR to ~ 8,2%)</li>
+<li>Reduce the loan period by two months</li>
+<li>Progressively recover the collateral</li>
+<li>Focus on treasury structure faster</li>
+</ul>
+<p>Lmk your thoughts on this point !</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2023-03-18T09:10:18.294Z">18 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>This is an excellent idea, but implies we would have to sell some assets (yCRV or auraBAL) to pay back every 3 months, as our USDC accretion rate is still not sufficient to make 100k in 3 months.</p>
+<p>So current proposal would be:</p>
+<ul>
+<li>Sell Quest rewards directly for USDC (could be automated in v2)</li>
+<li>Find another reserve asset in the upcoming months</li>
+<li>Mobilize 100k USDC by end of May to reduce our loan pressure</li>
+</ul>
+<p>Did I sum it up correctly? If so, vote will be up tomorrow</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2023-03-18T16:16:56.816Z">18 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="11" data-topic="396">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>This is an excellent idea, but implies we would have to sell some assets (yCRV or auraBAL) to pay back every 3 months, as our USDC accretion rate is still not sufficient to make 100k in 3 months.</p>
+</blockquote>
+</aside>
+<p>Oops sorry I got confused between the monthly fees &amp; total monthly earnings my bad !<br>
+Even if there are many stuff cooking that should increase the protocol revenues, it’s true that the inflow in fees is currently lower than 31k/month.</p>
+<p>I’d rather avoid selling strategic assets, but we can reduce the anticipated repayment to start, and update the plan depending on the revenues.</p>
+<p>Assuming ~ 10k/month earned in non strategic assets &amp; the 40k$ held in USDC, the treasury committee could send a first anticipated repayment of 50k after 3 months, and reevaluate later if possible do do more. This would already reduce the monthly interest cost from 4k to 3.38k, and allow to start recovering part of the collateral if needed.</p>
+<p>So to recap the current proposal:</p>
+<ul>
+<li>Sell upcoming Quest fees &amp; non strategic yield to LUSD until automation</li>
+<li>Keep ~ 500 USDC to LP with D2D &amp; stake on Aura + 1 month of interests (4k)</li>
+<li>Convert all remaining USDC to LUSD</li>
+<li>Launch the tx on the different multisigs mentionned in I)</li>
+<li>Mobilize at least 50k by end of May to reduce the loan pressure</li>
+<li>Consider other decentralized stablecoin solutions once available (in another PGM)</li>
+</ul>
+<p>If all good I can push the vote tomorrow</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/ee9e960298-273_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">lolo75</span><span class="realname">loan</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2023-03-18T18:54:57.011Z">18 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey guys, sorry, I’m trying to get more involved in governance, but I’m having a hard time finding time right now. I agree with dydymoon’s last answer, I think it’s a good compromise. I just wonder if there is a risk with LUSD: if we buy it at the end of each month, and swap it for USDC to pay back the loan (4 times a year), is there a risk of slippage even if we are not talking about huge amounts?</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2023-03-19T17:07:31.611Z">19 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Very nice thread.  I finally had the time to read through the entire thing and digest all that information.  It’s great recap, and also very useful to see all the MS contract adresses in one place.  I don’t have anything different from what has been said already.  I agree with all the key points raised:</p>
+<ul>
+<li>disposal of all non strategic assets to build up a position of stablecoins as quickly as possible,</li>
+<li>risk mitigation by diversification: holding different stablecoins, starting with LUSD and potentially GHO later on.</li>
+<li>keeping the stablecoins on the MS.  The risk/reward on Morpho is not worth it.</li>
+<li>early repayment of portions of the loan if possible.  It’s confortable to have a buffer of 40k available, but it comes at a steep price (15% APR).  It makes sense to reduce that interest payments as they currently consume a large portion of the quest fees.</li>
+</ul></div>
+</li><li class="post" id="post-15">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-15">#15</a>
+      <time datetime="2023-03-19T17:32:25.807Z">19 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="lolo75" data-post="13" data-topic="396">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/140153ee34-273_2.png" class="avatar"> lolo75:</div>
+<blockquote>
+<p>I just wonder if there is a risk with LUSD: if we buy it at the end of each month, and swap it for USDC to pay back the loan (4 times a year), is there a risk of slippage even if we are not talking about huge amounts?</p>
+</blockquote>
+</aside>
+<p>Hey, it should be fine using aggregator with MEV protection, we already did large swap in the past and there was no issue with Cowswap or DefiLlama swap for ewample.<br>
+That being said, increasing the tx amount will also increase the gas cost spent a bit, but worth it to secure the treasury.</p></div>
+</li><li class="post" id="post-16">
+  <div class="post-head">
+    <img class="av" src="../../../assets/ee9e960298-273_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">lolo75</span><span class="realname">loan</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-16">#16</a>
+      <time datetime="2023-03-19T19:17:04.610Z">19 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for the answer, when I said slippage, I meant that if we buy the LUSD at a price of $1.04 at the end of one month, and three months later, when it’s time to pay back the loan, if the LUSD is trading at $1.01, we will have a difference of $0.03 per $1. Do you think we should be worried about that?</p></div>
+</li><li class="post" id="post-17">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-17">#17</a>
+      <time datetime="2023-03-20T00:25:59.875Z">20 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Very good point.</p>
+<p>Luckily, since the Chicken Bonds product release, LUSD is trading closer to the peg (most of the time between 1.01 &amp; 1.02, however you right it can be worth more sometimes.</p>
+<p>As most of the tx are done by end of month for accounting purposes, it might be complex to wait for the peg to buy, however we could try to put a limit order.</p>
+<p>I’d say the a % premium is a risk to take since the alternatives would be to mint LUSD directly, which requires ETH as collateral, or to potentially risk more with centralized stablecoins.</p>
+<p>Finally, if LUSD is bought around 1.04$, one solution could be to short it on money market such as Aave with e-Mode, but this requires more management to avoid liquidation, and additional risks as funds would be deposited and used as collateral, so I don’t think the DAO would take such risks.</p></div>
+</li><li class="post" id="post-18">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-18">#18</a>
+      <time datetime="2023-03-20T09:08:02.086Z">20 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>It seems that there is a lot more momentum and integrations with LUSD these days, so hopefully as it is getting more visibility, there will be more arbitrages keeping it closer to 1$.<br>
+That being said, paying a small premium for the extra security doesn’t really bother me.  For example, buying between 1$ and 1.015$ seems reasonable, but i wouldn’t rush to convert the treasury from USDC to LUSD if the exchange rate was at 1.05$.<br>
+It’s a good approach to diversify the treasury with different stablecoins, but i don’t think there is an urgency to convert all the fees every single month if the price isn’t right.  I think it’s more of a target, and we should try to get there progressively as the treasury grows.  I like the idea of using a limit order.  The short on AAVE seems a bit overly complex.</p></div>
+</li><li class="post" id="post-19">
+  <div class="post-head">
+    <img class="av" src="../../../assets/ee9e960298-273_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">lolo75</span><span class="realname">loan</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-19">#19</a>
+      <time datetime="2023-03-20T09:35:22.156Z">20 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Yes, I completely agree with the last answers. A premium of 0.01$ for extra security is completely ok for me, and a limit order in a time frame of 3-4 days at the end of each would allows us to optimize a bit the trading rate. Should we chicken in with our Lusd before paying back the loan or is it too risky?</p></div>
+</li><li class="post" id="post-20">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-20">#20</a>
+      <time datetime="2023-03-20T09:58:06.245Z">20 Mar 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Also a good point, thanks for the feedback and questions !</p>
+<p>I don’t think we should deposit the LUSD in the CB because there is a delay before being able to Chicken in.<br>
+Before that you’re in the first bucket, which doesn’t earn any yield as everything is sent to the 2nd bucket, the reserve.<br>
+Since we’ll probably have to withdraw before the end of the period, we would just pay gas for nothing.</p>
+<p>Additionally, it seems that the general opinion on this thread is to avoid allocating the funds needed to pay back the debt, however this strategy could be considered in the future.</p></div>
+</li><li class="post" id="post-21">
+  <div class="post-head">
+    <img class="av" src="../../../assets/ee9e960298-273_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">lolo75</span><span class="realname">loan</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-21">#21</a>
+      <time datetime="2023-03-20T10:26:31.302Z">20 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Ok, no more questions from my side !</p></div>
+</li><li class="post" id="post-22">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-22">#22</a>
+      <time datetime="2023-03-20T11:55:27.262Z">20 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks again for your feedback and questions !</p>
+<p>Final proposal recap:</p>
+<ul>
+<li>Sell future Quest fees &amp; non strategic yield to LUSD until automation</li>
+<li>Keep 1 month of interests in USDC (4K atm) + 500 USDC LP with D2D staked on Aura</li>
+<li>Convert all remaining USDC to LUSD unallocated (trying limit orders to avoid premium)</li>
+<li>Launch the transactions on the different multisigs mentioned in part one</li>
+<li>Mobilize at least 50k by end of May to reduce the loan pressure</li>
+</ul>
+<p>I’ll push the snapshot in a few hours if all good.</p></div>
+</li><li class="post" id="post-23">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-23">#23</a>
+      <time datetime="2023-03-20T12:25:39.259Z">20 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I feel like the converdstion has switched topic.<br>
+Maybe using LUSD (or other) as a reserve should be for another proposal?</p></div>
+</li><li class="post" id="post-24">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-24">#24</a>
+      <time datetime="2023-03-20T19:00:40.320Z">20 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>So you’re suggesting to keep the USDC exposure for now and report the diversification to decentralized stablecoins, which could let the time for other solutions to be ready ?</p></div>
+</li><li class="post" id="post-25">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-25">#25</a>
+      <time datetime="2023-03-20T19:05:58.845Z">20 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Yes, I also think those 2 subjects should be separated and discussed on their own.<br>
+I think the strategy for the Treasury is currently viable, and should be applied in the near future.<br>
+Meanwhile, the alternatives discussed here for the stablecoin diversification each bring some downsides that might not be worth at the current time, so further reflexion should be necessary (and as you just said, would also allow to see other solutions that might fit our needs in a better way).</p></div>
+</li><li class="post" id="post-26">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-26">#26</a>
+      <time datetime="2023-03-20T19:21:07.156Z">20 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="25" data-topic="396">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>Meanwhile, the alternatives discussed here for the stablecoin diversification each bring some downsides that might not be worth at the current time, so further reflexion should be necessary</p>
+</blockquote>
+</aside>
+<p>The only viable option discussed atm is LUSD, and as mentioned the premium could be avoided with limit orders. RAI might be another solution but not exactly a stablecoin.</p>
+<p>We would have to wait for GHO, crvUSD or other solutions to launch (and there are no ETA for it) if several options are required to diversify and secure the treasury, so not sure if worth it to keep the USDC exposure risk</p></div>
+</li><li class="post" id="post-27">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-27">#27</a>
+      <time datetime="2023-03-20T20:32:25.969Z">20 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Are we not exaggerating a bit this USDC exposure risk?<br>
+If we had a much larger treasury and no debt, I would be in favor of diversifying in the short term. But for the moment, the position is still small and given that the loan is also USDC denominated, you could even say that we are short USDC, no?<br>
+We can progressively move to a more diversified stablecoin position as we reimburse the loan and convert the quest fees in other stables (LUSD and others coins TBD).</p></div>
+</li><li class="post" id="post-28">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-28">#28</a>
+      <time datetime="2023-03-21T21:03:54.622Z">21 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Tbh I’m fine with both, I initially proposed to hold USDC for the debt too but the recent events showed that it’s best to be prepared and careful so imo its worth converting to LUSD.</p>
+<p>However, seems like the majority would be for holding USDC for now so let’s remove the LUSD conversion from this proposal and open a new topic so we can move forward</p></div>
+</li><li class="post" id="post-29">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-29">#29</a>
+      <time datetime="2023-03-22T11:44:49.340Z">22 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Gm, the vote will be live in 1h: <a href="https://snapshot.org/#/palvote.eth/proposal/0xd562937368c26f46155bdf9094bc06a9c6374148cda1f285de0ada778b9b30c9" class="inline-onebox" rel="noopener nofollow ugc">Snapshot</a></p>
+<p>Quorum PGM-30: 541,125 votes</p>
+<p><img src="../../../assets/f2aeb5be10-bc9935f00f52bf254864433a1d9d739cd29a8192.png" alt="image" data-base62-sha1="qUq12Ka5ewvaz36bppJ3LQwP7hM" width="610" height="237"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov Framework</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,3 607 502,23
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,360 750
+PGM,15,00%,541 125
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-29-retro-active-grant-feb-2023/394/"><span class="pn-l">Previous</span>PGM-29 :Retro-Active Grant #Feb 2023</a><a class="pn next" href="../../../t/pip-xx-election-of-the-paladin-association-treasurer/400/"><span class="pn-l">Next</span>PIP-XX: Election of the Paladin Association Treasurer</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

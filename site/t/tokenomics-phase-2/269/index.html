@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tokenomics Phase 2 — Paladin Governance</title>
+<meta name="description" content="Context: Previous research discussions : PURe 2: Tokenomics ; PURe 2: Tokenomics - #2 by Kogaroshi Upon the last discussions it was concluded that we needed to fast track staking a">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/research/13/">Research</a>
+      
+    </div>
+    <h1>Tokenomics Phase 2</h1>
+    <p class="tmeta mono">
+      30 June 2022 &middot;
+      9 posts &middot;
+      739 views &middot;
+      4 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2022-06-30T12:37:36.971Z">30 Jun 2022</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p><strong>Context:</strong><br>
+Previous research discussions : <a href="../../../t/pip-3-tokenomics-formerly-pure-2/198/" class="inline-onebox">PURe 2: Tokenomics</a>; <a href="../../../t/pip-3-tokenomics-formerly-pure-2/198/#post-2" class="inline-onebox">PURe 2: Tokenomics - #2 by Kogaroshi</a></p>
+<p>Upon the last discussions it was concluded that we needed to fast track staking and locking. We also added a 2 year incentive program to bootstrap locking.</p>
+<p><strong>Rationale:</strong><br>
+From our town hall discussions, forum posts and informal discussions internally and externally we have identified the following needs to create strong tokenomics:</p>
+<ul>
+<li>Enabling a flywheel between our users, our token and the dapps we have built (ie: powering more dapp usage, attracting more users, generating more revenue);</li>
+<li>Synthetize influence into a token;</li>
+<li>Don’t create a system dependant on token distribution;</li>
+<li>Empower governors;</li>
+<li>Let aligned users the possibility to extract yield without this becoming a trend;</li>
+</ul>
+<p>If you are here hoping that PAL will be a high-yield token, please leave. We’re building a token of meta-influence, not wealth.</p>
+<p><strong>Architecture:</strong><br>
+Revenue will be split between operational expenses, treasury building and tokenomics. For now operational expenses are fully managed by the core team as we are still in a bootstrapping phase of the DAO, additionally, We believe the treasury should accumulate 2M$ of stablecoins as backstop over the next few years. This should never amount to more than 50% of the DAOs monthly revenue, in order to be sure the token holders always have real underlying value.</p>
+<p>Paladin’s revenue consists entirely of governance tokens for now, and while this is aligned with our mission, we realize it can be severely abused. For this reason, the tokenomics should only be compatible with a very small subset of governance tokens with high compatibility with the DAO. For now, we would like to restrict the list to AAVE, CRV and BAL.</p>
+<p>Every period (2 weeks here) token holders will be able to claim their chTokens and either use them in Paladin’s dapp or redeem them for cash value in USDC by taking a 33% exit penalty (who will go back to next period’s distribution).</p>
+<ul>
+<li><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/d544adfa16-a49722218f91954839f8864a8079695961a40a13.jpeg" data-download-href="../../../assets/407bc45087-nu26Czop0dUXwteGXIrJeluUHZx.jpeg" title=""><img src="../../../assets/26c5419b4b-a49722218f91954839f8864a8079695961a40a13_2_624x460.jpeg" alt="" data-base62-sha1="nu26Czop0dUXwteGXIrJeluUHZx" width="624" height="460" srcset="../../../assets/26c5419b4b-a49722218f91954839f8864a8079695961a40a13_2_624x460.jpeg, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/a49722218f91954839f8864a8079695961a40a13_2_936x690.jpeg 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/a49722218f91954839f8864a8079695961a40a13_2_1248x920.jpeg 2x" data-small-upload="https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/a49722218f91954839f8864a8079695961a40a13_2_10x10.png"><div class="meta">
+<svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1600×1180 265 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg>
+</div></a></div></li>
+</ul>
+<p><strong>Next steps:</strong><br>
+We’re planning to let a month of discussions run through the month and then start developing the agreed upon solution.</p>
+<p><strong>Personal notes (Figue):</strong><br>
+<em>This article is the result of team efforts but there is an enormous amount of design opportunities that could be explored. For example:</em></p>
+<ul>
+<li>What if we use Balancer for the swapper ? Or what if instead we built multiple Uniswap pools all of them would be relative to PAL ? (ie: chToken/PAL) This could be combined with Quests to generate extra revenue for the DAO.*</li>
+<li>Should the exit penalty be distributed next period or to all non exiting users ?*</li>
+<li>How do we manage a period where all chTokens are swapped for one specific one (ie. everyone dumps chAAVE and chBAL for chCRV to get free boosts).*</li>
+</ul>
+<p>We have some insane modules in the works, we can’t wait to see this vision of concentrated influence slowly take over crypto !</p>
+<p>Cheers,</p>
+<p>The Paladin Team</p></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/e41c071a63-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Beguin</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2022-07-01T13:01:28.144Z">01 Jul 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thx for the topic <span class="mention" title="figue">@Figue</span> !</p>
+<p>I assume that a 2 weeks epoch for the chest to farm tokens may be short at the beginning to gather high amount of each token, especially if diluted between all hPAL holders. Do you think a union like system could be implemented ?</p>
+<p>Moreover, I’m not sure the penalty system is really worth it, maybe we should find specific conditions to allow chtoken holders to cash out. Soulbounds NFT seems to be a good opportunity in the chToken role</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2022-07-04T07:42:05.841Z">04 Jul 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>A Union system has been considered in the form of a sister DAO. the current architecture is compatible with this setup, but the core team simply does not have the bandwith to fully lead this side project.</p>
+<p>I’m not sure yet I see how SBTs fit in this setup beyond anything other than hype tbh.<br>
+For the cash-out style, I’ve been a very strong proponent against making PAL a yield token. The first obvious reason is that we simply won’t be able to compete against yield machines like Curve or Liquity. Governance is not a gold mine, nor should it be. At its heart, governance is the manifestation of power. So Paladin should focus more on harnessing influence than yield, because, if we play our cards right, no one except us will be able to pull it off.<br>
+To make this happen, we have to transform Paladin into a <a href="https://jacob.energy/hyperstructures.html">hyperstructure</a>, a neutral layer that has a monopoly on frictionless governance activism. This is what i am trying to build, and I will fight against those who want to implement tokenomics straying us away from this path.<br>
+Cashout should be complicated at best, because this is not a cashflow opportunity.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2022-07-04T21:10:15.286Z">04 Jul 2022</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Sorry for all those questions, it’s a lot to information to absorb.  If there is enough interest, maybe this could be a topic for a future AMA or community call?</p>
+<ul>
+<li>
+<p>Could you maybe confirm all the different sources of revenues of the protocol:</p>
+<ul>
+<li>fees from gov token borrowers on Paladin (only the AAVE)?  I assume that INDEX tokens are not worth bringing up for now as it will take a long time to accumulate a significant position.</li>
+<li>fees from veBoost market on Warden (this is CRV so i assume it can go in the chest)?</li>
+<li>fees from Quests (but none of them are CRV, AAVE or BAL so they go straight to the treasury)?</li>
+<li>are tokens farmed using the POL included in the revenues as well (mainly CRV and BAL)?</li>
+<li>is there another source of revenue that should be mentionned?</li>
+</ul>
+</li>
+<li>
+<p>Do you have a specific split in mind between operational expenses, the treasury and the chest?  is it a fixed %age or does it change over time?  Do operational expenses get covered first and the rest gets allocated between treasury and chest?</p>
+</li>
+<li>
+<p>In the diagram i see 3 chests and 3 chTokens.  Does it mean that each governance token (CRV, BAL, AAVE) will have it’s own separate chest, and as a hPAL locker i will have an equal claim to each chest?</p>
+</li>
+<li>
+<p>Will chTokens have to be claimed for users to benefit from their power?  Are each 2 week period a separate claim or will they just accumulate up to a point where it is economically worthwhile for a user to pay for the transaction?</p>
+</li>
+<li>
+<p>In a previous article you mentioned we could imagine a market for lockers to delegate or sell chest rights.  Is that still considered and in that case, would there still be a 33% penalty if i delegate/lend out  my portion of the chest power?</p>
+</li>
+<li>
+<p>Could i for example choose to keep the chCRV to benefit from veBoost and use the voting in the Quest, but redeem/burn the chAAVE and delegate/sell the chBAL to another user (or only to another hPal locker)?</p>
+</li>
+<li>
+<p>I assume that in order for the chest to have governance power, it will lock the CRV and BAL tokens?  So there will need to be a buffer of unlocked tokens to cover the users burning their chTokens (or just enough USDC reserves)?</p>
+</li>
+<li>
+<p>I am not sure i get the nuance between distributing the exit penalty “the following period or to all non exiting users”.  Is it just a matter of excluding the new joiners from the distribution as they were not participating in the previous 2 week period when the exit penalty was generated?</p>
+</li>
+<li>
+<p>in your example of balancer pools using chTokens/PAL… does that mean that users that are not hPal lockers could just buy up influence by swapping Pal for chTokens and therefore benefiting from the chest without having to hold and lock Pal?</p>
+</li>
+</ul></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2022-07-05T08:52:21.967Z">05 Jul 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>If there is more traction an AMA would definetely be possible. Maybe it could be the second part of our next community call ?</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="4" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Could you maybe confirm all the different sources of revenues of the protocol:</p>
+</blockquote>
+</aside>
+<ul>
+<li>For revenue sources, you have identified all our current revenue sources. To be fully transparent most revenue comes from Quests and POL farming.</li>
+</ul>
+<aside class="quote no-group" data-username="FrenchTony" data-post="4" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Do you have a specific split in mind between operational expenses, the treasury and the chest? is it a fixed %age or does it change over time? Do operational expenses get covered first and the rest gets allocated between treasury and chest?</p>
+</blockquote>
+</aside>
+<ul>
+<li>Our idea is to cover operational expenses as a core team for at least 12 to 24 months, we believe the protocol is still far from maturity. The envisioned expenses should not come live in the near future outside of PAL emissions.</li>
+</ul>
+<aside class="quote no-group" data-username="FrenchTony" data-post="4" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>In the diagram i see 3 chests and 3 chTokens. Does it mean that each governance token (CRV, BAL, AAVE) will have it’s own separate chest, and as a hPAL locker i will have an equal claim to each chest?</p>
+</blockquote>
+</aside>
+<ul>
+<li>Each user will have a Chest, and yes, you will get proportional share of each chToken. In theory you could claim them whenver you want. This is a bit where a lot is left to explore. For example you could chose between “use in Dapps”, “invest in the Sister DAO” or “Claim with penalty”. Maybe two weeks is not the optimal period, we would have to do the maths vs protocol revenue.</li>
+</ul>
+<aside class="quote no-group" data-username="FrenchTony" data-post="4" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>In a previous article you mentioned we could imagine a market for lockers to delegate or sell chest rights. Is that still considered and in that case, would there still be a 33% penalty if i delegate/lend out my portion of the chest power?</p>
+</blockquote>
+</aside>
+<ul>
+<li>No lending out your chest rights would not be penalized, and yes, it is still compatible with this system.</li>
+</ul>
+<aside class="quote no-group" data-username="FrenchTony" data-post="4" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Could i for example choose to keep the chCRV to benefit from veBoost and use the voting in the Quest, but redeem/burn the chAAVE and delegate/sell the chBAL to another user (or only to another hPal locker)?</p>
+</blockquote>
+</aside>
+<ul>
+<li>That’s a very interesting idea, in term of flexibility of use. My fear is it would be extremely gas intensive to do all of this. Ideall you would swap chTokens into your preference and use it. It depends what amounts we’re speaking of tbh.</li>
+</ul>
+<aside class="quote no-group" data-username="FrenchTony" data-post="4" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>I assume that in order for the chest to have governance power, it will lock the CRV and BAL tokens? So there will need to be a buffer of unlocked tokens to cover the users burning their chTokens (or just enough USDC reserves)?</p>
+</blockquote>
+</aside>
+<ul>
+<li>The Chest will never lock voting power, it defeats the purpose of the mechanism. No buffer is planned, all assets would remain liquid.</li>
+</ul>
+<aside class="quote no-group" data-username="FrenchTony" data-post="4" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>in your example of balancer pools using chTokens/PAL… does that mean that users that are not hPal lockers could just buy up influence by swapping Pal for chTokens and therefore benefiting from the chest without having to hold and lock Pal?</p>
+</blockquote>
+</aside>
+<ul>
+<li>You are right, this would be a huge problem. It’s not a good solution. We could also do a private fork of Balancer, but I hear the dev team sharpening their guillotine, so we might have to do somethign a bit easier…</li>
+</ul></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2022-07-12T16:19:47.226Z">12 Jul 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for starting the discussion on this topic, really hyped about the possibilities !<br>
+I was quite surprised at first that the sister DAO wasn’t included in the design, even if I understand that the team doesn’t have time to work on it for now, and that it’s compatible with the current system, I still think it can be confusing for users to not add it in the picture.</p>
+<p>I have a few questions / suggestions:</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Revenue will be split between operational expenses, treasury building and tokenomics.</p>
+</blockquote>
+</aside>
+<p>First, I’m in favor of adding a part of the revenues to a sister DAO that would lock and accumulate voting power as discussed earlier, that being said, it can help to add more details on each categories:</p>
+<ul>
+<li>What expense is concerned by Operational expenses besides LM and contributors/teams rewards ?</li>
+<li>Is 50% of the revenues still considered for the Treasury building ?</li>
+<li>What expense is concerned by the tokenomic one, is it the LM for locked hPAL ?</li>
+<li>When the sister dao was mentioned, the idea was to use 25% of the revenues, can it still be the case with other expenses ?</li>
+</ul>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>the treasury should accumulate 2M$ of stablecoins as backstop over the next few years. This should never amount to more than 50% of the DAOs monthly revenue</p>
+</blockquote>
+</aside>
+<ul>
+<li>The 2M would be used for which kind of expenses ? Would it be used to increase the treasury building or pay for operational expenses for example ?</li>
+</ul>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>For now, we would like to restrict the list to AAVE, CRV and BAL.</p>
+</blockquote>
+</aside>
+<p>Does it means that we would sell any other token received ?<br>
+If yes there are a few others that should be whitelisted imo</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>33% exit penalty (who will go back to next period’s distribution).</p>
+</blockquote>
+</aside>
+<p>It might be better to accumulate part of it, either on the treasury building, or on the sister dao to increase the voting power.<br>
+I think it was already planed but better not market dump if we can, but rather make otc deals for example.</p>
+<p>Also if each user has one chest which receive 3+ assets, does it mean there will be 3+ claims or is there a solution to reduce the gas fees on this ?</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Should the exit penalty be distributed next period or to all non exiting users ?*</p>
+</blockquote>
+</aside>
+<p>As mentioned above, not sure it should be integrally distributed</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>How do we manage a period where all chTokens are swapped for one specific one (ie. everyone dumps chAAVE and chBAL for chCRV to get free boosts).*</p>
+</blockquote>
+</aside>
+<p>I guess first come first served ? Then if the DAO wants to buy the token that everyone sold, we could add some liquidity there</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2022-07-13T09:10:53.804Z">13 Jul 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Hey,<br>
+The SisterDAO was not touched upon because it is not considered as an essential part of the tokenomics but an additional module that can be added later on. From discussions we’ve had, it is viewed as a system to enable users to lock their part of chTokens and earn fees + Quest yield from them. I believe this is a great model at scale, but that would be extremely expensive to operate in the early days of the Chest for very little actual yield. Could we move this discussion to another thread ?</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>First, I’m in favor of adding a part of the revenues to a sister DAO that would lock and accumulate voting power as discussed earlier, that being said, it can help to add more details on each categories:</p>
+</blockquote>
+</aside>
+<p>Again, it’s accumulating voting power is litterally the point of the SisterDAO. I have very explicitly expressed that I personally believed internalizing too much value in the Paladin DAO was extremely dangerous for our sustainable neutrality (this is my own oppinion and nothing else).</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>What expense is concerned by Operational expenses besides LM and contributors/teams rewards ?</p>
+</blockquote>
+</aside>
+<p>Today we’re spending PAL tokens on LM, Quests and a few bounties. We are also going to start trying to sponsor a few hackathons for people to build on top of Warden.<br>
+By end of year we would like to have at least 2 DAO contributors part time (one acting a secretary general in the executive mulstisig to do transparency reports, one to manage the SisterDAO if eventually built and one, would also be interesting to have a BD guild).</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Is 50% of the revenues still considered for the Treasury building ?</p>
+</blockquote>
+</aside>
+<p>Honestly it depends on a lot of factor. For example, if we did a series A as a DAO, we could simply farm with the stablecoins and use this to pay the DAO contributors. That way we could redistribute 100% of revenue to hPAL holders.<br>
+Ideally we should have a dynamic ratio between redistribution and expenses that could be update monthly through a vote if needed.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>What expense is concerned by the tokenomic one, is it the LM for locked hPAL ?</p>
+</blockquote>
+</aside>
+<p>Redistribution to holders</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>When the sister dao was mentioned, the idea was to use 25% of the revenues, can it still be the case with other expenses ?</p>
+</blockquote>
+</aside>
+<p>I think this should be an option for hPAL holders, not a forced redirection.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>The 2M would be used for which kind of expenses ? Would it be used to increase the treasury building or pay for operational expenses for example ?</p>
+</blockquote>
+</aside>
+<p>This is a safety net to make sure we can have 2 years of dev in case we run out of fund or need large expenses (audits, hack bounties…).  Remember at some point Paladin DAO should pay the dev team for its work.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Does it means that we would sell any other token received ?<br>
+If yes there are a few others that should be whitelisted imo</p>
+</blockquote>
+</aside>
+<p>I disagree, having DAO revenue based on gov tokens is already risky, we need to hedge as much as possible. So we should focus on a select few tokens synergizing with our activity. The Chest systems is ludicrous with 50 partner tokens, this doesn’t mean we should dump, there are way more elegant solutions to exit positions (OTC, short range LPing…)</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>It might be better to accumulate part of it, either on the treasury building, or on the sister dao to increase the voting power.</p>
+</blockquote>
+</aside>
+<p>3rd time in this message. Paladin DAO = no voting power, all of this should be handled by another DAO. I strongly believe the little treasury Paladin has should be in stablecoins, nothing else. Accumulating voting power will just push comparisons with protocols like Redacted, which is not the point.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Also if each user has one chest which receive 3+ assets, does it mean there will be 3+ claims or is there a solution to reduce the gas fees on this ?</p>
+</blockquote>
+</aside>
+<p>I will let <span class="mention" title="kogaroshi">@Kogaroshi</span> take this one.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>I guess first come first served ? Then if the DAO wants to buy the token that everyone sold, we could add some liquidity there</p>
+</blockquote>
+</aside>
+<p>That could create huge arbitrage opportunities for external actors, no ?</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2022-07-13T12:41:52.544Z">13 Jul 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>From discussions we’ve had, it is viewed as a system to enable users to lock their part of chTokens and earn fees + Quest yield from them.</p>
+</blockquote>
+</aside>
+<p>It doesn’t have to be chTokens, otherwise the sister dao would pay the penalty every time to redeem and lock, for this I think it’s better if 25% of the revenues are sent directly there, 50% to the treasury, and the remaining 25% split between operational expenses and tokenomics.</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Could we move this discussion to another thread ?</p>
+</blockquote>
+</aside>
+<p>The topics are very linked but we can open one on the sister dao too yes</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Again, it’s accumulating voting power is litterally the point of the SisterDAO</p>
+</blockquote>
+</aside>
+<p>Yes but not the only point, it also create a treasury locked, so not vulnerable to attacks that may want to redeem it, so the amount of tokens locked would only grow, and the voting power and generated native yield too.</p>
+<p>Even if it’s low at the beginning, by locking CRV, the sister dao will get 3crv, voting power to be used on users pools or on quest, boosting power to be used or sold on warden and any potential airdrops.<br>
+All of these could be distributed, but the locked tokens would only grow and always relocked</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Today we’re spending PAL tokens on LM, Quests and a few bounties. We are also going to start trying to sponsor a few hackathons for people to build on top of Warden.<br>
+By end of year we would like to have at least 2 DAO contributors part time (one acting a secretary general in the executive mulstisig to do transparency reports, one to manage the SisterDAO if eventually built and one, would also be interesting to have a BD guild).</p>
+</blockquote>
+</aside>
+<p>Ok got it so operational expenses are mostly LM, grants and contributors rewards for now.</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Honestly it depends on a lot of factor. For example, if we did a series A as a DAO, we could simply farm with the stablecoins and use this to pay the DAO contributors. That way we could redistribute 100% of revenue to hPAL holders.</p>
+</blockquote>
+</aside>
+<p>Not sure if it’s the best to do a sale with the DAO, even if it would diversify the treasury, but the idea can be explored. Agreed on the expenses update, maybe each quarter tho, depends on the amount of data to take into account for this</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Redistribution to holders</p>
+</blockquote>
+</aside>
+<p>Oh ok got it, but it would make sense that this one would not be activated from the start, which would leave the remaining 25% for the operational expenses</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I think this should be an option for hPAL holders, not a forced redirection.</p>
+</blockquote>
+</aside>
+<p>If this is optional the chest part should be too as not everyone may have a utility of their tokens, in which case the possibility for them would be either cash out with 33% penalty or simply accumulate chTokens, unless if it’s possible to lend/delegate chTokens</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>This is a safety net to make sure we can have 2 years of dev in case we run out of fund or need large expenses (audits, hack bounties…). Remember at some point Paladin DAO should pay the dev team for its work.</p>
+</blockquote>
+</aside>
+<p>So the Idea for these 2M would be to use it in low risk stables strategies and use the yield for daily expenses and maybe pay part of the team, but only use the capital for emergency / big updates ?</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I disagree, having DAO revenue based on gov tokens is already risky, we need to hedge as much as possible. So we should focus on a select few tokens synergizing with our activity</p>
+</blockquote>
+</aside>
+<p>You’re gonna say i’m biaised here, but APW should definitely be included as the DAO will already start locking, and if done on the sister dao, it will receive APW from the veAPW yield which should be live soon.</p>
+<p>D2D too since we will probably lock, and TOKE can make sense too. Finally we don’t have SDT yet, but we’ll receive some through quests since they’ll probably bribe with it, so we might want to lock it too at some point.</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Paladin DAO = no voting power, all of this should be handled by another DAO</p>
+</blockquote>
+</aside>
+<p>That’s what I said, part of the penalty could be sent to the sister DAO.</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>That could create huge arbitrage opportunities for external actors, no ?</p>
+</blockquote>
+</aside>
+<p>Yes this has to be explored. I guess the DAO could also take a fee on the chswapper btw which should come before the redeem with penalty is possible, so first it match all swaps possible, then the rest is sold OTC</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2022-07-13T12:52:03.933Z">13 Jul 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>It doesn’t have to be chTokens, otherwise the sister dao would pay the penalty every time to redeem and lock, for this I think it’s better if 25% of the revenues are sent directly there, 50% to the treasury, and the remaining 25% split between operational expenses and tokenomics.</p>
+</blockquote>
+</aside>
+<p>You do realize that means we need at least 400k of revenue to afford our current develoment team ? I don’t think force-feeding this DAO is a good idea, but we can explore it.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Yes but not the only point, it also create a treasury locked, so not vulnerable to attacks that may want to redeem it, so the amount of tokens locked would only grow, and the voting power and generated native yield too.</p>
+<p>Even if it’s low at the beginning, by locking CRV, the sister dao will get 3crv, voting power to be used on users pools or on quest, boosting power to be used or sold on warden and any potential airdrops.<br>
+All of these could be distributed, but the locked tokens would only grow and always relocked</p>
+</blockquote>
+</aside>
+<p>It’s litterally the goal of the SisterDAO but internalizing it even more for the DAO. It’s pointless to do both. You’re basically forcing Paladin to align to these vetoken system, which is the opposite of what Paladin should be: a neutral and resilient governance infrastructure.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Oh ok got it, but it would make sense that this one would not be activated from the start, which would leave the remaining 25% for the operational expenses</p>
+</blockquote>
+</aside>
+<p>We could just use this as an accumulation method to create a good genesis distribution.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>So the Idea for these 2M would be to use it in low risk stables strategies and use the yield for daily expenses and maybe pay part of the team, but only use the capital for emergency / big updates ?</p>
+</blockquote>
+</aside>
+<p>Yes.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="269">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>You’re gonna say i’m biaised here, but APW should definitely be included as the DAO will already start locking, and if done on the sister dao, it will receive APW from the veAPW yield which should be live soon.</p>
+<p>D2D too since we will probably lock, and TOKE can make sense too. Finally we don’t have SDT yet, but we’ll receive some through quests since they’ll probably bribe with it, so we might want to lock it too at some point.</p>
+</blockquote>
+</aside>
+<p>We can expand as we go. All the tokens acquired through the token swap should be locked in the SisterDAO, but it doesn’t mean we should be accumulating permently this tokens when none of them have even pledged to locking the PAL they received</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-16-pal-x-apw-token-swap-formerly-pgp-16/265/"><span class="pn-l">Previous</span>PGM-16 : PAL x APW token swap (Formerly PGP-16)</a><a class="pn next" href="../../../t/treasury-transfer-to-community-ms/271/"><span class="pn-l">Next</span>Treasury transfer to Community MS</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

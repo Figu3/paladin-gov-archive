@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-4 : Allocate PAL rewards for palStkAave on APWine (Formerly PGP-4) — Paladin Governance</title>
+<meta name="description" content="Summary: The goal of this proposal is to allocate PAL rewards for palStkAave pools on Apwine according to the PGP2. Context &amp;amp; Reasoning: One month ago, one of the Paladin asset">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-approved/28/">PGM - Approved</a>
+      <span class="code mono">PGM-4</span>
+    </div>
+    <h1>PGM-4 : Allocate PAL rewards for palStkAave on APWine (Formerly PGP-4)</h1>
+    <p class="tmeta mono">
+      19 January 2022 &middot;
+      8 posts &middot;
+      1113 views &middot;
+      6 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2022-01-19T19:53:04.877Z">19 Jan 2022</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p><strong>Summary:</strong><br>
+<em>The goal of this proposal is to allocate PAL rewards for palStkAave pools on Apwine according to the PGP2.</em></p>
+<p><strong>Context &amp; Reasoning:</strong><br>
+One month ago, one of the Paladin assets(palStkAave) was<a href="https://apwine.medium.com/winelisting-winners-and-v1-launch-90d5eef6b8a1" rel="noopener nofollow ugc"> integrated to the winelisting and on the liquidity mining program on APWine</a> to receive APW rewards.</p>
+<p>APWine is a yield tokenizing protocol with allows to sell some yield in advance, and works with two mechanism :</p>
+<ul>
+<li>PT (Principal token): Represent the deposit on a 90 days period</li>
+<li>FYT (Future yield token) : Represent the yield after 90 days period</li>
+</ul>
+<p>Each asset voted on a winelisting gets two pools: PT/Underlying (palStkAave toknized/StkAave) and PT/FYT (palStkAave tokenized/ yield tokenized) in our case.</p>
+<p>The palStkAave auto compounds the yield of the safety module (~6% APR in Aave), but also earns additional PAL rewards when staked on the reward contract, which are not taken into account when palStkAave is deposited into APWine.</p>
+<p><strong>Rationale:</strong><br>
+To continue bootstraping the palStkAave TVL, and to compensate with the issue described above, I propose to allocate 20k $PAL / month, split on both palStkAave pools on Apwine over the next two months.</p>
+<p>The rewards can be allocated as follow:</p>
+<ul>
+<li>PT/Underlying pool : 3500 $PAL/week</li>
+<li>PT/FYT pool : 1500 $PAL/week</li>
+</ul>
+<p><strong>Means:</strong><br>
+20K $PAL/month over the next two months : 40K $PAL</p>
+<p>(100% of the additional PAL external rewards budget, 0.116% of the total treasury)</p>
+<p><strong>Sustainability:</strong><br>
+I suggested a two months program to finish the first period on APWine, then we can submit a new proposal to renew, adjust, raise, or stop this program before the next period.</p>
+<p><strong>Voting options:</strong></p>
+<ul>
+<li>Yes</li>
+<li>No</li>
+<li>Abstain</li>
+</ul>
+<div class="poll" data-poll-status="open" data-poll-close="2022-01-22T23:00:00.000Z" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div>
+<div class="poll-container">
+<div class="poll-title">Should we publish the PGP 4 on snapshot ?</div>
+<ul>
+<li data-poll-option-id="cabcc0b41c6d76a6f359098301066bfa">Yes, I support this proposal</li>
+<li data-poll-option-id="e35d8994951c8febc17ce3df1ed38d4d">No, rework proposal</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<p>
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</p>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/b3592a4d3e-103_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Slash</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2022-01-20T10:29:16.692Z">20 Jan 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hi Dydymoon, thanks for this proposal !<br>
+I think we should share at least an equal amount between the 2 pools as PT/FYT needs a good liquidity too to be efficient. We already see most of people sell their FYT to provide only the PT/underlying pool (wich is less risky), my concern here with this rewards’ allocation is that it should accentuate this and make the FYT/PT market even more inefficient.<br>
+I understand from Paladin side it’s not really a concern but from Apwine side it is and I think it’s worth to help them too with this proposal <img src="../../../assets/fc6d27ad61-slight_smile.png" title=":slight_smile:" class="emoji" alt=":slight_smile:"><br>
+(I vote for rework this part)</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/7d9676c747-8_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">AlejandroPaladin</span><span class="realname">Alejandro </span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2022-01-20T14:30:05.701Z">20 Jan 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I second your point. Even though I am not 100% familiar with APWine’s mechanisms it sounds reasonable to evenly split the pools to:</p>
+<p>-As you said, to make it efficient<br>
+-Added benefit of extending a 90 day period to 180.</p>
+<p>I am also in favor of a rework.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/3f2ed4738a-98_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">fig</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2022-01-20T16:45:48.973Z">20 Jan 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p><span class="mention" title="dydymoon">@Dydymoon</span> thanks for bringing this idea forward.</p>
+<p>In addition to a range of strong, qualified investors, APWine is an innovative product that is yet to garner its deserving attention.</p>
+<p>There is a mutual benefit of these two budding protocols, APWine and Paladin, partnering together.</p>
+<p>We will be voting YES for this proposal if it goes up for Snapshot voting.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/59c2c9f822-32_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">william</span><span class="realname">William X</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2022-01-20T17:36:57.684Z">20 Jan 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Seems a tad expensive to do this amount of LM rewards for only stkAave, I’m a cautious yes.</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2022-01-20T17:43:40.261Z">20 Jan 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p><span class="mention" title="slash">@Slash</span> <span class="mention" title="alejandropaladin">@AlejandroPaladin</span> <span class="mention" title="fig">@fig</span> Thanks for your feedback !</p>
+<p>I picked this allocation according to the current liquidity on APWine (3x more liquidity on PT/Underlying than PT/FYT: 288K$ VS 81K$)</p>
+<p>PALs will not change the APR anyway since it has no price yet, but if we do some calculation at 2$/PAL as an example, we should have APR around:</p>
+<ul>
+<li>PT/Underlying: ((3500x52x2)/288000)*100= 126% in PAL only</li>
+<li>PT/FYT: ((1500x52x2)/81000)*100= 195% in PAL only<br>
+(with the current distribution proposed and liquidity)</li>
+</ul>
+<p>If the difference is too small between both APR, we can consider to allocate 3K/week on PT/Underlying and 2k/week on PT/FYT. With a PAL price at 2$ and the current liquidity, the APR would be around:</p>
+<ul>
+<li>PT/Underlying: ((3000x52x2)/288000)*100= 108% in PAL only</li>
+<li>PT/FYT: ((2000x52x2)/81000)*100= 256% in PAL only</li>
+</ul>
+<p>And to have more data, with an equal split and a 2$ PAL price, we should have:</p>
+<ul>
+<li>PT/Underlying: ((2500x52x2)/288000)*100= 90% in PAL only</li>
+<li>PT/FYT: ((2500x52x2)/81000)*100= 320% in PAL only</li>
+</ul>
+<p>I think 3K/2K might be a better distribution, but let me know your thoughts on this</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2022-01-21T09:37:54.994Z">21 Jan 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey guys, I like this logic of following the APWine distribution logic. Would love to see a core APW member pop in and confirm this decision !</p>
+<aside class="quote no-group" data-username="william" data-post="5" data-topic="136" data-full="true">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/dbc452a0e1-32_2.png" class="avatar"> william:</div>
+<blockquote>
+<p>Seems a tad expensive to do this amount of LM rewards for only stkAave, I’m a cautious yes.</p>
+</blockquote>
+</aside>
+<p>This is actual utility for palStkAave, by incentivizing the bahviour we’re creating a win-win-win situation (Paladin, users &amp; APWine) for a penta-yield situation.<br>
+Also please note that APWine currently manages ~10% of the palStkAAve.</p>
+<p>Creating utility for our token will be a huge deciding factor in maintaining the great growth the pool has been seeing as we will <strong>very soon</strong> no longer have the monopoly over stkAave utility (good ideas tend to get copied).</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/b3592a4d3e-103_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Slash</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2022-01-21T19:03:18.645Z">21 Jan 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for your calculations, still think we should go for a 50/50 alloc tho as it would incentivize people to providing the less liquid pair ; because a huge PT/underlying liq is not needed if the related FYT/PT is skiny</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pure-rfp-creation-and-election-of-an-incentive-allocation-committee/133/"><span class="pn-l">Previous</span>PURe RFP : Creation and election of an Incentive Allocation Committee</a><a class="pn next" href="../../../t/using-palstkaave-as-a-liquid-wrapper-for-staked-aave/141/"><span class="pn-l">Next</span>Using palStkAave as a liquid wrapper for Staked Aave :</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

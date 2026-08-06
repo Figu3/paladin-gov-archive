@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gov.paladin.vote/sitemap.xml

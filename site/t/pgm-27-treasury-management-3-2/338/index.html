@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-27: Treasury Management #3.2 — Paladin Governance</title>
+<meta name="description" content="Summary: Update the BAL strategy Context: As mentioned in Treasury management #2 , most BAL &amp;amp; CRV holdings have been transferred to the Locked Tokens Multisig, with other strat">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-approved/28/">PGM - Approved</a>
+      <span class="code mono">PGM-27</span>
+    </div>
+    <h1>PGM-27: Treasury Management #3.2</h1>
+    <p class="tmeta mono">
+      02 January 2023 &middot;
+      13 posts &middot;
+      999 views &middot;
+      5 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-01-02T21:24:37.705Z">02 Jan 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><strong>Summary:</strong> Update the BAL strategy</p>
+<p><strong>Context:</strong> As mentioned in <a href="../../../t/pgm-23-treasury-management-2-formerly-pgp-23/327/#post-9">Treasury management #2</a>, most BAL &amp; CRV holdings have been transferred to the Locked Tokens Multisig, with other strategic assets, and CRV strategy update is discussed on <a href="../../../t/pgm-25-treasury-management-3-1/337/">PGM-XX: Treasury Management #3.1.</a></p>
+<p>While the CVX &amp; AURA have been locked already to avoid missing another round (considering that there are not a lot of possible strategies for these assets), some of the BAL &amp; CRV are already deployed but there might be better strategies.</p>
+<p><strong>Rationale:</strong> The current BAL holdings are the following:</p>
+<p><img src="../../../assets/7ecabb9757-26f7e094aad6bb9d9fd4c03482cedb3594c1bea8.png" alt="" data-base62-sha1="5yJdxOPoNJvRkLhthOQz9sRusQ0" width="569" height="67" role="presentation"><br>
+<strong>Breakdown of the 1.86k BAL:</strong></p>
+<ul>
+<li>1634,38 BAL held on the Locked tokens multisig</li>
+<li>30,34 BAL + 198 BAL pending claim from Aura on the main multisig</li>
+</ul>
+<p>One of the long term goals is to get the ability to max lock for veBAL, allowing to benefit from all veBAL features without additional restriction: Governance power, gauge weight power, veBoost, protocol fees and any potential airdrop to veBAL holders.</p>
+<p>However, we need to be whitelisted to lock BPT-80BAL-20WETH, and this can take time, so the DAO started by using wrappers and might continue before asking the veBAL whitelist directly, depending on the result of this proposal. .</p>
+<p>After <a href="../../../t/pgm-17-treasury-management-1-formerly-pgp-17/275/">PGP 17</a>, the Paladin DAO deposited 2832,4 BAL single assets on Balancer to receive 1091,4 BPT swapped for 1103.14 auraBAL deposited on Union for 1101,38 uAuraBAL temporarily, which allowed the DAO to autocompound auraBAL earnings.</p>
+<p><strong>Breakdown of uAuraBAL earnings:</strong><br>
+Deposit balance vs current auraBAL balance: 1103,14 → 1306,33 = 203,19 auraBAL</p>
+<p><strong>uAuraBAL voting power:</strong><br>
+None. As the treasury bought auraBAL, the voting power and veBoost are traded for more yield, which prevents from voting on Quests &amp; earning bribes.<br>
+Even if the auraBAL APR is currently higher than the veBAL one and with an automated management, it’s mostly because of the auraBAL migration recently, so APR should decrease soon.</p>
+<p>auraBAL current APR:</p>
+<ul>
+<li>30.5% paid in AURA</li>
+<li>27.3% paid in BAL from all BAL captured by AURA</li>
+<li>0.2% paid in bb-a-USD from protocol fees</li>
+</ul>
+<p>veBAL current APR:</p>
+<ul>
+<li>Gauge weight power: 27-35% APR in bribes</li>
+<li>1.35% in protocol fees paid in BAL &amp; bb-a-USD</li>
+<li>Governance power (Not priced)</li>
+<li>veBoost (Not priced yet, and could be delegated and used by Paladin DAO)</li>
+</ul>
+<p><strong>Several options to optimize the BAL holdings:</strong></p>
+<p><strong>1) Update to auraBAL Strategy:</strong> Exit Union but keep accumulating some BAL, AURA &amp; stables with the auraBAL holdings, until it’s big enough to lock on veBAL. In that case, the Locked tokens msig signers would compound BAL in auraBAL, lock all AURA in vlAURA and sell all bb-a-USD in WETH.</p>
+<p>vlAURA would be used to vote on Paladin Quests to earn bribes, either by voting on Paladin pools, or on other pools to earn various tokens in bribes that could be sold for WETH to diversify the treasury and prepare the veBAL migration.</p>
+<p><strong>Estimated yield for auraBAL &amp; vlAURA strategies:</strong><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/61ae69c974-0a02c00a8ff680fe5b0f3376f44e0d2e1c25ba0f.png" data-download-href="../../../assets/1dbf912975-1qyFlynjkkRvGZ3ZJqMEHZsq143.png" title="" rel="noopener nofollow ugc"><img src="../../../assets/61ae69c974-0a02c00a8ff680fe5b0f3376f44e0d2e1c25ba0f.png" alt="" data-base62-sha1="1qyFlynjkkRvGZ3ZJqMEHZsq143" width="602" height="94" role="presentation" data-dominant-color="EBEBEB"><div class="meta">
+<svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">948×156 10.4 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg>
+</div></a></div><br>
+*These calculations don’t take auto compounding into account.</p>
+<p>While it’s relatively limited as the liquidity is 12.2M$, there is still a risk that auraBAL can depeg if whales decide to massively sell some on the market to exit their positions.</p>
+<p><strong>2) Migrate to veBAL strategy (if whitelisted):</strong><br>
+Switch from (u)auraBAL to veBAL as soon as possible: In that case, the proposal would be published soon on Balancer governance. To simplify, the idea is to add the 20% equivalent in WETH and LP before locking. Several assets on the main Msig &amp; on the fee collector that can be sold to reach 2 ETH.</p>
+<p><strong>veBAL future position:</strong><br>
+<img src="../../../assets/808bedf296-e657a722ec60b27eff697bb5ee7f46061fecd21d.png" alt="" data-base62-sha1="wRHC2M6Jt1KqNWM3xb12CWIkzpz" width="440" height="131" role="presentation"><br>
+At this point, Paladin would control 0,0193% of the veBAL voting supply &amp; weekly emission + 0,0353% of the vlAURA supply.</p>
+<p>BAL LM emission controlled weekly (based on 2023 emission)</p>
+<ul>
+<li>2230 veBAL owned: Emission redirected = 23.48 BAL/Week</li>
+<li>959.29 veBAL managed with 3969 vlAURA: Emission redirected = 5.05 BAL/Week<br>
+Total BAL that could be redirected by Warlord: 28.53 BAL/Week</li>
+</ul>
+<p>**Estimated yield for veBAL &amp; vlAURA strategies:<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/28b9d69e97-76c476a5eedacb157863de759e9651e096e93346.png" data-download-href="../../../assets/5480929506-gWFghgcKCN742R4R5P9S0qazcV0.png" title="" rel="noopener nofollow ugc"><img src="../../../assets/28b9d69e97-76c476a5eedacb157863de759e9651e096e93346.png" alt="" data-base62-sha1="gWFghgcKCN742R4R5P9S0qazcV0" width="602" height="97" role="presentation" data-dominant-color="ECECEC"><div class="meta">
+<svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">949×154 10.1 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg>
+</div></a></div><br>
+*These calculations don’t take auto compounding into account.</p>
+<p>Both veBAL (once migrated) &amp; vlAURA would be used to vote on Paladin Quests to earn bribes, either by voting on Paladin pools, or on other pools to earn various tokens in bribes that would be sold for WETH to diversify the treasury and prepare the veBAL migration.</p>
+<p><strong>3) Keep the uAuraBAL strategy:</strong><br>
+Despite the set &amp; forget strategy auto compounding the auraBAL rewards on Union, this is not the best for the following reasons:</p>
+<ul>
+<li>Accumulating more auraBAL which has no voting power</li>
+<li>Not synergistic with Quest &amp; Warden (No votes/bribes &amp; no veBoost)</li>
+<li>Risk of auraBAL depeg</li>
+<li>5 of performance fee + 1% withdraw fee</li>
+</ul>
+<p><strong>Means:</strong> 2 ETH to buy using Quest fees (if veBAL)</p>
+<p><strong>Technical implementation:</strong></p>
+<ul>
+<li>Claim pending BAL on the Main Multisig and send to locked tokens Msig</li>
+<li>Start working on the Balancer whitelist proposal</li>
+</ul>
+<p>Then,</p>
+<ul>
+<li>If the auraBAL strategy is voted: Withdraw from Union and migrate all BAL for auraBAL</li>
+<li>If the veBAL Strategy is voted: Withdraw from Union, manually compound BAL earned for auraBAL until whitelist, lock aura rewards for vlAURA, sell all bb-a-USD for WETH and publish the whitelist proposal</li>
+<li>If the Union strategy is voted: Add all BAL for auraBAL, then deposit aurBAL for uauraBAL</li>
+</ul>
+<p><strong>Voting Options:</strong></p>
+<ul>
+<li>Update to auraBAL strategy</li>
+<li>Migrate to veBAL strategy if whitelisted</li>
+<li>Keep the uAuraBAL strategy</li>
+<li>Explore other strategies</li>
+<li>Abstain</li>
+</ul>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div>
+<div class="poll-container">
+<div class="poll-title">Which strategy for BAL holdings ?</div>
+<ul>
+<li data-poll-option-id="cba849390cd1bdbfc3725588ed7da487">Update to auraBAL strategy</li>
+<li data-poll-option-id="d9dab22fe1a0e9dfcbe665e35b0bc044">Migrate to veBAL strategy if whitelisted</li>
+<li data-poll-option-id="4f4e6a035a732894e1456433e9b44aff">Keep the uAuraBAL strategy</li>
+<li data-poll-option-id="200a9350a856ea60a2d877b8a6836edd">Explore other strategies</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<p>
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</p>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-01-02T21:31:55.773Z">02 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Given the withdrawal fees with uAuraBAL (1%) its, imo, more interesting to stay in AuraBAL directly on Aura (but in this case we take the depeg risk) or to wait for the whitelist</p>
+<p>It will depend on how long it takes to get the whitelist</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-01-02T21:39:34.559Z">02 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Not sure how long it will take either.<br>
+Imo we should publish the BAL wl proposal asap, move to auraBAL until it’s voted so at least we can vote with AURA rewards in vlAURA and farm more, then migrate to veBAL once whitelisted (by this time the auraBAL APR should have decreased anyway)</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-01-02T21:50:37.148Z">02 Jan 2023</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I’m in favor of going with the auraBAL strategy for the moment (with a stronger surveillance of the asset’s peg) to continue accruing BAL &amp; AURA and consolidate our position.<br>
+But I’m against trying to get he Whitelist for the current Locker Multisig, because having the tokens locked in this Multisig for a long period (here 1 year max to always have full voting power) will block us from sending those BAL to the Sister DAO when the initiative will be launched (update to come soon), and forcing us to wait the decay for that lock, losing voting power over time to unlock the tokens and send them to the subDAO (making it less efficient in term of controlled voting power).<br>
+For that reason, I’m more in favor of going with the auraBAL strategy for now, and prepare the demand for a Whitelist when the subDAO will be launched instead.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-01-03T09:11:33.158Z">03 Jan 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>That’s right, I had totally forgotten about this sisterDAO thing haha</p>
+<p>So yes 100% for the auraBAL strategy and keep an eye on the peg</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-01-03T10:26:49.843Z">03 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>This one is less straight-forward than with CRV.<br>
+The uAuraBAL strategy is extremely cool but doesn’t fit our current needs. Balancer Quest needs access to more voting power if we want to keep growing. I agree with <span class="mention" title="kogaroshi">@Kogaroshi</span> that a WL would not be relevant for the time being which means that our options are:</p>
+<ul>
+<li>Either swapping our auraBAL for sdBAL (and have the same problems than with our sdCRV + Union exit fee + auraBAL slippage).</li>
+<li>staking auraBAL (59% APR)</li>
+<li>provide auraBAL/80-20BALETH liq. (60%)</li>
+</ul>
+<p>The last two options will help us accumulate Aura, which seem like a positive alternative since we can lock &amp; vote with it immediately.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c46a9c858b-211_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Tomo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-01-05T17:23:40.347Z">05 Jan 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>This discussion seems pretty clear, auraBAL sounds like the best option for our needs atm.</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2023-01-10T11:15:20.536Z">10 Jan 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I’d argue we haven’t had the conversation for acquiring Tetu instead.<br>
+The problem with auraBAL is that it is illiquid and might stay this way for some time, which will hinder our goals since what we currently need on Balancer is votes.</p>
+<p>My thought is the following:</p>
+<ul>
+<li>Buy Tetu with our BAL when the price is is lower than the underlying $/vote (taking dilution of the extra lock pressure we create into account) with a max of 50M% of our acquired BAL;</li>
+<li>Buy Aura with our BAL when the price is is lower than the underlying $/vote (taking dilution of the extra lock pressure we create into account) with a max of 50M% of our acquired BAL;</li>
+<li>Remove uAuraBAL from Union and stake to start farming AURA</li>
+</ul></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2023-01-10T12:12:08.294Z">10 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="8" data-topic="338">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<ul>
+<li>Buy Tetu with our BAL when the price is is lower than the underlying $/vote (taking dilution of the extra lock pressure we create into account) with a max of 50M% of our acquired BAL;</li>
+<li>Buy Aura with our BAL when the price is is lower than the underlying $/vote (taking dilution of the extra lock pressure we create into account) with a max of 50M% of our acquired BAL;</li>
+</ul>
+</blockquote>
+</aside>
+<p>Agree on this, from my calculations 1$ of veTETU controls 3.4$ of veBAL, and 1$ of vlAURA controls 2.2$ of veBAL, and while AURA is illiquid (~11M liquidity), TETU is even more (~3.2M liquidity), so splitting the unallocated BAL between both to optimize voting power seems the best option to avoid being all in on 1 protocol.</p>
+<aside class="quote no-group" data-username="Figue" data-post="8" data-topic="338">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Remove uAuraBAL from Union and stake to start farming AURA</p>
+</blockquote>
+</aside>
+<p>When I looked at veTETU, I noticed that the tetuBAL-BAL is farming at 115% APR, which is more than twice the auraBAL one (52% APR)<br>
+If we’re considering to start a strategy with veTETU, farming some can be quite interesting too, especially considering that we can merge/split locks if needed.</p>
+<p>In this case we could leave 50% of the auraBAL farming on AURA and more 50% to tetuBAL.<br>
+Also since it’s on Polygon, if voted we’ll need to create a Polygon Multisig, and bridge BAL to buy TETU and potentially tetuBAL</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2023-01-13T19:53:06.311Z">13 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Ok so let’s recap the proposal and put it to vote folks!</p>
+<ul>
+<li>Stay in uAuraBAL</li>
+<li>Exit uAuraBAL and farm AURA</li>
+<li>Sell half uAuraBAL over time (to avoid slippage) and lock in tetuBAL</li>
+</ul>
+<ul>
+<li>
+</li>
+</ul>
+<ul>
+<li>Lock BAL in locker</li>
+<li>Swap BAL for AURA</li>
+<li>Swap BAL for Tetu</li>
+<li>Swap 50% of BAL for Aura and 50% for Tetu if they have a higher $/vote than veBAL</li>
+</ul></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2023-01-13T20:00:57.959Z">13 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Vote is now live: <a href="https://snapshot.org/#/palvote.eth/proposal/0x7a9f893f6006898b65d45a13403459cbd91016758acd51bd5ce1b644e37bb97a" class="inline-onebox">Snapshot</a></p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2023-01-13T20:35:13.019Z">13 Jan 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum for PGM-27: 473484 hPAL votes</p>
+<p><img src="../../../assets/fbe5bc5c26-89d58180c5e2dac216ad4344e70efaf8dd5f62ae.png" alt="image" data-base62-sha1="jFkQyrH7hk870d2xa5q9lCD7Ck6" width="438" height="163"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov Framework</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,3156562,892
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,315 656
+PGM,15,00%,473 484
+PIP,20,00%...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p>(Ps: Small typo on the last snapshot option, ofc it’s DCA swap from BAL to both 50% AURA &amp; 50% TETU, it’s written properly in the TLDR)</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2023-01-13T20:42:10.392Z">13 Jan 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Not a typo, snapshot votes are limited to 32 characters =/ but yes, ty for precision</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-25-treasury-management-3-1/337/"><span class="pn-l">Previous</span>PGM-25: Treasury Management #3.1</a><a class="pn next" href="../../../t/about-the-paladin-integration-request-pir-category/343/"><span class="pn-l">Next</span>About the Paladin Integration Request (PIR) category</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

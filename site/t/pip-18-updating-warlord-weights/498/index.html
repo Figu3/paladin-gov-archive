@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-18: Updating Warlord weights — Paladin Governance</title>
+<meta name="description" content="Summary: update weight in order to rebalance Warlord Context: When Warlord was released, weights were chosen for CVX &amp;amp; AURA to mint WAR, based on the value of each token and th">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pip-approved/26/">PIP - Approved</a>
+      <span class="code mono">PIP-18</span>
+    </div>
+    <h1>PIP-18: Updating Warlord weights</h1>
+    <p class="tmeta mono">
+      16 October 2023 &middot;
+      11 posts &middot;
+      864 views &middot;
+      8 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-10-16T16:16:26.328Z">16 Oct 2023</time>
+      <span class="likes" title="5 likes">&hearts; 5</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Summary: update weight in order to rebalance Warlord</p>
+<p><strong>Context:</strong><br>
+When Warlord was released, weights were chosen for CVX &amp; AURA to mint WAR, based on the value of each token and their yield at the time.<br>
+After some time, prices and yield have shifted, and the current weights do not reflect the correct values anymore, making it less than interesting to mint WAR using CVX today.</p>
+<p><strong>Rationale:</strong><br>
+To solve this issue, we propose to change the current weights for both assets, calculated to reflect the price of each, in a fashion so the total of CVX &amp; AURA held still match the total WAR Supply.<br>
+And we propose to start a program where the weights in Warlord could be changed every month, if needed, following the same calculation logic.</p>
+<p>The new weights are calculated with the aim of having a ratio between the CVX weight and the AURA weight matching as closely as possible the ratio between CVX price &amp; AURA price.</p>
+<pre><code class="lang-auto">tW =&gt; total WAR supply
+tCVX =&gt; total CVX in Locker contract
+qCVX =&gt; amount of CVX in the redeem queue
+tAURA =&gt; total AURA in Locker contract
+qAURA =&gt; amount of AURA in the redeem queue
+
+wCVX =&gt; CVX weight
+wAURA =&gt; AURA weight
+
+tW = ((tCVX - qCVX) * wCVX) + ((tAURA - qAURA) * wAURA)
+</code></pre>
+<p>The goal of this calculation is to find the best combo of wCVX &amp; wAURA that fits the desired goal (ratio between wCVX &amp; wAURA matching the ratio between price of both assets), and the weights applied does not create a situation where part of supply of the WAR is not backed by any token (if the weights applied to current amounts of CVX &amp; AURA in the protocol gives a smaller calculated WAR supply than the real WAR supply)</p>
+<p>For the 1st change of weights, based on the current state of Warlord &amp; the prices, we recommend the following weights :<br>
+CVX weight  : 1.5475<br>
+AURA weight : 0.4588389<br>
+(If the prices or state of Warlord changes while discussing &amp; voting this proposal, a new set of updated weights will be posted here to be considered)</p>
+<p><strong>Means:</strong><br>
+None</p>
+<p><strong>Voting options:</strong><br>
+For / Against / Abstain</p>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><ul>
+<li data-poll-option-id="3b5de5b5de94fcfa815a43238ade643e">For</li>
+<li data-poll-option-id="5e6fefa6f9ab192a314175ebbd6d6447">Rework</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/eb86f07659-235_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xtekgrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-10-17T06:26:22.841Z">17 Oct 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I speak in my name and as Tholgar’s.</p>
+<p>This seems like an very good and needed update to Warlord so we totally support this proposal and are eager to see this go live.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/ea925da77f-323_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">alex_eth</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-10-17T13:22:18.924Z">17 Oct 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for the proposal, I will support this change for Warlord as it fits with the current state of the product.</p>
+<p>For the weight updates we could define a range where we do nothing and as soon as it is outside we do the update based on this formula.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/1569f201ee-325_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xmemorygrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-10-18T16:23:06.432Z">18 Oct 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Personally, I think it makes totally sense for an index as warlord to gets its underlying ratios rebalanced.</p>
+<p>Speaking from Tholgar’s point of view, it is also a useful proposal as it might attract more CVX holders.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-10-18T16:32:22.094Z">18 Oct 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for this proposal !</p>
+<p>It make sense, I support updating the Warlord ratios for CVX &amp; AURA.</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-10-19T10:04:46.578Z">19 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><ul>
+<li>
+<p>I am currently calculating a split of 18% CVX and 82% Aura, instead of the redeem weights of 11.62% CVX and 88.38% AURA shown on the front.  I assume it’s because I didn’t consider what is already in the redeem queue?</p>
+</li>
+<li>
+<p>Is it possible to see the queue anywhere? (number of tokens and how much time is left on that lock?)</p>
+</li>
+</ul>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="1" data-topic="498">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>making it less than interesting to mint WAR using CVX today.</p>
+</blockquote>
+</aside>
+<p>Is that really the case though?<br>
+I understand that on a first look it it seems disadvantageous to deposit CVX because you overpay the theoretical value of WAR tokens by 37%, whereas with AURA you currently underpay by 8%.  But the deposit/lock of CVX/AURA also changes the composition of the assets backing the WAR token so in terms of value, the impact is not as significant.</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="1" data-topic="498">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>goal of this calculation is to find the best combo of wCVX &amp; wAURA that fits the desired goal (ratio between wCVX &amp; wAURA matching the ratio between price of both assets),</p>
+</blockquote>
+</aside>
+<p>If I understand correctly (and from previous discussions), we are not targeting a specific allocation for each tokens. (such as a 50-50 split or 75-25 split), the objective is only to periodically readjust the weights so that you end up minting the same amount of WAR tokens, whether you deposit 1000$ worth of AURA or CVX.</p>
+<aside class="quote no-group quote-modified" data-username="Kogaroshi" data-post="1" data-topic="498">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>…the weights applied does not create a situation where part of supply of the WAR is not backed by any token (if the weights applied to current amounts of CVX &amp; AURA in the protocol gives a smaller calculated WAR supply than the real WAR supply)</p>
+</blockquote>
+</aside>
+<p>Can you please elaborate on that?  I don’t think that would ever be possible…  I assume this is just badly worded?</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/21a46cc5b3-354_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Lonjon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-10-19T15:31:24.467Z">19 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>In my opinion it is a really good idea to update those ratios !<br>
+thanks for this proposal</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2023-10-23T18:03:28.629Z">23 Oct 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey, sorry for the delay</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="6" data-topic="498">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Is it possible to see the queue anywhere? (number of tokens and how much time is left on that lock?)</p>
+</blockquote>
+</aside>
+<p>Not yet, it’s something we could add in the UI. The only way is to check directly from the contracts.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="6" data-topic="498">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Is that really the case though?<br>
+I understand that on a first look it it seems disadvantageous to deposit CVX because you overpay the theoretical value of WAR tokens by 37%, whereas with AURA you currently underpay by 8%. But the deposit/lock of CVX/AURA also changes the composition of the assets backing the WAR token so in terms of value, the impact is not as significant.</p>
+</blockquote>
+</aside>
+<p>Because WAR is mainly backed by AURA rn, and because of the genesis ratios, for the same $value of deposit you get less WAR via CVX is what I meant, and coupled with the fact that your WAR potential redeem becomes mainly AURA, the feedback we got told us that for CVX holder it’s less interesting to deposit CVX to mint.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="6" data-topic="498">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>If I understand correctly (and from previous discussions), we are not targeting a specific allocation for each tokens. (such as a 50-50 split or 75-25 split), the objective is only to periodically readjust the weights so that you end up minting the same amount of WAR tokens, whether you deposit 1000$ worth of AURA or CVX.</p>
+</blockquote>
+</aside>
+<p>Yes, the goal is to have weights reflecting the value between each token as week as the composition of the WAR index at the time of calculation.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="6" data-topic="498">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Can you please elaborate on that? I don’t think that would ever be possible… I assume this is just badly worded?</p>
+</blockquote>
+</aside>
+<p>This is the tricky part when changing the weights, we want ratios so that the current total supply is WAR is still reflecting the assets held in Warlord, so that all WAR token is backed by the same amount of CVX &amp; AURA, and that enough of both token are currently held in Warlord to cover all redeem of all the WAR tokens.<br>
+As we base our weight calculation on the ratio between the price of both assets, if one of the ratio is round up, it would mean some WAR tokens are actually not backed by enough CVX &amp; AURA, so we prefer a case were a negligible small amount of CVX &amp; AURA are not matched by WAR rather than the other case, with of course the best case were all assets match the total WAR supply to the exact wei.<br>
+So what I meant previously is we consider this safeguard while calculating so we avoid any case were the last redeemed WAR still give you the correct amount of CVX &amp; AURA (although we’re not hoping for a case were all WAR is ever redeemed <img src="../../../assets/1294dfc2a7-smile.png" title=":smile:" class="emoji" alt=":smile:" loading="lazy" width="20" height="20">)</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2023-10-25T21:27:42.240Z">25 Oct 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for the reply, and sorry my delay as well! <img src="../../../assets/068fde6ad6-rofl.png" title=":rofl:" class="emoji" alt=":rofl:" loading="lazy" width="20" height="20"></p>
+<p>It’s much clearer for me now thanks to your explanation and the very good documentation on the site.  I was able to decipher the logic for getTokenWeights in the redeemer contract.  I didn’t expect the calculation of the redeem weights to use the initial weights (0.5 for Aura &amp; 1 for CVX) and applying them to the balance of locked CVX and AURA (reduced by the amounts already queued for withdrawal).</p>
+<p>I think that changing the weights to be as close as possible to the current market prices makes sense for new minters of WAR.  As mentioned before, CVX holders currently do not want to mint WAR if they will take an immediate 30% hit, so that needs to be addressed.  Ideally you should mint the exact same number of WAR tokens for a given monetary value, regardless of whether the deposit was made in CVX or AURA.<br>
+I am just concerned that changing the weights might have a undesired impact on the redemption weights.</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2023-10-26T11:09:05.021Z">26 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Vote is now live: <a href="https://signal.paladin.vote/#/proposal/0xbbe6fe0dd1413391a8198b75b44457b967c1d090a127e313131a294b95e4f1dc" class="inline-onebox">Snapshot</a></p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2023-10-26T11:14:11.028Z">26 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum PIP-18: 891 594 votes</p>
+<p><img src="../../../assets/8521a4b5a4-ff3dba993218953145264ce1091078601bf6ac74.png" alt="image" data-base62-sha1="ApY0wLgtU5xo0e4RWMA38zdVlcg" width="487" height="183"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,4 457 969,72
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,445 797
+PGM,15,00%,668 695
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-42-allocating-a-budget-to-a-gauge-market-making-budget-on-curve/497/"><span class="pn-l">Previous</span>PGM-42: Allocating a budget to a Gauge Market Making budget on Curve</a><a class="pn next" href="../../../t/pip-20-whitelisting-process-for-tokenomics-emissions/504/"><span class="pn-l">Next</span>PIP-20: Whitelisting process for tokenomics emissions</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

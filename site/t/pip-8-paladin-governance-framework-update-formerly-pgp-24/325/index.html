@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-8 : Paladin Governance Framework update (Formerly PGP-24) — Paladin Governance</title>
+<meta name="description" content="Summary Proposal to improve the Paladin Governance framework Context The Paladin Governance framework currently have the following categories: PGP : Paladin Governance Proposal : T">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pip-approved/26/">PIP - Approved</a>
+      <span class="code mono">PIP-8</span>
+    </div>
+    <h1>PIP-8 : Paladin Governance Framework update (Formerly PGP-24)</h1>
+    <p class="tmeta mono">
+      28 November 2022 &middot;
+      18 posts &middot;
+      1562 views &middot;
+      5 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2022-11-28T17:43:15.505Z">28 Nov 2022</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p><strong>Summary</strong><br>
+Proposal to improve the Paladin Governance framework</p>
+<p><strong>Context</strong><br>
+The Paladin Governance framework currently have the following categories:</p>
+<ul>
+<li>PGP : Paladin Governance Proposal : Treasury allocations, change of parameters, partnerships</li>
+<li>PCM : Paladin Constitution Modification : Change the Paladin Constitution (20% Quorum)</li>
+<li>PURe : Paladin Upgrade Request : Addition of new dApps to be managed by the DAO or large modification of the Paladin codebase</li>
+<li>PPP : Paladin Partner Program : Create a framework to whitelist partners to host a front end of Paladin’s dapps or use our software for internal use.</li>
+</ul>
+<p>Paladin governance evolved since the first framework implementation. Some categories are not very used until now (eg:PCM), and others were created for a specific goal but included different topics (eg: modifying Quest fees in the Partner program category)</p>
+<p>The new categories intend to group vote types by theme and risk exposure for Paladin in order to have a correlated level of parameters and voting duration. This will be done with an update of the scope and parameters for each category.</p>
+<p><strong>Rationale</strong></p>
+<p><strong>A) Reminder of the required information for any proposal type</strong></p>
+<p><em><strong>Governance forum post:</strong></em> Each proposal should be posted on the forum for at least 48h which allows the community to give feedback, propose changes, and vote on a sentiment poll. Forum topics also need to reach some consensus before posting on snapshot.</p>
+<p>Proposal type, number and name: Each proposal must be easily identifiable and classified :</p>
+<ul>
+<li>
+<em><strong>Type:</strong></em> This will be detailed in the second part of the proposal</li>
+<li>
+<em><strong>Name:</strong></em> The name must be the same on the forum post and snapshot (Max 10 words)</li>
+<li>
+<em><strong>Number:</strong></em> Each topic needs a n° to identify the post order on the forum &amp; on snapshot</li>
+</ul>
+<p><em><strong>Summary:</strong></em> Short description of the proposal (1-2 sentences max)<br>
+<em><strong>Rationale:</strong></em> Detailed explanation of the proposal<br>
+<em><strong>Means:</strong></em> Resources needed for this proposal (if any)</p>
+<ul>
+<li>Human resources: Special skills required (Dev or others)</li>
+<li>Treasury resources: Proposal cost, % of the treasury required</li>
+</ul>
+<p><em><strong>Voting options:</strong></em> List the options available on the snapshot vote, including an “Abstain” one.</p>
+<p><em><strong>B) Proposition of new categories</strong></em></p>
+<p>The different types of proposals depend on the subject discussed and the importance for the protocol.</p>
+<p>Each category could have a different duration and quorum, however the Paladin quorum is currently set up at 15% and can’t be updated for each proposal as the governance is off chain on snapshot.<br>
+To verify, we could calculate and add the quorum to each proposal, we can discuss if this would be relevant in the comments.</p>
+<p>This proposal aims to focus on 4 categories: PIR, PGM and PIP and PEP. The categories PUR, ¨PCM and PPP would be deleted and included in the ones selected.</p>
+<p><em><strong>Why remove the PUR and PCM categories ?</strong></em><br>
+The PCM category is only about Paladin constitution, and is the only vote with a higher quorum than any other topic. As updating it represents an important improvement, I propose to move it to the PIP category (described below)</p>
+<p>The PURe is a category that included several topics that could be added partially in PGM and partially in PIR (described below)</p>
+<p><em><strong>Why remove the PPP category ?</strong></em><br>
+The PPP framework started in the PURe category, offering to external projects the possibility to host a Quest front end Integration. Later on it was used to vote on a launch partner program with a protocol that did not follow their part of the deal. The others votes were updates of the Quests fees.</p>
+<p>I suggest moving the front end hosting/partnerships in PIR and protocol fees updates in PIP.</p>
+<ul>
+<li>
+<p><strong>Paladin Integration Request (PIR)</strong><br>
+PIRs are mainly focus on integrations and would regroup several topics such as :</p>
+</li>
+<li>
+<p>Partnerships (initially included in PGP)</p>
+</li>
+<li>
+<p>Front end hosting/Integration request (initially included in PPP)</p>
+</li>
+<li>
+<p>Whitelist of DAO/Contracts to lock hPAL (New)</p>
+</li>
+<li>
+<p>Support of a new asset on Paladin Lending (New)</p>
+</li>
+<li>
+<p>Support of a new veToken on Warden (New)</p>
+</li>
+<li>
+<p>Whitelist a new token as reward on Quest (New)</p>
+</li>
+</ul>
+<p>Additional informations required for a PIR:</p>
+<ul>
+<li>
+<em><strong>Project Presentation:</strong></em> (After summary)</li>
+<li>Protocol name, app link and TVL</li>
+<li>Asset TVL (If new asset on Paladin or Warden)</li>
+<li>Docs &amp; audit(s) links</li>
+<li>Twitter/Discord/Telegram/Lens links and community sizes</li>
+</ul>
+<p>Considering that integrations proposals could happen a lot in the future, and that the risk for the protocol is lower than other proposal types, we could consider the following parameters:</p>
+<ul>
+<li>
+<em><strong>Admin:</strong></em> Team multisig</li>
+<li>
+<em><strong>Quorum:</strong></em> 10% of the hPAL total supply (vs 15% currently)</li>
+<li>
+<em><strong>Voting duration:</strong></em> 3 days</li>
+</ul>
+<p><strong>Paladin Governance Management (PGM)</strong><br>
+PGMs are mainly about the treasury, the DAO organization and common governance proposals such as PGP 11. It would regroup several topics such as:</p>
+<ul>
+<li>Treasury allocation strategy &amp; allocations</li>
+<li>POL Management</li>
+<li>DAO expenses (operational costs, quests…)</li>
+<li>Tokens swaps / D2D swaps</li>
+<li>Contributors/Dao committees rewards</li>
+<li>Liquidity Mining adjustments (Included, then removed after starting optimistic votes)</li>
+<li>Bounties/Grants budgets</li>
+<li>Common Governance proposals (ex: Paladin Visual Identity)</li>
+</ul>
+<p>Additional informations required for a PGM:</p>
+<ul>
+<li>
+<em><strong>Context:</strong></em> (After summary)</li>
+</ul>
+<p>Removed from the PGMs scope :</p>
+<ul>
+<li>Partnerships (PIRs)</li>
+<li>Parameters update (moved to the next category)</li>
+<li>Election of DAO committee and Multisig signers (moved to the next category)</li>
+</ul>
+<p>PGMs mostly concern the protocol treasury and governance management, which is why it might be best to define more conservative parameters than PIRs:</p>
+<ul>
+<li>
+<em><strong>Admin:</strong></em> Community multisig</li>
+<li>
+<em><strong>Quorum:</strong></em> 15% of the hPAL total supply</li>
+<li>
+<em><strong>Voting duration:</strong></em> 5 days (vs 3 days currently)</li>
+</ul>
+<p><strong>Paladin Improvement Protocol (PIP)</strong><br>
+PIPs are about the most important modifications either on the protocol directly, on the DAO, on the constitution or on the governance framework.</p>
+<p>The PIPs would regroup several topics such as:</p>
+<ul>
+<li>New dApps managed by the DAO (Initially PURe category)</li>
+<li>Modification of the smart contract parameters (Initially in PGP category)</li>
+<li>Large modification on the codebase (Initially in PURe category)</li>
+<li>Modification of the protocols fees (Initially in PPP for Quest)</li>
+<li>Deployment of new versions of the protocols (New)</li>
+<li>DAO committees &amp; Multisig signers election or modification (Initially in PGP category)</li>
+<li>Change the Paladin Constitution (Initially PCM category)</li>
+<li>Modification of the governance framework (New)</li>
+<li>Deprecate a Paladin Lending Pool (New)</li>
+<li>Unlist a Warden Whitelisted Token (New)</li>
+<li>Minimum holding to post on snapshot (New) ?</li>
+</ul>
+<p>Additional information required for a PIP:</p>
+<ul>
+<li>
+<em><strong>Context:</strong></em> What’s the modification and why it’s needed.</li>
+<li>
+<em><strong>Technical implementation:</strong></em> Highlight the technical implementations of this proposal if any.</li>
+</ul>
+<p>PIPs are the most critical and important types of proposals, as it’s directly about the core products or a major change in constitution/ governance framework. For this reason, we should consider more conservative parameters than other categories:</p>
+<ul>
+<li>
+<em><strong>Admin:</strong></em> Team multisig (for the 5 starting points) or Community Msig (for the 4 following)</li>
+<li>
+<em><strong>Quorum:</strong></em> 20% of the hPAL total supply (vs 15% currently except PCM already 20%)</li>
+<li>
+<em><strong>Voting duration:</strong></em> 7 days (vs 3 days currently)</li>
+</ul>
+<p><strong>PEP: Paladin Emergency Protocol</strong><br>
+Considering the importance of timing in certain situations, this category was recently brought to Paraswap Governance and aims to prepare the DAO for any potential emergency action that might have to be done.</p>
+<ul>
+<li>
+<em><strong>Tier 1</strong></em><br>
+<strong>Scope:</strong> User funds are at risk<br>
+<strong>Actions:</strong> Immediate intervention by pausing the system, then a community discussion + PEP 24h vote time for further actions. Since the admin rights are held by the Paladin Core multisig at the moment, only the Core Team will be able to pause the contracts and should release a postmortem on the forum.</li>
+</ul>
+<p>However, we could consider electing a Governance committee to take this function and further decentralize the protocol ownership in the future.</p>
+<ul>
+<li>
+<em><strong>Tier 2</strong></em><br>
+<strong>Scope:</strong> Risk on protocol economic activity (eg: Bug on Warden allowing to keep a boost after the renting period, bug on Quest allowing to be in several ones at the same time etc, or any economic attack/exploit possible)</li>
+</ul>
+<p><strong>Actions:</strong> 6-12h feedback emergency on the discord/forum then PEP 24h vote time. If the attack happens 24h before the distribution, the reaction should be immediate and follows the same process as Tier-1. The action should be to pause the compromised module only, if possible. A post mortem is also needed in this case.</p>
+<ul>
+<li>
+<em><strong>Admin:</strong></em> Team multisig</li>
+<li>
+<em><strong>Quorum:</strong></em> 5% of the hPAL total supply (vs 15% currently)</li>
+<li>
+<em><strong>Voting duration:</strong></em> 1 day (vs 3 days currently)</li>
+</ul>
+<p><strong>Means:</strong> No resources needed<br>
+<strong>Technical implementations:</strong></p>
+<ul>
+<li>Archive PURe, PCM and PPP categories</li>
+<li>Create PIR, PIP and PEP categories</li>
+<li>Rename PGP in PGM category</li>
+</ul>
+<p><strong>Voting Options:</strong></p>
+<ul>
+<li>Yes, accept the governance framework update</li>
+<li>No, rework the proposal</li>
+<li>Abstain</li>
+</ul>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div>
+<div class="poll-container">
+<div class="poll-title">Should we update the Paladin Governance framework ?</div>
+<ul>
+<li data-poll-option-id="277962ea3b8227e06ed3eb378fbdba0d">Yes</li>
+<li data-poll-option-id="720aa6324194f0ccd395b3cd0ed76f0e">No</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<p>
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</p>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/22b016a4b2-213_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">StephaneSG</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2022-11-29T14:32:04.274Z">29 Nov 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>What a great and comprehensive work!<br>
+It would simplify the understanding of the governance framework IMHO…</p>
+<p>Take care!</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2022-12-04T10:12:17.115Z">04 Dec 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thank you for this massive work showing a wealth of experience in the art of governance.<br>
+Generally in favor of such framework with a few exceptions:</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="1" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Whitelist a new token as reward on Quest (New)</li>
+</ul>
+</blockquote>
+</aside>
+<p>I’m against this for the time being as it would slow down our BD efforts by at least a week each time.</p>
+<ul>
+<li>In which cateogries would governance elections go?</li>
+</ul>
+<p>I’m also worried the current proposal complexifies an already too complex format, do we have a way to standardize this a bit more? Or is this simple enough and we just need a recap in a table?</p>
+<p>Also, having " different quorums means we need 3 different snapshot spaces? A big topic we are tackling internally is simplifying community UX by reducing the number of platforms members need to access to get a full picture. I’m not sure this would contribute to such efforts in its current form</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2022-12-05T08:02:31.046Z">05 Dec 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="3" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I’m against this for the time being as it would slow down our BD efforts by at least a week each time.</p>
+</blockquote>
+</aside>
+<p>Agree it make sense to add this later as not very important</p>
+<aside class="quote no-group" data-username="Figue" data-post="3" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>In which cateogries would governance elections go?</p>
+</blockquote>
+</aside>
+<p>I added this in PIP as I believe Governance committees, multisig signers etc are very important as it defines who “controls” the treasury, or the contracts admin once transfered.</p>
+<p>For sure I can do a recap table and if anyone has questions please dont hesitate guys it’s a very important topic.</p>
+<aside class="quote no-group" data-username="Figue" data-post="3" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Also, having " different quorums means we need 3 different snapshot spaces? A big topic we are tackling internally is simplifying community UX by reducing the number of platforms members need to access to get a full picture. I’m not sure this would contribute to such efforts in its current form</p>
+</blockquote>
+</aside>
+<p>About this point, I was thinking to calculate and add the Quorum on each proposal, so we dont need different snapshot spaces, wdyt ?</p>
+<p>We can probably automatise something in a doc so everyone can access current quorums anytime.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/22b016a4b2-213_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">StephaneSG</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2022-12-05T13:45:05.659Z">05 Dec 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>A recap table is a very good idea!<br>
+It will allow to see the logic of the classification: differentiation of subjects and validity requirements of decisions between categories.</p>
+<p>Snapshot, when not integrated in an automation framework (Zodiac…), still needs to be interpreted “by hand” by humans: the quorum could be present in the proposal, as proposed by <span class="mention" title="dydymoon">@Dydymoon</span> and thus a requirement transparently submitted to human interpretation (Quorum reached or not…).</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/f0d06d646a-255_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kene_StableLab</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2022-12-05T15:14:22.976Z">05 Dec 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>This is a comprehensive governance framework that will solve a lot of problems for Paladin before they really have to come up. Great Job!</p>
+<p>I applaud the emphasis laid on moving PCM to PIP, I think Paladin’s Constitution is a fundamental document and a change to it is a major improvement.</p>
+<p>I also think we should calculate the quorum for each proposal, we don’t need 3 different snapshot spaces, a quorum calculator can be built with Dune Analytics, this is something I have seen being used in Index Coop Governance.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2022-12-05T17:01:14.949Z">05 Dec 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="4" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>About this point, I was thinking to calculate and add the Quorum on each proposal, so we dont need different snapshot spaces, wdyt ?</p>
+<p>We can probably automatise something in a doc so everyone can access current quorums anytime.</p>
+</blockquote>
+</aside>
+<p>That seems very cumbersome, Ideally we should have only one quorum point, at max a second for exceptional proposals.</p>
+<p>Does anyone feel it would add extra complexity ? If not we’ll move to a vote</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c46a9c858b-211_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Tomo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2022-12-05T19:14:35.087Z">05 Dec 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Great work Dydy! The new proposal types clarify a lot of actions. I also agree a table would list out the new structure well.</p>
+<p>Second that we should avoid creating extra spaces at all costs, would create unnecessary complexity. If there’s no good way of managing multiple quorums I think keeping it at 15% could be an acceptable compromise.</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/22b016a4b2-213_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">StephaneSG</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2022-12-06T10:14:50.116Z">06 Dec 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Maybe, you and <span class="mention" title="figue">@Figue</span> are both right…<br>
+The proposed Quorum was:<br>
+10% for PIR,<br>
+15% for PGM,<br>
+20% for PIP,<br>
+5% for PEP.</p>
+<p>Maybe the first 3 could be set to 15%, to avoid complexity, even if the difference in consequences for the protocole make it understandable to have increasing quorum.</p>
+<p>What is your take for the Emergency protocol?<br>
+Wouldn’t a higher quorum slow down any emergency process and even block some important decisions?<br>
+What would be the right Quorum, fitted for a 24h decision ?</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c46a9c858b-211_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Tomo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2022-12-06T15:39:28.480Z">06 Dec 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>PEPs are an interesting scenario. I think we should view it more as a consensus check given how time sensitive an emergency can be (hours can be too long in some cases). Which is kind of the same rationale of giving it a lower quorum. Also the admin is still the team multi-sig, which isn’t an ideal set up but it works for these cases.</p>
+<p>When governance is fully on-chain it’ll be essential to have this parameter well tuned.</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/22b016a4b2-213_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">StephaneSG</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2022-12-06T15:45:25.597Z">06 Dec 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>In each scenario, it’s 1. action and 2. Discussion&amp;vote.<br>
+It’s an equilibrium between time sensitive mesures and enough communication and community implication towards the final result : correcting the problem.</p>
+<p>And if gouvernance is fully on-chain, you’ll most certainly have a “guardian commitee” that would have the responsability to pause the system in case of emergency, before the discussion/vote/resolution.</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2022-12-08T13:45:12.397Z">08 Dec 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="7" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>That seems very cumbersome, Ideally we should have only one quorum point, at max a second for exceptional proposals.</p>
+</blockquote>
+</aside>
+<p>I asked Kipit and he can ship a dashboard updating the circulating supply &amp; Quorums if needed, which would make updating the Quorum in a proposal very easy as it would only need to copy the right amount of vote needed at the time of the snapshot subscription as it would become a mandatory mention for each post</p>
+<aside class="quote no-group" data-username="Tomo" data-post="8" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/e0b385de10-211_2.png" class="avatar"> Tomo:</div>
+<blockquote>
+<p>Great work Dydy! The new proposal types clarify a lot of actions. I also agree a table would list out the new structure well.</p>
+</blockquote>
+</aside>
+<p>Thanks ! Sure i’ll post this asap</p>
+<aside class="quote no-group" data-username="Tomo" data-post="8" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/e0b385de10-211_2.png" class="avatar"> Tomo:</div>
+<blockquote>
+<p>Second that we should avoid creating extra spaces at all costs, would create unnecessary complexity. If there’s no good way of managing multiple quorums I think keeping it at 15% could be an acceptable compromise.</p>
+</blockquote>
+</aside>
+<p>Yeah agree, i’d say we basically have 4 possibility here:</p>
+<ul>
+<li>We use different spaces (I think we all agree about this not really being an option)</li>
+<li>We use sub spaces (it would be all related to Paladin but it’s different spaces too, so it could confuse people so probably not the best too)</li>
+<li>We stay to 15% for PIR, PGM, PIP and 5% for PIP, even if action would already be taken (not an issue for now as the circulating supply is low, but it could become one in the future)</li>
+<li>We create an automated dashboard so we can update exact quorums over time (requires an additional step of checking the dashboard when writing proposals)</li>
+</ul>
+<aside class="quote no-group" data-username="StephaneSG" data-post="9" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/a1c862fa51-213_2.png" class="avatar"> StephaneSG:</div>
+<blockquote>
+<p>Maybe the first 3 could be set to 15%, to avoid complexity, even if the difference in consequences for the protocole make it understandable to have increasing quorum.</p>
+</blockquote>
+</aside>
+<p>Agree, that’s the main goal of separate quorums</p>
+<p>Really glad to see some discussions on this topic, thanks for the feedback and suggestions <img src="../../../assets/82fd2b05e9-fire.png" title=":fire:" class="emoji" alt=":fire:" loading="lazy" width="20" height="20"></p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2022-12-12T08:30:31.129Z">12 Dec 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Tomo" data-post="8" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/e0b385de10-211_2.png" class="avatar"> Tomo:</div>
+<blockquote>
+<p>I also agree a table would list out the new structure well.</p>
+</blockquote>
+</aside>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/14e4c994c0-53b7e7c01ca4d8c9dcfe29a8d4a01b8ede50883b.png" data-download-href="../../../assets/be043563b4-bWBE0sMYTYpI0r3TzbJho6ZreGv.png" title="image" rel="noopener nofollow ugc"><img src="../../../assets/14e4c994c0-53b7e7c01ca4d8c9dcfe29a8d4a01b8ede50883b.png" alt="image" data-base62-sha1="bWBE0sMYTYpI0r3TzbJho6ZreGv" width="690" height="170" data-dominant-color="E7E7E7"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image</span><span class="informations">1446×358 32.2 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Gm ! Lmk if it’s clearer or if there are others questions/something I forgot</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2022-12-12T17:23:39.377Z">12 Dec 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Outside of the quorum stuff where I totally agree with Stephane, it seems pretty good</p></div>
+</li><li class="post" id="post-15">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-15">#15</a>
+      <time datetime="2022-12-18T10:05:25.672Z">18 Dec 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for the feedback.<br>
+While looking at the Quorum calculation and Snapshot parameters, I noticed two things:</p>
+<ol>
+<li>Unfortunately, it seems that Snapshot parameters does not allow to follow a % of the circulating supply (which would update it automatically), instead it’s required to enter an amount of token manually, so to be correct it should be updated before each proposal.</li>
+</ol>
+<p>For example, the current total supply is 3,41M hPAL, so with 15% the Quorum should be 512K hPAL, yet it’s set to 450K since a few proposals as it would be too much time consuming to update the parameters every time.</p>
+<ol start="2">
+<li>The total hPAL supply is used to calculate the Quorum instead of the voting supply, meaning that the hPAL lockers boost is not taken into account. While we could consider fixing this in the future, it makes it much easier to track rn as we only need to fetch the current total supply and calculate the updated quorums.</li>
+</ol>
+<p>I made a small google sheet posted below with two tabs, the 1st one is Quorum/Category and the 2nd is the governance framework recap. This sheet will auto update , and can be checked publicly by anyone writing a proposal could, in one line, mention the correct quorum and the table as proof.</p>
+<p>Here’s the link: <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" class="inline-onebox" rel="noopener nofollow ugc">Paladin DAO Quorums &amp; Gov + Quest Fees Frameworks - Google Sheets</a></p>
+<aside class="quote no-group" data-username="StephaneSG" data-post="9" data-topic="325">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/a1c862fa51-213_2.png" class="avatar"> StephaneSG:</div>
+<blockquote>
+<p>Maybe the first 3 could be set to 15%, to avoid complexity, even if the difference in consequences for the protocole make it understandable to have increasing quorum.</p>
+</blockquote>
+</aside>
+<p>Also I believe Stephane liked the increasing Quorum but proposed 15% to avoid complexity as mentioned, which is quite reduced with a Quorum dashboard imo, but can we get your point on this <span class="mention" title="stephanesg">@StephaneSG</span> pls ?</p>
+<p>Now, considering that it’s the only blocking point left before moving to vote and since the choice is clear, let’s push a poll and move forward.</p>
+<p>Option 1: Quorums based on manual Snapshot Parameters: 15% for PIR, PGM, PIP and 5% PEP</p>
+<p>Option 2: Quorums updated in the proposal based on the correct total supply and quorums: 10% PIR, 15% PGM, 20% PIP and 5% PEP.</p>
+<p>Option 3: Abstain</p>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><div class="poll-title">Which quorum update and repartition should we pick ?</div><ul>
+<li data-poll-option-id="07599e0f72c0b1ba5b053c8509f4e4ab">Snapshot Parameters based: Around 15% except 5% PEP</li>
+<li data-poll-option-id="156e4615fcd22a573b59b31770eaf919">Propsal Update: 10% PIR, 15% PGM, 20% PIP &amp; 5% PEP</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-16">
+  <div class="post-head">
+    <img class="av" src="../../../assets/22b016a4b2-213_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">StephaneSG</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-16">#16</a>
+      <time datetime="2022-12-18T10:54:15.456Z">18 Dec 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Nice Work !<br>
+Yeah, I think that with the updated Quorums directly in the proposal, the different percentage (10%, 15%, 20% &amp; 5%) can be kept.</p>
+<p>And I completly agree with your 2.<br>
+But it’s quite difficult to do because of the different boost from different locking time, that evolve… <img src="../../../assets/0f061e4b5b-thinking.png" title=":thinking:" class="emoji" alt=":thinking:" loading="lazy" width="20" height="20"></p></div>
+</li><li class="post" id="post-17">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-17">#17</a>
+      <time datetime="2022-12-19T10:32:43.527Z">19 Dec 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for the feedback.</p>
+<p>Yeah agree it can be quite hard to calculate, which is why I initially thought that we’d need a more complex dashboard, but yes for now using the total hPAL supply makes it easier to track the right quorums.</p>
+<p>Btw I added the contract address on the document, so if someone gets error msgs (might be because of high amount of requests or bug) it’s possible to check the supply on Etherscan directly and calculate the % corresponding to the proposal category.</p></div>
+</li><li class="post" id="post-18">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-18">#18</a>
+      <time datetime="2022-12-26T11:46:10.644Z">26 Dec 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Gm ! The proposal will be live on <a href="https://snapshot.org/#/palvote.eth/proposal/0x197472fa4a19dcc2e7fa5fda2e97a817437b12ffceaa9fb865debde4b648dda8" rel="noopener nofollow ugc">snapshot</a> in 15min</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-22-pol-strategy-2-formerly-pgp-22/324/"><span class="pn-l">Previous</span>PGM-22 : POL Strategy #2 (Formerly PGP-22)</a><a class="pn next" href="../../../t/pgm-23-treasury-management-2-formerly-pgp-23/327/"><span class="pn-l">Next</span>PGM-23 : Treasury Management #2 (Formerly PGP-23)</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

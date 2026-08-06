@@ -1,0 +1,644 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 1146,
+    "name": "Hugo",
+    "username": "hu_bo",
+    "avatar_template": "/user_avatar/gov.paladin.vote/hu_bo/{size}/257_2.png",
+    "created_at": "2023-03-20T12:03:31.865Z",
+    "cooked": "<p>Dear Community,</p>\n<p><em>Paladin Association takes shape, comes and takes part in the general interest of protocol.</em></p>\n<p><strong>Summary:</strong></p>\n<p>This proposal aims to elect the Treasurer of the Paladin Association, who will represent the general interest of the Paladin Protocol in the real world.</p>\n<p><strong>Context:</strong></p>\n<p>The role of the Paladin Association Treasurer shall be to manage the Association\u2019s finances and ensure that financial resources are used effectively and responsibly to represent the general interest of Paladin protocol.</p>\n<p>To better understand such a rationale, consult our statutes <a href=\"https://gov.paladin.vote/t/pip-10-creating-legal-wrapper-for-paladin/380\">here</a>.</p>\n<p><strong>Role:</strong></p>\n<p>The Treasurer must act following the decisions taken by the DAO to take - together with the Co-Presidents - any action necessary for the proper functioning of the Association regarding the use of funds, resources and other assets available to the Association.</p>\n<p>All acts initiated by the Treasurer will require prior approval of the Paladin Community - except for the categories of decisions listed in Article 17 of our statutes - to avoid arbitrary decisions by the Association\u2019s governing bodies.</p>\n<p><strong>Means:</strong></p>\n<p>We believe rewarding the Treasurer (not mandatory in the statutes) is essential to ensure the best possible involvement. Feel free to comment on the proposal below:</p>\n<p>1 500 PAL/ month to manage the Association\u2019s finances.</p>\n<p>Expenses incurred in the performance of their duties will be reimbursed upon presentation of receipts.</p>\n<p><strong>Sustainability:</strong></p>\n<p>The Treasurer will be elected for one year from the date of the election. Their term is renewable and will be voted on again.</p>\n<p><strong>Conditions to apply:</strong></p>\n<p>Candidates shall apply following Article 16.1 of the Paladin Association statutes in comments. Only complete applications may be accepted.</p>\n<p>Suppose a candidate for Treasurer of the Paladin Association does not want to reveal his identity on the web and on-chain by presenting himself via his pseudonym. In that case, he must prove his identity in parallel to <a class=\"mention\" href=\"/u/figue\">@figue</a> and <a class=\"mention\" href=\"/u/hu_bo\">@hu_bo</a> by any means. <a class=\"mention\" href=\"/u/figue\">@figue</a> and hu_bo commit themselves not to reveal the identity of the candidate treasurer, except for the inscription of his name and first name on the statutes of the Association at the time of its registration - this version of the statutes will not be publicly revealed.</p>\n<p><strong>Before applying, we recommend that you review our statutes which detail the above roles, the mode of operation, and the object of the Association.</strong></p>\n<p><strong>Voting Options:</strong></p>\n<p>The election of the Treasurer will be conducted via a cumulative vote, meaning that he will be selected based on the highest number of votes and if they exceed the 100,000 PAL threshold.</p>\n<p>If you would like to apply, please submit your application in this forum post by 3/31/23, elections will begin on April 1.</p>\n<p>Thank you in advance for your involvement.</p>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 1,
+    "updated_at": "2023-03-22T20:19:18.095Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 10,
+    "reads": 13,
+    "readers_count": 12,
+    "score": 187.6,
+    "yours": false,
+    "topic_id": 400,
+    "topic_slug": "pip-xx-election-of-the-paladin-association-treasurer",
+    "display_username": "Hugo",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 3,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.paladin.vote/t/pip-10-creating-legal-wrapper-for-paladin/380",
+      "internal": true,
+      "reflection": false,
+      "title": "PIP-10: Creating legal wrapper for Paladin",
+      "clicks": 3
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 164,
+    "hidden": false,
+    "trust_level": 1,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-xx-election-of-the-paladin-association-treasurer/400/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   1146
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1235
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [],
+ "tags_descriptions": {},
+ "fancy_title": "PIP-XX: Election of the Paladin Association Treasurer",
+ "id": 400,
+ "title": "PIP-XX: Election of the Paladin Association Treasurer",
+ "posts_count": 1,
+ "created_at": "2023-03-20T12:03:31.736Z",
+ "views": 301,
+ "reply_count": 0,
+ "like_count": 3,
+ "last_posted_at": "2023-03-20T12:03:31.865Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "pip-xx-election-of-the-paladin-association-treasurer",
+ "category_id": 22,
+ "word_count": 460,
+ "deleted_at": null,
+ "user_id": 164,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": null,
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_400",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 1,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 1,
+ "show_read_indicator": false,
+ "thumbnails": null,
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PIP-XX: Election of the Paladin Association Co-Presidents",
+   "id": 401,
+   "title": "PIP-XX: Election of the Paladin Association Co-Presidents",
+   "slug": "pip-xx-election-of-the-paladin-association-co-presidents",
+   "posts_count": 9,
+   "reply_count": 6,
+   "highest_post_number": 9,
+   "image_url": null,
+   "created_at": "2023-03-20T12:05:40.557Z",
+   "last_posted_at": "2023-04-03T11:51:39.275Z",
+   "bumped": true,
+   "bumped_at": "2023-04-03T11:51:39.275Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 23,
+   "views": 565,
+   "category_id": 22,
+   "featured_link": null,
+   "op_like_count": 5,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 164,
+      "username": "hu_bo",
+      "name": "Hugo",
+      "avatar_template": "/user_avatar/gov.paladin.vote/hu_bo/{size}/257_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-1 : Elect a Transferability Committee (Formerly PGP-5)",
+   "id": 150,
+   "title": "PIP-1 : Elect a Transferability Committee (Formerly PGP-5)",
+   "slug": "pip-1-elect-a-transferability-committee-formerly-pgp-5",
+   "posts_count": 14,
+   "reply_count": 1,
+   "highest_post_number": 14,
+   "image_url": null,
+   "created_at": "2022-01-28T13:01:44.751Z",
+   "last_posted_at": "2022-02-03T16:10:08.123Z",
+   "bumped": true,
+   "bumped_at": "2023-01-03T13:35:58.829Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 88,
+   "views": 1609,
+   "category_id": 26,
+   "featured_link": null,
+   "op_like_count": 9,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 28,
+      "username": "Salome",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/salome/{size}/44_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 33,
+      "username": "Will",
+      "name": "Will",
+      "avatar_template": "/user_avatar/gov.paladin.vote/will/{size}/119_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 4,
+      "username": "Tomo",
+      "name": "Tomo",
+      "avatar_template": "/user_avatar/gov.paladin.vote/tomo/{size}/211_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 12,
+      "username": "GHunter",
+      "name": "GHunter",
+      "avatar_template": "/user_avatar/gov.paladin.vote/ghunter/{size}/110_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-27: Paladin Council &amp; Elections for 2025",
+   "id": 588,
+   "title": "PIP-27: Paladin Council & Elections for 2025",
+   "slug": "pip-27-paladin-council-elections-for-2025",
+   "posts_count": 11,
+   "reply_count": 2,
+   "highest_post_number": 11,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/c4c05c9e07ddf5e84e77d12298c01648bf1696a3.png",
+   "created_at": "2024-12-09T16:55:12.010Z",
+   "last_posted_at": "2025-03-31T18:41:31.631Z",
+   "bumped": true,
+   "bumped_at": "2025-03-31T18:41:31.631Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [
+    {
+     "id": 7,
+     "name": "governance",
+     "slug": "governance"
+    }
+   ],
+   "tags_descriptions": {},
+   "like_count": 10,
+   "views": 360,
+   "category_id": 22,
+   "featured_link": null,
+   "op_like_count": 1,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 133,
+      "username": "Beguin1",
+      "name": "Beguin",
+      "avatar_template": "/user_avatar/gov.paladin.vote/beguin1/{size}/179_2.png",
+      "trust_level": 3
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 3,
+      "username": "Kogaroshi",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/85f322/{size}.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 219,
+      "username": "YJN21",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/yjn21/{size}/459_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 221,
+      "username": "Deepcryptodive",
+      "name": null,
+      "avatar_template": "/user_avatar/gov.paladin.vote/deepcryptodive/{size}/461_2.png",
+      "trust_level": 1
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-23: Switch governance to an Optimistic Council",
+   "id": 554,
+   "title": "PIP-23: Switch governance to an Optimistic Council",
+   "slug": "pip-23-switch-governance-to-an-optimistic-council",
+   "posts_count": 6,
+   "reply_count": 2,
+   "highest_post_number": 6,
+   "image_url": null,
+   "created_at": "2024-05-02T09:53:22.854Z",
+   "last_posted_at": "2024-05-19T13:32:30.959Z",
+   "bumped": true,
+   "bumped_at": "2024-05-19T13:44:52.419Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [
+    {
+     "id": 7,
+     "name": "governance",
+     "slug": "governance"
+    }
+   ],
+   "tags_descriptions": {},
+   "like_count": 3,
+   "views": 529,
+   "category_id": 22,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-24: Councilor election - S2 2024",
+   "id": 556,
+   "title": "PIP-24: Councilor election - S2 2024",
+   "slug": "pip-24-councilor-election-s2-2024",
+   "posts_count": 12,
+   "reply_count": 1,
+   "highest_post_number": 12,
+   "image_url": null,
+   "created_at": "2024-05-21T20:38:16.910Z",
+   "last_posted_at": "2024-06-03T10:31:38.134Z",
+   "bumped": true,
+   "bumped_at": "2024-06-03T10:31:38.134Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 12,
+   "views": 454,
+   "category_id": 1,
+   "featured_link": null,
+   "op_like_count": 0,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 160,
+      "username": "0xtekgrinder",
+      "name": "0xtekgrinder",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xtekgrinder/{size}/235_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 200,
+      "username": "PaterBogdanoff",
+      "name": null,
+      "avatar_template": "/user_avatar/gov.paladin.vote/paterbogdanoff/{size}/376_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 212,
+      "username": "Oxytocin",
+      "name": "Oxytocin",
+      "avatar_template": "/user_avatar/gov.paladin.vote/oxytocin/{size}/424_2.png",
+      "trust_level": 0
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 164,
+    "username": "hu_bo",
+    "name": "Hugo",
+    "avatar_template": "/user_avatar/gov.paladin.vote/hu_bo/{size}/257_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 1
+   }
+  ],
+  "created_by": {
+   "id": 164,
+   "username": "hu_bo",
+   "name": "Hugo",
+   "avatar_template": "/user_avatar/gov.paladin.vote/hu_bo/{size}/257_2.png"
+  },
+  "last_poster": {
+   "id": 164,
+   "username": "hu_bo",
+   "name": "Hugo",
+   "avatar_template": "/user_avatar/gov.paladin.vote/hu_bo/{size}/257_2.png"
+  },
+  "links": [
+   {
+    "url": "https://gov.paladin.vote/t/pip-10-creating-legal-wrapper-for-paladin/380",
+    "title": "PIP-10: Creating legal wrapper for Paladin",
+    "internal": true,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 3,
+    "user_id": 164,
+    "domain": "gov.paladin.vote",
+    "root_domain": "paladin.vote"
+   }
+  ]
+ },
+ "bookmarks": []
+}

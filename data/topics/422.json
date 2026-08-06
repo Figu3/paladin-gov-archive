@@ -1,0 +1,922 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 1220,
+    "name": "",
+    "username": "dioL",
+    "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/8797f3/{size}.png",
+    "created_at": "2023-04-23T12:53:04.061Z",
+    "cooked": "<p><strong>Summary:</strong><br>\nSign a partnership between Spiral DAO and Paladin. Swap SPR with 125,000 PAL with a 14 day TWAP.</p>\n<p><strong>Context &amp; Reasoning:</strong><br>\nAs <a href=\"https://spiral.farm/\" rel=\"noopener nofollow ugc\">Spiral</a> launches new strategies to grow its strategic assets, we have realized that Paladin and SpiralDAO have significant potential synergies.</p>\n<p>Paladin is a DAO that has over 2 years of experience in vote markets which are illustrated by two core products: Quest, a gauge incentive marketplace processing more than 250,000$ of incentives weekly, and Boost, the only boost marketplace for veBoost.</p>\n<p>SpiralDAO has already began using Paladin to stack veSDT boost in order to grow the power of its sdCRV. It is highly likely that Spiral also starts using Quest as a fixed incentive model seems perfect for Spiral\u2019s goal of growing its treasury by maximizing revenue that can be squeezed through the gauge vote discounts.</p>\n<p>This means that Spiral will start to become a strategic partner for Paladin. As such, we have been suggested to do a token swap.</p>\n<p><strong>Rationale :</strong><br>\nThe aforementioned swap is of 125,000 PAL, representing 1.25% of the circulating supply (0.25% FDV) . This would enable Spiral to indirectly benefit from all fees spent on vote incentives.</p>\n<p>Currently, $PAL can be staked or locked for $hPAL in the <a href=\"https://app.paladin.vote/#/hpal\" rel=\"noopener nofollow ugc\">Holy PAL mechanism</a> to earn more $PAL and get voting power in the Paladin Governance. The creation of an incentivised PAL/SPR pools is also being explored.</p>\n<p>Additionally the partnership will help Spiral benefit from our years of experience to help optimize the bribe strategy and extend it to other potential tokens. Since our tech scales easily on other veTokens, if Spiral creates demand on a new market, we could easily deploy it on demand.</p>\n<p>There are also significant unannounced works on Boost type products that could be explored to further the partnership and grow the LP farming activity of Spiral.</p>\n<p>Finally, Paladin not only offers competitive fees of 4% on the bribe market but has a partnership program in place to have these fees reduced over time. This is essential, as the larger Spiral\u2019s treasury becomes, the more costly it would be to run our vote incentive mechanisms efficiently.</p>\n<p><strong>Means:</strong><br>\n125,000 PAL and cross-marketing efforts.</p>\n<p><strong>Sustainability:</strong><br>\nNo future actions required.</p>\n<p><strong>Voting Options:</strong><br>\nFor/Against/Abstain</p>\n<div class=\"poll\" data-poll-status=\"open\" data-poll-results=\"always\" data-poll-charttype=\"bar\" data-poll-type=\"regular\" data-poll-name=\"poll\">\n<div class=\"poll-container\"><ul>\n<li data-poll-option-id=\"3b5de5b5de94fcfa815a43238ade643e\">For</li>\n<li data-poll-option-id=\"90f00905354f08ec064f0eb09f9c6f65\">Against</li>\n<li data-poll-option-id=\"d28722ed31d2410f46a95e3b0f143f91\">Abstain</li>\n</ul>\n</div>\n<div class=\"poll-info\">\n<div class=\"poll-info_counts\">\n<div class=\"poll-info_counts-count\">\n<span class=\"info-number\">0</span>\n<span class=\"info-label\">voters</span>\n</div>\n</div>\n</div>\n</div>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 4,
+    "updated_at": "2024-02-19T13:14:08.970Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 10,
+    "reads": 18,
+    "readers_count": 17,
+    "score": 193.6,
+    "yours": false,
+    "topic_id": 422,
+    "topic_slug": "pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 4,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://spiral.farm/",
+      "internal": false,
+      "reflection": false,
+      "title": "Spiral DAO",
+      "clicks": 5
+     },
+     {
+      "url": "https://app.paladin.vote/#/hpal",
+      "internal": false,
+      "reflection": false,
+      "title": "Paladin",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 175,
+    "hidden": false,
+    "trust_level": 1,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap/422/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null,
+    "polls": [
+     {
+      "id": 45,
+      "name": "poll",
+      "type": "regular",
+      "status": "open",
+      "dynamic": false,
+      "results": "always",
+      "options": [
+       {
+        "id": "3b5de5b5de94fcfa815a43238ade643e",
+        "html": "For",
+        "votes": 4
+       },
+       {
+        "id": "90f00905354f08ec064f0eb09f9c6f65",
+        "html": "Against",
+        "votes": 1
+       },
+       {
+        "id": "d28722ed31d2410f46a95e3b0f143f91",
+        "html": "Abstain",
+        "votes": 0
+       }
+      ],
+      "voters": 5,
+      "chart_type": "bar",
+      "title": null,
+      "closed_at": null,
+      "closed_by": null
+     }
+    ]
+   },
+   {
+    "id": 1221,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2023-04-23T14:12:04.229Z",
+    "cooked": "<p>Hello ser, thanks for writing this proposal !</p>\n<p>There are mostly informations about Paladin, but not a lot about Spiral DAO and there might be ppl not familiar with it, could you share a quick intro of the project, the SPR tokenomics / use cases and why Paladin would benefit in holding this token please ?</p>\n<aside class=\"quote no-group\" data-username=\"dioL\" data-post=\"1\" data-topic=\"422\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://avatars.discourse-cdn.com/v4/letter/d/8797f3/48.png\" class=\"avatar\"> dioL:</div>\n<blockquote>\n<p>Swap SPR with 125,000 PAL with a 14 day TWAP.</p>\n</blockquote>\n</aside>\n<p>Did you already decided how to allocate the PAL if approved, or will it be voted by the Spiral DAO ? If 2nd option, what is the allocation you would pick ?</p>\n<aside class=\"quote no-group\" data-username=\"dioL\" data-post=\"1\" data-topic=\"422\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://avatars.discourse-cdn.com/v4/letter/d/8797f3/48.png\" class=\"avatar\"> dioL:</div>\n<blockquote>\n<p>The creation of an incentivised PAL/SPR pools is also being explored.</p>\n</blockquote>\n</aside>\n<p>What are the DEX &amp; parameters considerations discussed this pool ?<br>\nAlso, would it be incentivized by Spiral DAO ?</p>\n<aside class=\"quote no-group\" data-username=\"dioL\" data-post=\"1\" data-topic=\"422\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://avatars.discourse-cdn.com/v4/letter/d/8797f3/48.png\" class=\"avatar\"> dioL:</div>\n<blockquote>\n<p>Finally, Paladin not only offers competitive fees of 4% on the bribe market but has a partnership program in place to have these fees reduced over time. This is essential, as the larger Spiral\u2019s treasury becomes, the more costly it would be to run our vote incentive mechanisms efficiently.</p>\n</blockquote>\n</aside>\n<p>The fees sharing program mostly depends on the Quest weekly volume and can currently decrease from 4% to 2% (except for ecosystem partners holding at least 10% of a veToken supply supported on Quest) so depending on the Spiral weekly votes incentives budget, the fees can update.</p>\n<p>However, correct me if i\u2019m wrong but considering the strategic voting power controlled by Spiral DAO, and assuming that you\u2019re thinking about/having a POL strategy, creating important vote incentives might not be an issue since the DAO will receive back most of it by voting for its pool.</p>\n<p>Additionally, the weekly volume threshold is not for one gauge but for one project, meaning that if you\u2019re creating vote incentives for several pools, it will be taken into account.</p>\n<p>Looking forward to read your answer and discuss about synergies between both projects !</p>",
+    "post_number": 2,
+    "post_type": 1,
+    "posts_count": 4,
+    "updated_at": "2023-04-23T14:19:21.440Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 1,
+    "incoming_link_count": 1,
+    "reads": 16,
+    "readers_count": 15,
+    "score": 53.2,
+    "yours": false,
+    "topic_id": 422,
+    "topic_slug": "pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 2,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap/422/2",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1222,
+    "name": "",
+    "username": "dioL",
+    "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/8797f3/{size}.png",
+    "created_at": "2023-04-23T22:28:28.283Z",
+    "cooked": "<blockquote>\n<p>There are mostly informations about Paladin, but not a lot about Spiral DAO and there might be ppl not familiar with it, could you share a quick intro of the project, the SPR tokenomics / use cases and why Paladin would benefit in holding this token please ?</p>\n</blockquote>\n<p>Spiral DAO is a DAO dedicated to fixing inefficiencies in veTokenomics in un-cannibalistic way. It tries to decrease sell pressure for all yield tokens liks CRV / BAL / CVX / AURA / FXS, while achieving the best performance possible due to a massive POL and a bizarre tokenomics.<br>\nSPR token may be considered as a gOHM analogue which works as a efficient \u201calways growing\u201d</p>\n<blockquote>\n<p>What are the DEX &amp; parameters considerations discussed this pool ?Also, would it be incentivized by Spiral DAO ?</p>\n</blockquote>\n<p>It\u2019s only a point for consideration and is out of scope of this proposal, actually.</p>\n<blockquote>\n<p>Did you already decided how to allocate the PAL if approved, or will it be voted by the Spiral DAO ? If 2nd option, what is the allocation you would pick ?</p>\n</blockquote>\n<p>As we try to be non-cannibalizing, I believe we either will stake it in hPal, or try to yield farm with it in Paladin gauges in different protocols, while allocating decent support of voting power to them.</p>\n<blockquote>\n<p>The fees sharing program mostly depends on the Quest weekly volume and can currently decrease from 4% to 2%<br>\nYes, and 2% is pretty interesting for us, to cut our costs and increase our efficiency.</p>\n</blockquote>\n<p>Major prospects for Spiral DAO is boost market for veSDT and veCRV(!sic).</p>",
+    "post_number": 3,
+    "post_type": 1,
+    "posts_count": 4,
+    "updated_at": "2023-04-24T14:17:37.588Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 1,
+    "reads": 15,
+    "readers_count": 14,
+    "score": 28.0,
+    "yours": false,
+    "topic_id": 422,
+    "topic_slug": "pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 2,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 175,
+    "hidden": false,
+    "trust_level": 1,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap/422/3",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1226,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2023-04-27T07:52:09.514Z",
+    "cooked": "<aside class=\"quote no-group\" data-username=\"dioL\" data-post=\"3\" data-topic=\"422\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://avatars.discourse-cdn.com/v4/letter/d/8797f3/48.png\" class=\"avatar\"> dioL:</div>\n<blockquote>\n<p>Spiral DAO is a DAO dedicated to fixing inefficiencies in veTokenomics in un-cannibalistic way. It tries to decrease sell pressure for all yield tokens liks CRV / BAL / CVX / AURA / FXS, while achieving the best performance possible due to a massive POL and a bizarre tokenomics.<br>\nSPR token may be considered as a gOHM analogue which works as a efficient \u201calways growing\u201d</p>\n</blockquote>\n</aside>\n<p>Thanks for the feedback, could you share more details about the \u201cbizarre tokenomics\u201d and why Paladin DAO would benefit in holding this token please ?<br>\nIs there a way to accumulate stables, eth or strategic assets with it ?</p>\n<aside class=\"quote no-group\" data-username=\"dioL\" data-post=\"3\" data-topic=\"422\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://avatars.discourse-cdn.com/v4/letter/d/8797f3/48.png\" class=\"avatar\"> dioL:</div>\n<blockquote>\n<p>It\u2019s only a point for consideration and is out of scope of this proposal, actually.</p>\n</blockquote>\n</aside>\n<p>Of course, but it does not prevent from mentioning the parameters discussed imo</p>\n<aside class=\"quote no-group\" data-username=\"dioL\" data-post=\"3\" data-topic=\"422\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://avatars.discourse-cdn.com/v4/letter/d/8797f3/48.png\" class=\"avatar\"> dioL:</div>\n<blockquote>\n<p>As we try to be non-cannibalizing, I believe we either will stake it in hPal, or try to yield farm with it in Paladin gauges in different protocols, while allocating decent support of voting power to them.</p>\n</blockquote>\n</aside>\n<p>Nice, agree that farming might be the most synergistic solution especially if the Spiral DAO participates in Paladin gauges voting</p>\n<aside class=\"quote no-group\" data-username=\"dioL\" data-post=\"3\" data-topic=\"422\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://avatars.discourse-cdn.com/v4/letter/d/8797f3/48.png\" class=\"avatar\"> dioL:</div>\n<blockquote>\n<p>Yes, and 2% is pretty interesting for us, to cut our costs and increase our efficiency.</p>\n</blockquote>\n</aside>\n<p>I actually had an idea about this, lmk your thougts on it (happy to draft a different proposal for Spiral DAO if needed)</p>\n<p>From what I\u2019ve seen Spiral is onboarding a lot of projets, and most of these already have vote incentives campain or looking to create it, but if each project was using Quest individually, they would most likely pay 4% fees because of a low volume.<br>\nThe same would happen to Spiral because I checked the treasury Spiral DAO does not own 10% of a veToken supply yet to reach the ecosystem partner status</p>\n<p>However, <strong>integrate the Quest management into Spiral might help improve the situation</strong>, by mutualizing the Quest budgets for all projects participating, making it easier to reach the min fees paid (2%) without ecosystem partner or requiring Spiral to spend the full amount. I believe there are <strong>two solutions</strong> for this:</p>\n<p><strong>1) Integrate a Quest iteration on Spiral UI:</strong></p>\n<p>This was done in the past and can be shipped by the Paladin core team (if they agree ofc)</p>\n<p>Pros:</p>\n<ul>\n<li>Allows any projects to directly create it from Quests from Spiral directly,</li>\n<li>Mutualizes the budgets because from Paladin view, all Quests would be created by the Spiral contract</li>\n<li>Almost no extra management from Spiral DAO</li>\n</ul>\n<p>Cons:</p>\n<ul>\n<li>Requires each project to create its own Quest</li>\n<li>Requires Paladin Core team to dev the iteration</li>\n<li>Requires Spiral Core team to implement it on the UI &amp; monitor</li>\n</ul>\n<p><strong>2) Collect bribes budgets from all projects and create the Quests internally at Spiral</strong></p>\n<p>This might be easier to implement as a contract receiving incentives should be enough but would require much more management over time to create the Quests for each projects:</p>\n<p>Pros:</p>\n<ul>\n<li>Very smooth UX for all projets using Spiral</li>\n<li>Mutualizes the budgets because from Paladin view, all Quests would be created by the Spiral contract</li>\n<li>Could actually bring fees lower than 2% for Spiral if you add a fee depending on the total volume</li>\n<li>Does not requires the Paladin core team to dev the iteration</li>\n</ul>\n<p>Cons:</p>\n<ul>\n<li>Requires more extra management &amp; monitoring from Spiral DAO</li>\n<li>Requires an UI update from Spiral DAO</li>\n</ul>\n<p>Both solutions are very synergistic and aim for the same goal: Grant Spiral DAO the best Quest terms while growing the Quest userbase.</p>\n<p>Looking forward to explore more synergies between Paladin &amp; Spiral !</p>",
+    "post_number": 4,
+    "post_type": 1,
+    "posts_count": 4,
+    "updated_at": "2023-04-27T08:43:00.087Z",
+    "reply_count": 0,
+    "reply_to_post_number": 3,
+    "quote_count": 1,
+    "incoming_link_count": 7,
+    "reads": 12,
+    "readers_count": 11,
+    "score": 37.4,
+    "yours": false,
+    "topic_id": 422,
+    "topic_slug": "pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 3,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap/422/4",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   1220,
+   1221,
+   1222,
+   1226
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1201
+  ],
+  [
+   4,
+   1197
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [],
+ "tags_descriptions": {},
+ "fancy_title": "PGM-XX: Spiral DAO x Paladin strategic partnership &amp; Token Swap",
+ "id": 422,
+ "title": "PGM-XX: Spiral DAO x Paladin strategic partnership & Token Swap",
+ "posts_count": 4,
+ "created_at": "2023-04-23T12:53:03.983Z",
+ "views": 347,
+ "reply_count": 1,
+ "like_count": 5,
+ "last_posted_at": "2023-04-27T07:52:09.514Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap",
+ "category_id": 31,
+ "word_count": 1604,
+ "deleted_at": null,
+ "user_id": 175,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": null,
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_422",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 4,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 2,
+ "show_read_indicator": false,
+ "thumbnails": null,
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PGM-6 : Transferability Event Strategy (Formerly PGP-6)",
+   "id": 157,
+   "title": "PGM-6 : Transferability Event Strategy (Formerly PGP-6)",
+   "slug": "pgm-6-transferability-event-strategy-formerly-pgp-6",
+   "posts_count": 26,
+   "reply_count": 12,
+   "highest_post_number": 26,
+   "image_url": null,
+   "created_at": "2022-02-01T17:38:08.209Z",
+   "last_posted_at": "2022-03-22T21:09:29.598Z",
+   "bumped": true,
+   "bumped_at": "2022-03-22T21:09:29.598Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 68,
+   "views": 1917,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 14,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 65,
+      "username": "disiaque.eth",
+      "name": "",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/b77776/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 32,
+      "username": "E231",
+      "name": "E231",
+      "avatar_template": "/user_avatar/gov.paladin.vote/e231/{size}/47_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 12,
+      "username": "GHunter",
+      "name": "GHunter",
+      "avatar_template": "/user_avatar/gov.paladin.vote/ghunter/{size}/110_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIR-0 : Paladin Partner Program (Formerly PURe-3)",
+   "id": 245,
+   "title": "PIR-0 : Paladin Partner Program (Formerly PURe-3)",
+   "slug": "pir-0-paladin-partner-program-formerly-pure-3",
+   "posts_count": 24,
+   "reply_count": 14,
+   "highest_post_number": 24,
+   "image_url": null,
+   "created_at": "2022-05-31T15:06:03.255Z",
+   "last_posted_at": "2022-06-05T20:54:22.813Z",
+   "bumped": true,
+   "bumped_at": "2022-06-05T20:54:22.813Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 49,
+   "views": 1175,
+   "category_id": 27,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 3,
+      "username": "Kogaroshi",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/85f322/{size}.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 118,
+      "username": "svpal",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/ee7513/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Tokenomics Phase 2",
+   "id": 269,
+   "title": "Tokenomics Phase 2",
+   "slug": "tokenomics-phase-2",
+   "posts_count": 9,
+   "reply_count": 5,
+   "highest_post_number": 9,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/a49722218f91954839f8864a8079695961a40a13_2_1024x755.jpeg",
+   "created_at": "2022-06-30T12:37:36.885Z",
+   "last_posted_at": "2022-07-13T12:52:03.933Z",
+   "bumped": true,
+   "bumped_at": "2022-07-13T12:52:03.933Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [
+    {
+     "id": 7,
+     "name": "governance",
+     "slug": "governance"
+    }
+   ],
+   "tags_descriptions": {},
+   "like_count": 15,
+   "views": 739,
+   "category_id": 13,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 84,
+      "username": "Beguin",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/ecccb3/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Reshaping the future of Paladin",
+   "id": 600,
+   "title": "Reshaping the future of Paladin",
+   "slug": "reshaping-the-future-of-paladin",
+   "posts_count": 5,
+   "reply_count": 0,
+   "highest_post_number": 5,
+   "image_url": null,
+   "created_at": "2025-04-02T16:31:24.656Z",
+   "last_posted_at": "2025-04-12T16:40:13.938Z",
+   "bumped": true,
+   "bumped_at": "2025-04-12T16:40:13.938Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 17,
+   "views": 597,
+   "category_id": 1,
+   "featured_link": null,
+   "op_like_count": 8,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 171,
+      "username": "Mithras_Labs",
+      "name": "Mithras",
+      "avatar_template": "/user_avatar/gov.paladin.vote/mithras_labs/{size}/469_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 188,
+      "username": "0xmemorygrinder",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xmemorygrinder/{size}/325_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 222,
+      "username": "hanbonjovi",
+      "name": "hanbonjovi",
+      "avatar_template": "/user_avatar/gov.paladin.vote/hanbonjovi/{size}/462_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 220,
+      "username": "mermand0",
+      "name": "MERMAND0",
+      "avatar_template": "/user_avatar/gov.paladin.vote/mermand0/{size}/460_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 6,
+      "username": "Esaul",
+      "name": "Esaul",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/e/0ea827/{size}.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-15 : Token Swap with PrimeDAO (Formerly PGP-15)",
+   "id": 255,
+   "title": "PGM-15 : Token Swap with PrimeDAO (Formerly PGP-15)",
+   "slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+   "posts_count": 7,
+   "reply_count": 2,
+   "highest_post_number": 7,
+   "image_url": null,
+   "created_at": "2022-06-06T11:40:53.824Z",
+   "last_posted_at": "2022-06-13T15:38:51.938Z",
+   "bumped": true,
+   "bumped_at": "2022-06-13T15:38:51.938Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 10,
+   "views": 530,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 1,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 118,
+      "username": "svpal",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/ee7513/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 110,
+      "username": "LuukDAO",
+      "name": "LuukDAO",
+      "avatar_template": "/user_avatar/gov.paladin.vote/luukdao/{size}/140_2.png",
+      "trust_level": 1
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 31,
+    "username": "Dydymoon",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "post_count": 2,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 175,
+    "username": "dioL",
+    "name": "",
+    "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/8797f3/{size}.png",
+    "post_count": 2,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 1
+   }
+  ],
+  "created_by": {
+   "id": 175,
+   "username": "dioL",
+   "name": "",
+   "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/8797f3/{size}.png"
+  },
+  "last_poster": {
+   "id": 31,
+   "username": "Dydymoon",
+   "name": "",
+   "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+  },
+  "links": [
+   {
+    "url": "https://spiral.farm/",
+    "title": "Spiral DAO",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 5,
+    "user_id": 175,
+    "domain": "spiral.farm",
+    "root_domain": "spiral.farm"
+   }
+  ]
+ },
+ "bookmarks": []
+}

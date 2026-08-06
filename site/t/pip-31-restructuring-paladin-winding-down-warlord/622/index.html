@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-31: Restructuring Paladin - Winding down Warlord — Paladin Governance</title>
+<meta name="description" content="TL;DR: Terminating operations on Warlord protocol, as part of Paladin greater restructuring into Trevee. Background: Warlord was launched in early 2023 as the first auto voting and">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/paladin-improvement-protocol-pip/22/">Paladin Improvement Protocol (PIP)</a>
+      <span class="code mono">PIP-31</span>
+    </div>
+    <h1>PIP-31: Restructuring Paladin - Winding down Warlord</h1>
+    <p class="tmeta mono">
+      27 May 2025 &middot;
+      3 posts &middot;
+      118 views &middot;
+      3 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/168eaaaf5e-179_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Beguin1</span><span class="realname">Beguin</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2025-05-27T12:06:39.429Z">27 May 2025</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p><strong>TL;DR:</strong><br>
+Terminating operations on Warlord protocol, as part of Paladin greater restructuring into Trevee.</p>
+<p><strong>Background:</strong></p>
+<p>Warlord was launched in early 2023 as the first auto voting and compounding mechanism for liquid lockers, initially supporting CVX &amp; AURA deposits as Curve and Balancer were prominent meta governance protocols at this time, with plans to onboard more assets as the ecosystem evolved.</p>
+<p>Despite efforts to promote and bootstrap the protocol, and despite sustaining 50%+ APR for about 2 years of bear market, Warlord never scaled over 7 figures TVL with punctual pumps being often a result of underlying assets’ price action.</p>
+<p>The principal flaw of Warlord design being the weight rebalancing between deposit assets, overtime AURA permanent downtrend created a big divergence with CVX performance and thus impermanent loss for users when withdrawing from Warlord.</p>
+<p>In anticipation of Paladin DAO rebranding and restructuring and considering all factors playing against its future expansion, we believe winding down Warlord is a necessary step to move forward to a simplified protocol suite under the Trevee umbrella.</p>
+<p><strong>Rationale:</strong></p>
+<p>At the time of writing, there is $407k TVL in the protocol, composed of 82k CVX and 630k Aura.</p>
+<p>Following the approval of this proposal, Warlord will stop the perma-lock mechanism and fully unlock Warlord TVL from both Convex and Aura vote locker contracts, over 4 months (16 weeks) period, during which final withdrawals will still be processed via the exit queue.</p>
+<p>The last epoch reward distribution will occur as the proposal is accepted, after which no more yield will be distributed to the remaining TVL in the Warlord contract.</p>
+<p><strong>Next steps:</strong></p>
+<ul>
+<li>Activate “paused” mode on the Lockers: this will block mints/deposits, processUnlock operations (to prevent relocking), as well as reward harvesting (essentially all farming activities via delegation will be suspended), but this enables the migrate function =&gt; allowing this method to be called every 1 to 2 weeks to transfer unlocked CVX/AURA outside the contract (to a new contract that will serve for the redemption process)</li>
+<li>Maintain the Redeem module, but develop and deploy a smart contract that will receive CVX &amp; AURA from the Lockers, with the responsibility of forwarding to the Redeemer to fulfill the queue for users requesting withdrawals. Additionally, modify the redeemFee to reduce slashing penalties during redemption (cannot be set to 0, but setting it to 1 wei should work), and update the feeReceiver</li>
+<li>Replace the Controller with a new version that does not attempt to compound CVX/AURA into WAR or other assets, remaining passive during the 16-week unlock period, and once everything has been withdrawn, unpause the Lockers to claim all remaining rewards, then pause again and subsequently shut them down permanently.</li>
+</ul>
+<div class="poll" data-poll-charttype="bar" data-poll-name="poll" data-poll-public="true" data-poll-results="always" data-poll-status="open" data-poll-type="regular">
+<div class="poll-container">
+<ul>
+<li data-poll-option-id="277962ea3b8227e06ed3eb378fbdba0d">Yes</li>
+<li data-poll-option-id="720aa6324194f0ccd395b3cd0ed76f0e">No</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2025-06-08T11:38:39.572Z">08 Jun 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for this proposal. I support Winding down Warlord considering the low traction for it.</p>
+<p>Can we have a breakdown of the revenues generated by this protocol only, as well as expenses to deploy and maintain it over the past 2,5 years ? This can be helpful to compare with future initiatives.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2025-06-10T08:42:35.663Z">10 Jun 2025</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>This might take a bit of time to crunch, we’ll try to do it over summer.</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pip-30-restructuring-paladin-tokenomics/617/"><span class="pn-l">Previous</span>PIP-30: Restructuring Paladin - Tokenomics</a><a class="pn next" href="../../../t/pip-32-restructuring-paladin-transitioning-veda-into-a-service-provider/626/"><span class="pn-l">Next</span>PIP-32: Restructuring Paladin - Transitioning Veda into a Service Provider</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,575 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 2084,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2024-11-27T13:15:48.095Z",
+    "cooked": "<p>This is a thought piece that we can eventually incorporate in the vote flywheel if we deem it worthy.</p>\n<p>I\u2019ve been working on top of tokenomics for close to 4 years now and here are a few observations worth to make:</p>\n<ul>\n<li>A token is a separate product as a whole, not enough projects spend the required time for it to be public-market worthy;</li>\n<li>Attention is all that matters, sharing yield -unless in the 3 digits range- is likely to have very little impact on its price action;</li>\n<li>Revenue sharing is a ridiculous concept for high growth type projects unless the rev. Share is strictly embedded into either growth or constant stakeholder redistribution;</li>\n<li>The market is strangely rational around circulating market cap over time, hence, emissions can be deadly if used excessively and without corresponding growth;</li>\n</ul>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b1517685f55c7cf2cdeb3293f3262236be813445.png\" data-download-href=\"/uploads/short-url/piD2QrQKtBiIdd5NPp1zN5Fdg7b.png?dl=1\" title=\"\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b1517685f55c7cf2cdeb3293f3262236be813445.png\" alt=\"\" data-base62-sha1=\"piD2QrQKtBiIdd5NPp1zN5Fdg7b\" width=\"275\" height=\"236\" role=\"presentation\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\"></span><span class=\"informations\">491\u00d7422 31.6 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We are fortunate to have built an ecosystem that rakes in sufficient revenue for us to ask ourselves what is the best way to use it outside of pure development. The current solution of the Vote Flywheel offers a partial answer where we use emissions to reduce cost of use for large stakeholders and make our product more competitive without impacting the fees.</p>\n<p>In such system there are however 2 problems:</p>\n<ul>\n<li>Emissions are finite since we have a limited supply of tokens with no ways to mint more;</li>\n<li>If emissions are superior to the buying pressure then price action is very likely going to decrease over time;</li>\n</ul>\n<p>Essentially, to create a good equilibrium, you\u2019d want a constant source of buying pressure at least as strong as emissions. Such setup would create positive price action over time as it is impossible for current stakeholders to sell permanently, considering their holdings are finite.</p>\n<p>Instead of distributing some excess revenue in the flywheel as wETH, we could see a world where we use this excess revenue for buybacks. There are school of thought that believe buybacks should then be burned. This seems short sighted to me as it limits available resources for growth. <a href=\"https://www.placeholder.vc/blog/2020/9/17/stop-burning-tokens-buyback-and-make-instead\">Placeholder.vc has a great article on the drawbacks of such model</a> and the advantages of instead providing liquidity with the proceeds. Paladin owns close to 18% of the circulating supply as Protocol Owned Liquidity and we likely do not need more. Distributing it through growth strategies rewarding live users makes more sense.</p>\n<p>This is where a reservoir type model comes into play. The idea would be to have a dedicated part of the supply for emissions (already the case, with 7,800,000 PAL allocated over 3 years for the voteflywheel) but instead of have a linear (like ours - 50,000 PAL per week) the system would drip a fixed percentage of the total reserve every cycle.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/47503707ef5cfd8b5515499a3b5bfc8b06331240.png\" data-download-href=\"/uploads/short-url/aaRL868jjtHatVUhMuKZ45t1mKs.png?dl=1\" title=\"\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/47503707ef5cfd8b5515499a3b5bfc8b06331240_2_624x132.png\" alt=\"\" data-base62-sha1=\"aaRL868jjtHatVUhMuKZ45t1mKs\" width=\"624\" height=\"132\" role=\"presentation\" srcset=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/47503707ef5cfd8b5515499a3b5bfc8b06331240_2_624x132.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/47503707ef5cfd8b5515499a3b5bfc8b06331240.png 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/47503707ef5cfd8b5515499a3b5bfc8b06331240.png 2x\" data-dominant-color=\"F1F1F1\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\"></span><span class=\"informations\">708\u00d7150 32.1 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Example for 1% drip</p>\n<p>The trick is that since we\u2019re buying back tokens weekly, we can put those back in the reservoir thus creating an evergreen flywheel where as long as the protocol makes revenue it is able to provide emissions.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/e15bb9de0654b09ad7d1b38587f079888a618d05.png\" data-download-href=\"/uploads/short-url/w9BX5jbomludWfw9djb4FQiLnhz.png?dl=1\" title=\"\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/e15bb9de0654b09ad7d1b38587f079888a618d05_2_591x406.png\" alt=\"\" data-base62-sha1=\"w9BX5jbomludWfw9djb4FQiLnhz\" width=\"591\" height=\"406\" role=\"presentation\" srcset=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/e15bb9de0654b09ad7d1b38587f079888a618d05_2_591x406.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/e15bb9de0654b09ad7d1b38587f079888a618d05.png 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/e15bb9de0654b09ad7d1b38587f079888a618d05.png 2x\" data-dominant-color=\"F8F7F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\"></span><span class=\"informations\">812\u00d7558 67.4 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>I believe this to be important not just as a competitive edge but also because it creates a permanent way of redistributing tokens to active holders. Since we own most of the liquidity, mercenaries can sell for a profit, paying the DAO a tax (the swap fee on DEX, which is currently 1%) while aligned stakeholders can accumulate a position and become relevant actors of our community.</p>\n<p>An interesting phenomenon in such a system is the creation of an equilibrium point for emissions: the more revenue the protocol makes, the higher the buying pressure, increasing both token price and emissions, until an inflexion point is reached if revenue doesn\u2019t grow at the same rate. This is when emissions become too strong compared to the buybacks and sell pressure takes over.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/543c3841da2e6e5d925989c737f2241106ae0cf5.png\" data-download-href=\"/uploads/short-url/c1b7V3MvnIPpKLmFxDXcFubrVIh.png?dl=1\" title=\"\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/543c3841da2e6e5d925989c737f2241106ae0cf5_2_624x345.png\" alt=\"\" data-base62-sha1=\"c1b7V3MvnIPpKLmFxDXcFubrVIh\" width=\"624\" height=\"345\" role=\"presentation\" srcset=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/543c3841da2e6e5d925989c737f2241106ae0cf5_2_624x345.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/543c3841da2e6e5d925989c737f2241106ae0cf5_2_936x517.png 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/543c3841da2e6e5d925989c737f2241106ae0cf5.png 2x\" data-dominant-color=\"FBF9FA\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\"></span><span class=\"informations\">943\u00d7522 47.7 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>This inflexion point is when protocol buybacks = emissions</p>\n<p>The Reservoir system makes your price action reflexive around organic growth of protocol revenue and vice versa. Additionally it smoothens the pain of low growth periods over longer duration while providing a much stronger reflexivity when revenue grows explosively. I find this system elegant for Paladin, but I think it is an even more powerful flywheel for projects that are closer to public goods as it can be executed fully autonomously.</p>\n<p>Looking forward to everyone\u2019s feedback on the design!</p>\n<p>Recap for the lazy:</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/23fb6ac1cebe60b4569516583fa29d23c63a2b04.png\" data-download-href=\"/uploads/short-url/58jmW4yV2Z4shaonJY6pPP1teIs.png?dl=1\" title=\"image\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/23fb6ac1cebe60b4569516583fa29d23c63a2b04_2_627x500.png\" alt=\"image\" data-base62-sha1=\"58jmW4yV2Z4shaonJY6pPP1teIs\" width=\"627\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/23fb6ac1cebe60b4569516583fa29d23c63a2b04_2_627x500.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/23fb6ac1cebe60b4569516583fa29d23c63a2b04_2_940x750.png 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/23fb6ac1cebe60b4569516583fa29d23c63a2b04_2_1254x1000.png 2x\" data-dominant-color=\"F5F6F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1516\u00d71208 110 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 1,
+    "updated_at": "2024-11-27T13:28:57.548Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 85,
+    "reads": 12,
+    "readers_count": 11,
+    "score": 457.4,
+    "yours": false,
+    "topic_id": 586,
+    "topic_slug": "reservoir-tokenomics",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 3,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://www.placeholder.vc/blog/2020/9/17/stop-burning-tokens-buyback-and-make-instead",
+      "internal": false,
+      "reflection": false,
+      "clicks": 1
+     },
+     {
+      "url": "https://gov.paladin.vote/t/reshaping-the-future-of-paladin/600",
+      "internal": true,
+      "reflection": true,
+      "title": "Reshaping the future of Paladin",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/reservoir-tokenomics/586/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   2084
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   617
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [],
+ "tags_descriptions": {},
+ "fancy_title": "Reservoir Tokenomics",
+ "id": 586,
+ "title": "Reservoir Tokenomics",
+ "posts_count": 1,
+ "created_at": "2024-11-27T13:15:48.042Z",
+ "views": 244,
+ "reply_count": 0,
+ "like_count": 2,
+ "last_posted_at": "2024-11-27T13:15:48.095Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "reservoir-tokenomics",
+ "category_id": 13,
+ "word_count": 757,
+ "deleted_at": null,
+ "user_id": 1,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b1517685f55c7cf2cdeb3293f3262236be813445.png",
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_586",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 1,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 1,
+ "show_read_indicator": false,
+ "thumbnails": [
+  {
+   "max_width": null,
+   "max_height": null,
+   "width": 491,
+   "height": 422,
+   "url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b1517685f55c7cf2cdeb3293f3262236be813445.png"
+  }
+ ],
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PIP-16: Tokenomics 2.0 - Emission budget",
+   "id": 478,
+   "title": "PIP-16: Tokenomics 2.0 - Emission budget",
+   "slug": "pip-16-tokenomics-2-0-emission-budget",
+   "posts_count": 13,
+   "reply_count": 10,
+   "highest_post_number": 14,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/e98558a463cc09cc5b38aba33255fe476c6f3fda_2_1024x211.png",
+   "created_at": "2023-09-18T12:52:42.923Z",
+   "last_posted_at": "2023-10-12T12:36:34.406Z",
+   "bumped": true,
+   "bumped_at": "2023-10-12T12:36:34.406Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 10,
+   "views": 987,
+   "category_id": 26,
+   "featured_link": null,
+   "op_like_count": 2,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 187,
+      "username": "alex_eth",
+      "name": "alex_eth",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alex_eth/{size}/323_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Tokenomics 2.0: The vote flywheel",
+   "id": 455,
+   "title": "Tokenomics 2.0: The vote flywheel",
+   "slug": "tokenomics-2-0-the-vote-flywheel",
+   "posts_count": 4,
+   "reply_count": 1,
+   "highest_post_number": 4,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/3c0343ce3403c00f3622fdc038b8f8fe4431bf93.png",
+   "created_at": "2023-07-13T16:20:01.713Z",
+   "last_posted_at": "2023-08-02T15:42:30.975Z",
+   "bumped": true,
+   "bumped_at": "2023-08-02T15:42:30.975Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [
+    {
+     "id": 8,
+     "name": "protocol",
+     "slug": "protocol"
+    }
+   ],
+   "tags_descriptions": {},
+   "like_count": 4,
+   "views": 637,
+   "category_id": 1,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 184,
+      "username": "ben.ben",
+      "name": "ben.ben",
+      "avatar_template": "/user_avatar/gov.paladin.vote/ben.ben/{size}/306_2.png",
+      "trust_level": 1
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-14: Tokenomics 2.0",
+   "id": 461,
+   "title": "PIP-14: Tokenomics 2.0",
+   "slug": "pip-14-tokenomics-2-0",
+   "posts_count": 11,
+   "reply_count": 5,
+   "highest_post_number": 11,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/c3a18eb4c3a448f6640e86970c25a7c4c4b210e3.png",
+   "created_at": "2023-08-04T15:00:53.526Z",
+   "last_posted_at": "2023-08-29T14:15:30.263Z",
+   "bumped": true,
+   "bumped_at": "2023-08-29T14:15:30.263Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 7,
+   "views": 1183,
+   "category_id": 26,
+   "featured_link": null,
+   "op_like_count": 1,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 160,
+      "username": "0xtekgrinder",
+      "name": "0xtekgrinder",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xtekgrinder/{size}/235_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 86,
+      "username": "Amadeo",
+      "name": "Amadeo",
+      "avatar_template": "/user_avatar/gov.paladin.vote/amadeo/{size}/107_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP 26: Enable revenue sharing in the vote flywheel",
+   "id": 583,
+   "title": "PIP 26: Enable revenue sharing in the vote flywheel",
+   "slug": "pip-26-enable-revenue-sharing-in-the-vote-flywheel",
+   "posts_count": 2,
+   "reply_count": 0,
+   "highest_post_number": 2,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/1156700e97dc7e008519f357b960ca7cfc4fed2d.png",
+   "created_at": "2024-09-23T07:50:59.735Z",
+   "last_posted_at": "2024-10-02T08:29:14.105Z",
+   "bumped": true,
+   "bumped_at": "2024-10-02T08:29:14.105Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 1,
+   "views": 165,
+   "category_id": 1,
+   "featured_link": null,
+   "op_like_count": 1,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-30: Restructuring Paladin - Tokenomics",
+   "id": 617,
+   "title": "PIP-30: Restructuring Paladin - Tokenomics",
+   "slug": "pip-30-restructuring-paladin-tokenomics",
+   "posts_count": 3,
+   "reply_count": 1,
+   "highest_post_number": 3,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/2db3a6a5842ee9dff68e45f99fd5c87ff37f16c2.jpeg",
+   "created_at": "2025-05-20T09:28:51.946Z",
+   "last_posted_at": "2025-05-22T12:20:45.010Z",
+   "bumped": true,
+   "bumped_at": "2025-05-22T12:20:45.010Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 3,
+   "views": 358,
+   "category_id": 1,
+   "featured_link": null,
+   "op_like_count": 2,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 112,
+      "username": "L0GYKAL",
+      "name": "Antoine",
+      "avatar_template": "/user_avatar/gov.paladin.vote/l0gykal/{size}/482_2.png",
+      "trust_level": 0
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 1,
+    "username": "Figue",
+    "name": "Romain",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "admin": true,
+    "trust_level": 4
+   }
+  ],
+  "created_by": {
+   "id": 1,
+   "username": "Figue",
+   "name": "Romain",
+   "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+  },
+  "last_poster": {
+   "id": 1,
+   "username": "Figue",
+   "name": "Romain",
+   "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+  },
+  "links": [
+   {
+    "url": "https://www.placeholder.vc/blog/2020/9/17/stop-burning-tokens-buyback-and-make-instead",
+    "title": null,
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 1,
+    "domain": "www.placeholder.vc",
+    "root_domain": "placeholder.vc"
+   }
+  ]
+ },
+ "bookmarks": []
+}

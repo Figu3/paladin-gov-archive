@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-23: Switch governance to an Optimistic Council — Paladin Governance</title>
+<meta name="description" content="TL-DR: Move governance to an optimistic council governance structure Context: The current setup for managing the protocol, scaling it efficiently, incentivizing contribution and en">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/paladin-improvement-protocol-pip/22/">Paladin Improvement Protocol (PIP)</a>
+      <span class="code mono">PIP-23</span>
+    </div>
+    <h1>PIP-23: Switch governance to an Optimistic Council</h1>
+    <p class="tmeta mono">
+      02 May 2024 &middot;
+      6 posts &middot;
+      529 views &middot;
+      2 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2024-05-02T09:53:22.973Z">02 May 2024</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p><em>TL-DR: Move governance to an optimistic council governance structure</em></p>
+<p><strong>Context:</strong><br>
+The current setup for managing the protocol, scaling it efficiently, incentivizing contribution and enforcing responsibility on decision makers is untenable as has been discussed in the previous <a href="../../../t/redesigning-paladin-governance/548/">research post</a>. This was corroborated by a 92% turnout in the designated poll.</p>
+<p><strong>Proposed changes:</strong><br>
+The idea is to give more free reins to councilors (new designation for signers) on daily operations while raising the barriers on high strategic impact tasks. In practice this means lowering the multisig to 7 signers and migrating the PAL behind a governor contract. Effectively this means the 52% of the supply still controlled by the DAO and yet to be allocated will be unruggable without a full-blown governance vote (which is ~80% of the total treasury).</p>
+<p><strong>Changes for signers:</strong></p>
+<ul>
+<li>
+<p>Signers will now be expected to have a much more active role in the management of Paladin as a DAO, and will be in charge of vote incentives, PoL management, collecting and swapping fees, giving out grants, respecting predefined budget, and writing PGMs to always have the necessary amount of incentives for our daily operations. In exchange for these extra actions, there will be retribution 1000$ in PAL (30 day TWAP) for simple councilors, and 1500$ in PAL (30 day TWAP) for specialized councilors.</p>
+</li>
+<li>
+<p>There is no pre-defined specialization but any candidate during the election can mention they intend to participate in a specific fashion. Specialization elections will be done by the council during their first call.</p>
+</li>
+<li>
+<p>Councilors are expected to be elected with a program that they will push in order for Paladin to strive over the 6 months of their mandate.</p>
+</li>
+<li>
+<p>A report of all transactions with justifications is to be submitted on the forums on a monthly basis.</p>
+</li>
+</ul>
+<p><strong>Changes for delegates:</strong></p>
+<ul>
+<li>
+<p>Delegate pay is expected to be maintained and renewed until the end of the year.</p>
+</li>
+<li>
+<p>Delegates can but are not expected to write PGMs (ie: this is not and will not be retro-actively awarded unless a service provider deal is voted beforehand).</p>
+</li>
+<li>
+<p>You can cumulate a delegate and councilor position, but one of the two pays will have to be relinquished.</p>
+</li>
+</ul>
+<p>Changes for all stakeholders:</p>
+<p>$hPAL stakeholders have the right to create a PIP to call for the removal of a signer (and his replacement) if they are able to justify incompetence, toxicity or malevolence from a councilor.</p>
+<p><strong>Governance Process changes:</strong></p>
+<ul>
+<li>
+<p>PGMs, PIPs and PEPs are maintained for now, and will evolve if needed.</p>
+</li>
+<li>
+<p>Vote will still happen on Snapshot for now, with a new module enabling to execute on-chain actions. This will be necessary as all of the DAO’s PAL will be under a governor contract. As time passes, we will push more and more assets and contract management into this governor, with the goal of making Paladin a fully decentralized organization.</p>
+</li>
+</ul>
+<p><strong>Means:</strong></p>
+<ul>
+<li>Implement oSnap or SafeSnap (the best for our specific use-case);</li>
+<li>Enable dynamic quorum on our snapshot space;</li>
+<li>Move 0x1Ae6DCBc88d6f81A7BCFcCC7198397D776F3592E under a governor contract and migrate all assets outside of PAL to 0xb95A4779CceDc53010EF0df8Bf8Ed6aEB0E8c2B2;</li>
+<li>Reduce signer number from 9 to 7 on the following multi-sigs:
+<ul>
+<li>0xb95A4779CceDc53010EF0df8Bf8Ed6aEB0E8c2B2</li>
+<li>0x8E4aD455225Dae1A78AB375FCb9eD9d94A4BE859</li>
+</ul>
+</li>
+<li>Implement Gnosis Guild on all the above multi-sigs;</li>
+<li>Run a new full councilor election for the seven genesis members;</li>
+</ul>
+<p><strong>Voting Options:</strong><br>
+For / Against / Abstain / Rework proposal</p>
+<div class="poll" data-poll-status="open" data-poll-public="true" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><ul>
+<li data-poll-option-id="3b5de5b5de94fcfa815a43238ade643e">For</li>
+<li data-poll-option-id="90f00905354f08ec064f0eb09f9c6f65">Against</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+<li data-poll-option-id="5e6fefa6f9ab192a314175ebbd6d6447">Rework</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2024-05-13T08:40:08.960Z">13 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>These seems to be no other comments on top of the research post. Vote will be pushed in 24 hours if no other issues arise</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2024-05-13T18:54:49.270Z">13 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Hello, sorry for the late reply.</p>
+<p>While some minor changes have been made compared to the initial post, there are still several topics for which I’m against this proposal in its current form and would like to see it reworked.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Signers will now be expected to have a much more active role in the management of Paladin as a DAO, and will be in charge of vote incentives, PoL management, collecting and swapping fees, giving out grants, respecting predefined budget, and writing PGMs to always have the necessary amount of incentives for our daily operations. In exchange for these extra actions, there will be retribution 1000$ in PAL (30 day TWAP) for simple councilors, and 1500$ in PAL (30 day TWAP) for specialized councilors.</p>
+</blockquote>
+</aside>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>You can cumulate a delegate and councilor position, but one of the two pays will have to be relinquished.</p>
+</blockquote>
+</aside>
+<p>One of the feedback on the last proposal was to work on an onboarding &amp; compensation framework for anyone that wants to participate in the DAO, and increase signers compensation which has been less than 50$/month for a long time .</p>
+<p>However, you’re proposing that in addition of the full scope of signers (which is already really heavy and will only increase as Paladin will deploy on more chains), they should also take the role of a grant committee (supposed to receive, analyze &amp; distribute grants requests), and the role of service provider (writing proposals on governance Ops &amp; treasury management) + the monthly report so a lot more work.</p>
+<p>Moreover, this will mostly centralize decisions between a small group (for which we don’t even know who will be the members yet since you want to cancel PIP-22 approving the auto renewal of the best &amp; known signers).</p>
+<p>This also ensures that no one (outside of the councils &amp; core team) has incentives to get involved &amp; propose new improvements/strategies (proposals which might go against core team plans as seen a few times on this forum).</p>
+<p>The worst part is proposing the community to do 3 jobs (or 4 if you include delegates) but only get paid for one, especially in a volatile asset &amp; for a value way below the actual worth for this scope of work.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>A report of all transactions with justifications is to be submitted on the forums on a monthly basis.</p>
+</blockquote>
+</aside>
+<p>This is also additional work which seems unnecessary considering transactions are already labeled on Den. All it requires is making the signers channels public (still don’t understand why they are not already tbh) and anyone on discord will be able to verify transactions in real time, with a description &amp; link.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Delegates can but are not expected to write PGMs (ie: this is not and will not be retro-actively awarded unless a service provider deal is voted beforehand).</p>
+</blockquote>
+</aside>
+<p>Delegates are the most active governance contributors and should be compensated if they work on writing new proposals.</p>
+<p>In practice, considering I’m the only delegate who also writes proposals &amp; who is part of the signers, and with the reactions/reflexions you had on my retroactive grant request, it looks like you wanna make sure I have no interest in staying as much involved as now.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>$hPAL stakeholders have the right to create a PIP to call for the removal of a signer (and his replacement) if they are able to justify incompetence, toxicity or malevolence from a councilor.</p>
+</blockquote>
+</aside>
+<p>“Toxicity or malevolence” wtf</p>
+<p>As you behaved in an aggressive way, saying to me multiple times over the past weeks that I’m “toxic” because I disagree with you, despite that I’m one of the most involved contributors of your project, hard to think it’s not aiming at me.</p>
+<p>Even if you say it’s not, saying anyone can make a proposal based on its personal judgment about a councilor independently of his performance is not appropriate.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Vote will still happen on Snapshot for now, with a new module enabling to execute on-chain actions.</p>
+</blockquote>
+</aside>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Implement oSnap or SafeSnap (the best for our specific use-case);</p>
+</blockquote>
+</aside>
+<p>According to the feedback we got from the UMA team member on the previous post, implementing this will only be useful in very small cases, since time sensitive transactions (which represent the majority of transactions for Paladin DAO) are not possible, meaning we’ll have to use a Safe for most txs anyway</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Move 0x1Ae6DCBc88d6f81A7BCFcCC7198397D776F3592E under a governor contract and migrate all assets outside of PAL to 0xb95A4779CceDc53010EF0df8Bf8Ed6aEB0E8c2B2;</p>
+</blockquote>
+</aside>
+<p>You already proposed to regroup multisigs in the past &amp; several community members answered they wanted to keep assets locked &amp; liquid separated…</p>
+<p>Also we can’t move everything as there are LIT &amp; SAFE vestings for approx 2/3 years left</p>
+<p>Maybe we can add the main multisig as admin of the governor contract so PAL tokens are not on the multisig anymore but it allows us to keep some flexibility &amp; doesn’t force us to implement SafeSnap from my understanding ?</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Run a new full councilor election for the seven genesis members;</p>
+</blockquote>
+</aside>
+<p>Not sure why you insist on bypassing the signers rotation framework recently approved, especially if you want to increase the scope that much, we’re already struggling to find a few new members just for transactions. Also, as said last time, I don’t really like reducing the multisig treshold too.</p>
+<p>Yes we’re struggling to get txs signed lately, but it’s mostly because some have left (not active anymore) &amp; there are nearly no incentives for others signers to be available all the time (especially as you launched txs at random times lately)</p>
+<p><strong>Before proposing to change everything &amp; raise signers/councilors’ jobs by a lot, we should just try to reward signers with fair compensation for the responsibility, availability &amp; skills it requires and see if it improves the situation.</strong></p>
+<p><strong>We should also find ways to attract more participants in the governance, not the opposite.</strong></p>
+<p>I hope this proposal will be reworked.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2024-05-13T19:51:33.164Z">13 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="3" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Hello, sorry for the late reply.</p>
+</blockquote>
+</aside>
+<p>Indeed, proposal has been up for 11 days and is going for vote tomorrow…<br>
+There is a lot of hidden accusations but let’s try to use facts to answer them:</p>
+<p><strong>1. This is an act of centralization by the core team</strong><br>
+Over the past 18 months of governance Paladin has not advanced one single bit towards more decentralization, nor technically, nor socially. This proposal aims to solve this. Don’t you find it paradoxical to accuse us of centralizing the project while refusing any new initiative?<br>
+Additionally, challenge periods are recommended to be 1-3 day. Knowing that this would be exclusively used to access PAL budget and, later on, parameters, this seems entirely reasonable.</p>
+<p><strong>2. This gives much more work for signers</strong><br>
+Yes, this is the foundation of the proposal: empower a select number of contributors to be much more active. It would effectively 20x their pay and become a real spending line for the DAO. I think it is however important to highlight that the amount of expected work isn’t as high as you make. In 18 months we have distributed one grant (reviewed 5), writing a proposal per week + reports.<br>
+Now, you just said the reports could be automated on Den (and thank you for the recommendation of making it public, we’ll enable this), so that would mean that seven people would have to collectively write 4 proposals, sign a few transactions and review a grant quarter. Is 1000-1500$ honestly insufficient? If so, I am sorry but we live in different worlds financially speaking</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="3" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Delegates are the most active governance contributors and should be compensated if they work on writing new proposals.</p>
+</blockquote>
+</aside>
+<p>Councilors will become the most active ones, but delegates are more than welcome to participate, they just won’t be paid for it.</p>
+<p><strong>3. On toxicity</strong></p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="3" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>As you behaved in an aggressive way, saying to me multiple times over the past weeks that I’m “toxic” because I disagree with you, despite that I’m one of the most involved contributors of your project, hard to think it’s not aiming at me.</p>
+</blockquote>
+</aside>
+<p>Just to be clear, are you saying we should tolerate unacceptable behaviours in the DAO’s workspace? Insulting, diminishing or harassing in unacceptable and we should strive to make collaboration as healthy as possible between contributors. We can modify this to simply implement a very traditional Code of Conduct. And even then the proposal has to actually pass for the councilor to be kicked, would why anyone support a proposal kicking a perfectly good contributor if it isn’t well founded?</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="3" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Maybe we can add the main multisig as admin of the governor contract so PAL tokens are not on the multisig anymore but it allows us to keep some flexibility &amp; doesn’t force us to implement SafeSnap from my understanding ?</p>
+</blockquote>
+</aside>
+<p>Sure, we can do this, but the goal is to reduce risk over the PAL supply.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="3" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>I don’t really like reducing the multisig treshold too.</p>
+</blockquote>
+</aside>
+<p>Considering treasury under management is going down by 6x and we’re adding a timelock on some functions, it should be a no brainer. We do not need 9 signers, it is too much considering both the amount in the treasury without PAL and the size of our community.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="3" data-topic="554">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p><strong>Before proposing to change everything &amp; raise signers/councilors’ jobs by a lot, we should just try to reward signers with fair compensation for the responsibility, availability &amp; skills it requires and see if it improves the situation.</strong></p>
+<p><strong>We should also find ways to attract more participants in the governance, not the opposite.</strong></p>
+</blockquote>
+</aside>
+<p>The interpretation of this vote is entirely wrong. We are not changing everything, just adding a timelock and empowering signers into a new role with fair compensation. Everything else still stands. Additionally, 7 active councilors will be better than the current situation.</p>
+<p>Feel free to keep giving suggestions, but the proposal will be pushed as planned, we are not waiting another 11 days for them.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2024-05-14T07:53:35.356Z">14 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><a href="https://signal.paladin.vote/#/proposal/0x0d7d05bb57dc803d05230e5e61cf2eb363c9b8de440ce31e2e8af30d3c2c3826" class="onebox" target="_blank" rel="noopener">https://signal.paladin.vote/#/proposal/0x0d7d05bb57dc803d05230e5e61cf2eb363c9b8de440ce31e2e8af30d3c2c3826</a></p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2024-05-19T13:32:30.959Z">19 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum PIP-23: 1 091 392 votes.</p>
+<p><img src="../../../assets/4c1b6af257-a399a0e7f2a7d7c94669d5625a2c029abf2724ef.png" alt="image" data-base62-sha1="nlgYt5NQ0KCle44ZC07Zlu0Mjtt" width="458" height="177"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,5 457 459,29
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,545 746
+PGM,15,00%,818 619
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li><li class="small-action"><span class="mono">Figue</span> closed.enabled &middot; 19 May 2024</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-52-treasury-management-12/552/"><span class="pn-l">Previous</span>PGM-52 Treasury Management #12</a><a class="pn next" href="../../../t/pip-24-councilor-election-s2-2024/556/"><span class="pn-l">Next</span>PIP-24: Councilor election - S2 2024</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

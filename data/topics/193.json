@@ -1,0 +1,771 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 438,
+    "name": "Roald",
+    "username": "Roald",
+    "avatar_template": "/user_avatar/gov.paladin.vote/roald/{size}/129_2.png",
+    "created_at": "2022-03-23T20:37:56.876Z",
+    "cooked": "<p><strong>Summary</strong> : I tried to write a more complete constitution, which returns to the definition of the DAO, the values \u200b\u200bwhich it recognizes constitutionally and its internal organization.</p>\n<p><strong>Rationale :</strong><br>\nIt is enough for a new PAL holder to read this one to understand the operation and the spirit of the DAO.<br>\nMoreover, the Constitution being our supreme \u201claw\u201d, I think it is important that it be as complete as possible in order to legitimize the internal functioning.</p>\n<p>Many things are to be discussed, I only inserted a few ideas.</p>\n<p>My English not being perfect I used google translation, so excuse the synthase errors.</p>\n<p>Good reading !</p>\n<p><strong>CONSTITUTION</strong></p>\n<p><strong>TABLE OF CONTENTS</strong></p>\n<p><strong>PREAMBLE</strong><br>\n<strong>TITRE I : GENERAL</strong><br>\nARTICLE 1: Type of structure<br>\nARTICLE 2 : Objectives\t<br>\nARTICLE 3: Denomination\t<br>\nARTICLE 4: Official documents\t<br>\nARTICLE 5 : Tokeneconomics<br>\nARTICLE 6 : Obligation to respect constitutional principles<br>\nARTICLE 7 : Amendments to this constitution\t<br>\n<strong>TITRE II : GOVERNANCE</strong><br>\nNote :\t<br>\nARTICLE 8 : Voting\t<br>\nARTICLE 9 : Governance proposal\t<br>\nARTICLE 10 : Rights and obligations attached to tokens<br>\nARTICLE 11 : Delegation, token loan<br>\nARTICLE 12 : Right to information<br>\nARTICLE 13 : Annual Assembly<br>\nARTICLE 14 : Security Committee<br>\nARTICLE 15 : Strategic Committee<br>\nARTICLE 16 : Editorial Committee<br>\nARTICLE 17 : Remuneration<br>\nARTICLE 18: Committee NFTs<br>\n<strong>TITRE III: CONSTITUTIONAL PRINCIPLES</strong>\t<br>\nARTICLE 19: Hierarchy of standards\t<br>\nARTICLE 20: Neutrality\t<br>\nARTICLE 21: Pseudonymity\t<br>\nARTICLE 22: Transparency\t<br>\nARTICLE 23: Financing\t<br>\nARTICLE 24: Decentralization<br>\nARTICLE 25: Dignity\t<br>\nARTICLE 26: Freedom of thought, conscience and expression\t<br>\nARTICLE 27: Prohibition of discrimination\t<br>\nARTICLE 28: Property Protection</p>\n<p><strong>PREAMBLE</strong></p>\n<p>The management of decentralized protocols broadly follows the vision of choosing \u201ccryptographic proof instead of trust, allowing any two willing parties to transact directly with each other without the need for a trusted third party.\u201d By replacing trust with algorithmic control in key parts of organisational structures we should be able to exponentially increase coordination and solve numerous mediation problems. This is the theory that has allowed the DAO to appear, and many other decentralized organisations subsequently.</p>\n<p>Tomorrow the big banks, investment funds will want to seize this market which will weigh billions of satoshi. We absolutely need flawless governance systems.</p>\n<p>At Paladin, we are convinced that decentralization enables a new wave of human coordination and we want to give a voice to every user wishing to make use of it. This can be done by reducing friction to participate in governance processes, while adding incentive flywheels to enable large scale coordination of users.</p>\n<p><strong>TITRE I : GENERAL</strong></p>\n<p><strong>ARTICLE 1: Type of structure.</strong></p>\n<p>PALADIN is a DAO, fully permissionless.</p>\n<p>DAO means:</p>\n<ul>\n<li>Decentralized = Online, global, uncensorable.</li>\n<li>Autonomous = Self-governing.</li>\n<li>Organization = Coordination &amp; collaboration around shared objectives.</li>\n</ul>\n<p>Everything is out in the open and the rules around spending are baked into the DAO via its code.</p>\n<p>With the DAO you don\u2019t need to trust anyone else in the group, just the DAO\u2019s code, which is 100% transparent and verifiable by anyone.</p>\n<p>The backbone of a DAO is its smart contract. The contract defines the rules of the organization and holds the group\u2019s treasury. No one can change the rules except by a vote. And because the treasury is defined by the smart contract too that means no one can spend the money without the group\u2019s approval either.</p>\n<p>This means that DAO don\u2019t need a central authority. Instead, the group makes decisions collectively and payments are authorized automatically when votes pass.</p>\n<p>The DAO is controlled the owners of the PAL token (hereinafter PAL holders).</p>\n<p><strong>ARTICLE 2 : Objectives</strong></p>\n<p>PALADIN\u2019s objectives are :</p>\n<ul>\n<li>Develop decentralized activism.</li>\n<li>Building tools for DAO contributor.</li>\n<li>Enabling minority holder coordination via the governance vortex.</li>\n<li>More generally, research, development and experimentations in decentralized governance.</li>\n</ul>\n<p><strong>ARTICLE 3: Denomination</strong><br>\nThe name of the DAO is PALADIN, it can also be designated by the acronym PAL.</p>\n<p><strong>ARTICLE 4: Official documents</strong><br>\nThe official documents are the doc, this Constitution and the Annual Reports published in accordance with article 16.<br>\nAny modification of the official documents requires a vote in this direction of PAL holders.</p>\n<p><strong>ARTICLE 5 : Tokeneconomics.</strong><br>\nThere is fifty million (50 000 000) total supply.<br>\nThe following graph gives a breakdown of the PAL supply at token genesis.</p>\n<p><strong>ARTICLE 6 : Obligation to respect constitutional principles.</strong><br>\nThe DAO recognizes the principles and freedoms defined in Title III of this Constitution with constitutional value.</p>\n<p><strong>ARTICLE 7 : Amendments to this constitution</strong><br>\nAny change may be made to this constitution only by at least 20% of all tokens circulating.</p>\n<p><strong>TITRE II: GOVERNANCE</strong></p>\n<p><strong>Note:</strong> Now, governance voting will be conducted through the Paladin Snapshot Space which requires administration.<br>\nThe admin of the Paladin smart contracts is currently the Core Multisig. It allows updates to some parameters of the system, to mainly to add new PalPools, and/or update modules. These include, but are not limited to, the Delegator used by a PalPool or the Interest Calculator logic.<br>\nThis system is temporary.</p>\n<p><strong>ARTICLE 8: Voting</strong><br>\nSovereignty belongs to the PAL holder.<br>\nNo section of PAL holders or any individual may claim the exercise thereof.<br>\nAre voting, all holders of PAL, enjoying their political rights.<br>\nPAL holders meet as often as the interest of the protocol requires.</p>\n<p><strong>ARTICLE 9: Governance proposal</strong><br>\nTo create a proposal in the Space, 5% of circulating PAL delegated to your address is required. Quorum is at 15% circulating supply, except modification of this Constitution which require 20% of the circulating supply (article 7).</p>\n<p>Unless expressly stated in the proposal, adoption is by simple majority.</p>\n<p>There are several types of governance Proposal:</p>\n<ol>\n<li>Paladin Upgrade Requests (PURe) for addition of new dApps to be managed by the DAO or large modification of the Paladin codebase ;</li>\n<li>Paladin Constitution Modification (PCM) to any proposal needing a Constitution change, these will need a heavier quorum (20% of circulating supply) ;</li>\n<li>Paladin Governance Proposal (PGP) for the other proposals, concerning treasury allocation, parameter change, partnerships\u2026</li>\n</ol>\n<p>Every governance proposal will have to be presented in \u201cFormal Proposal Framework\u201d to be considered a valid proposal. This model is detailed in the doc.</p>\n<p><strong>ARTICLE 10: Rights and obligations attached to tokens.</strong><br>\nEach token gives the right to vote, to participate, to a share proportional to the share of the circulating supply that it represents.<br>\nOwnership of a token automatically implies adherence to this Constitution and the rules governing the DAO in particular present in the doc.</p>\n<p><strong>ARTICLE 11: Delegation, token loan.</strong><br>\nThe PAL token includes a Delegation logic. This allows any PAL holder to delegate their voting rights to an address, either to their own address, or another address.<br>\nToken loan (including political and financial rights) is authorized.</p>\n<p><strong>ARTICLE 12: Right to information</strong><br>\nNo one can be denied legitimate information.</p>\n<p><strong>ARTICLE 13: Annual Assembly.</strong></p>\n<p>The Annual Assembly meets at least once a year, during the first two weeks at least of January. The Assembly will take the form of a community call followed by a vote.<br>\nThe call to the Annual Assembly will be made by the editorial committee (article 16).</p>\n<p>This Assembly will have to:</p>\n<ul>\n<li>Get in know the Annual Report (article 16).</li>\n<li>Decides the annual orientations of the DAO (article 16), the DAO will then ensure its implementation in accordance with its interest.</li>\n<li>Decides the outline of the DAO annual budget (article 16)</li>\n<li>Replaces the Security Committee members at the end of their mandate and decides their remuneration (article 14).</li>\n<li>Appoints Strategic Committee members and decides their remuneration (article 15).</li>\n<li>Appoints Editorial Committee members and decides their remuneration (article 16).</li>\n<li>Approve or disapprove the remuneration payment of various committees provided by the previous Annual Assembly (article 17).</li>\n</ul>\n<p>The Editorial Committee will be responsible for preparing the proposals necessary for the application of this article.</p>\n<p><strong>ARTICLE 14 : Security Committee.</strong></p>\n<p>Attributions:</p>\n<ol>\n<li>\n<p>In the event of a public emergency threatening the life of the Protocol, the Security Committee may take measures derogating from the obligations provided for in this Convention, to the strict extent that the situation so requires and on the condition that these measures are proportionate.<br>\nThe Security Committee will have to write an incident report communicated to the DAO.<br>\nThe DAO approve or disapprove of the Security Committee\u2019s handling of the incident. In the event of disapproval, the DAO may exclude one or more of its members and propose a replacement.</p>\n</li>\n<li>\n<p>In the event of non-respect with the Constitution or for acts of fraud or fraud, the committee can be seized by any interested party or seize itself.<br>\nThe committee will have to carry out an investigation, it will have to write an incident report communicated to the DAO and prepare a vote so that the DAO decides or not the backlist.<br>\nThe person likely to be blacklisted does not vote.<br>\nThe committee can take emergency measures pending the vote of the DAO.<br>\nOrganization:</p>\n</li>\n</ol>\n<p>The Security Committee is composed of six (6) members, PAL holders or not.<br>\nIts members are elected during sur Annual Assembly for three (3) years.</p>\n<p>The committee is renewed by rotation in such a way that this rotation concerns one third of its members.<br>\nAs an exception for the needs of rotation during the first appointment, two (2) members will be elected for one (1) year, two others for two (2) years and two last for three (3) years.</p>\n<p>In the event of a vacancy by death, resignation or dismissal of a member of the Security Committee, a vote is immediately submitted to the PAL holders who elect replacements for the duration of the terms remaining to run.</p>\n<p>Each member of the Security Committee appointed by PAL holders can be removed by them, for just cause.<br>\nMembers may be remunerated in accordance with Article 16.</p>\n<p><strong>ARTICLE 15: Strategic Committee</strong></p>\n<p>If for strategic needs an external structure wishes to enter into a business relationship with the DAO, not publicly for staying competitive.</p>\n<p>Two (2) strategic representatives will be appointed annually by the Annual Assembly, only authorized to speak in the name and on behalf of the DAO.<br>\nHowever, they are prohibited from making decisions binding the DAO without its consent expressed in a vote. Their mission is strictly assessed.<br>\nThe committee should inform the DAO as soon as possible of the proposal made to them.</p>\n<p>Each member of the Strategic Committee appointed by PAL holders can be removed by them.<br>\nMembers may be remunerated in accordance with Article 17.</p>\n<p><strong>ARTICLE 16 : Editorial Committee</strong></p>\n<p>Attributions :</p>\n<ol>\n<li>Pr\u00e9pares the Annual Assembly (article 14).<br>\nSet the date, convene the DAO by announcement on the forum, write the Annual Report, make it available to the DAO at least 15 days before the Annual Assembly and prepare the draft proposal which will be discussed by the DAO.</li>\n</ol>\n<p>The Annual Report must contain:</p>\n<ul>\n<li>A summary of the past year, all the major decisions and agreements that have been reached.</li>\n<li>Progress in the objectives set at the previous Assembly, on its development.</li>\n<li>Opinions on the smooth running of PALADIN from the most important technical and political contributors.</li>\n<li>A global orientation proposal for the coming year.</li>\n<li>A yearly budget estimate.</li>\n<li>Recall the remuneration provided for by the previous Assembly for the various Committees.</li>\n</ul>\n<p>After the Annual Assembly, Annual Report will be published in the doc.</p>\n<ol start=\"2\">\n<li>\n<p>Provides assistance to anyone wishing to make a proposal.</p>\n</li>\n<li>\n<p>Proposes a quarterly activity report.</p>\n</li>\n</ol>\n<p>Organization:<br>\nThe Editorial Committee is composed of three (3) members, PAL holders.<br>\nIts members are elected during sur Annual Assembly for one (1) year.<br>\nThey can get help in their tasks under the conditions they determine. However, they will remain responsible for the fulfillment of their mission about the DAO.<br>\nEach member of the Editorial Committee appointed by PAL holders can be removed by them.<br>\nMembers may be remunerated in accordance with Article 17.</p>\n<p><strong>ARTICLE 17: Remuneration.</strong><br>\nInterested parties do not vote on their remuneration, even by delegation or token loan.</p>\n<ul>\n<li>\n<p>Committee members<br>\nA remuneration range is decided a priori during the Annual Assembly (in n), the funds are blocked in a smart contract, the funds are finally released a posteriori by a decision in this sense of the PAL holders during the following Annual Assembly (in n +1).<br>\nThe DAO reserves the right to suspend the remuneration of the Committees members in the event of dismissal for misconduct and/or failure to perform their duties.</p>\n</li>\n<li>\n<p>Other contributors<br>\nThe DAO may decide to allocate remuneration to a contributor if his proposals/contributions are particularly relevant.<br>\nThe DAO can also remunerate specific tasks whose remuneration is determinable or determined (this category includes the potential remuneration of developers).</p>\n</li>\n</ul>\n<p><strong>ARTICLE 18: Committee NFTs</strong><br>\nEach committee member will receive an NFT, non-transferrable, depending on the committee they are appointed.<br>\nThe NFTs allocated to members of the Security Committee will allow them to vote on their prerogatives.</p>\n<p><strong>TITRE III: CONSTITUTIONAL PRINCIPLES</strong></p>\n<p><strong>ARTICLE 19: Hierarchy of standards</strong><br>\nThe Constitution is the highest fundamental law. The documentation comes next.<br>\nThe DAO does not recognize any other law.</p>\n<p><strong>ARTICLE 20: Neutrality</strong><br>\nThe DAO will not directly take part in governance proposals with the voting power deposited in its platform. However, the DAO can use loans like any other protocol user.<br>\nThe Protocol will also refrain from participating in external governance when it does not directly concern itself or its direct participating interests.</p>\n<p><strong>ARTICLE 21: Pseudonymity</strong><br>\nAll members of the DAO and protocol users must go to the best lengths as humanly possible to respect the anonymity / pseudonymity of members.<br>\nMembers are free to disseminate information about themselves without limits. However, exposing a member\u2019s personal information goes against the ethos of our DAO.</p>\n<p><strong>ARTICLE 22: Transparency</strong><br>\nAny party shall refrain from hiding conflicts of interest when presenting a proposal in or through the Paladin Protocol.<br>\nWith the exception of the case provided for in article 14, all inquiries should be discussed on the Paladin forum <a href=\"https://gov.paladin.vote/\">https://gov.paladin.vote/</a> 5 for everyone to see and contribute.</p>\n<p>All back-end code shall be public and all official discussions should be at least read only.<br>\nToutes les informations n\u00e9cessaires \u00e0 la compr\u00e9hension \u00e0 protocole sera fourni dans la doc, et/ou dans la Constitution.</p>\n<p><strong>ARTICLE 23: Financing</strong><br>\nThe Paladin DAO will not allocate funds, whether through grants or any other mechanism, to any party that does not commit to uphold the same principles outlined in this Constitution in their use of the allocated funds.</p>\n<p>Protocol recognizes, however, that \u201call work deserves honest pay\u201d.</p>\n<p><strong>ARTICLE 24: Decentralization</strong><br>\nIn the spirit of decentralization, the Paladin Protocol core team will progressively, but steadily grant full control of the DAO to its community.<br>\nDiscussions involving the protocol, DAO, or any relation thereof, will be discussed on Discord and Discourse, or any future communication platform in an open manner.</p>\n<p><strong>ARTICLE 25: Dignity</strong><br>\nEveryone deserves the same rights and dignity. Each person should respect the dignity of others, and that they do not harass or belittle others.</p>\n<p><strong>ARTICLE 26: Freedom of thought, conscience and expression</strong><br>\nAll PAL holders have the right to freedom of opinion, thought and conscience; this right includes freedom of expression.<br>\nThe exercise of these freedoms may not be subject to any conditions, restrictions or sanctions.</p>\n<p><strong>ARTICLE 27: Prohibition of discrimination</strong><br>\nThe enjoyment of the rights and freedoms recognized in this Constitution must be ensured, without distinction of any kind.</p>\n<p><strong>ARTICLE 28: Property Protection</strong><br>\nAny PAL holder has the right to respect for the ownership of their PAL tokens. No one may be deprived of his property except under the conditions of article 14 of the Constitution</p>\n<p><em>By PAL holders</em></p>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 3,
+    "updated_at": "2022-03-23T20:37:56.876Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 7,
+    "reads": 20,
+    "readers_count": 19,
+    "score": 104.0,
+    "yours": false,
+    "topic_id": 193,
+    "topic_slug": "pcm-2-constitution-draft-upgrade",
+    "display_username": "Roald",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 102,
+    "hidden": false,
+    "trust_level": 1,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pcm-2-constitution-draft-upgrade/193/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 439,
+    "name": "Alejandro ",
+    "username": "AlejandroPaladin",
+    "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+    "created_at": "2022-03-23T20:54:12.898Z",
+    "cooked": "<aside class=\"quote no-group\" data-username=\"Roald\" data-post=\"1\" data-topic=\"193\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/roald/48/129_2.png\" class=\"avatar\"> Roald:</div>\n<blockquote>\n<p>The Security Committee is composed of six (6) members, PAL holders or not.<br>\nIts members are elected during sur Annual Assembly for three (3) years.</p>\n</blockquote>\n</aside>\n<p>I definitely see the lawyer coming out. Overall, an excellent Constitutional draft. <img src=\"https://emoji.discourse-cdn.com/twitter/clap.png?v=12\" title=\":clap:\" class=\"emoji\" alt=\":clap:\" loading=\"lazy\" width=\"20\" height=\"20\"> <img src=\"https://emoji.discourse-cdn.com/twitter/clap.png?v=12\" title=\":clap:\" class=\"emoji\" alt=\":clap:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n<p>Besides some grammatical errors and formatting (dw I know English is your first language), I find issue with several points:</p>\n<p>\u201cThe Security Committee is composed of six (6) members, PAL holders or not.<br>\nIts members are elected during sur Annual Assembly for three (3) years.\u201d</p>\n<p>Definitely would be wise to have all committee members be PAL holders, possibly also disclose their amount of $PAL via wallet address. Transparency = paramount.</p>\n<p>I noted that you had written exceptions, mainly for members on a rotating basis, but I think someone elected to the position for 3 years, though ambitious and idealistic, needs to be lessened to 1 year terms.</p>\n<p>Will require all contributors to pitch in but I love the idea of an annual report. Gives me Index Coop vibes.</p>\n<p>Not sure how a security council style system can be put in place until full decentralization is possible i.e. hands off by the core team. It will happen but could be years due to technological barriers and not yet found innovations.</p>",
+    "post_number": 2,
+    "post_type": 1,
+    "posts_count": 3,
+    "updated_at": "2022-03-23T20:54:12.898Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 1,
+    "incoming_link_count": 0,
+    "reads": 18,
+    "readers_count": 17,
+    "score": 3.6,
+    "yours": false,
+    "topic_id": 193,
+    "topic_slug": "pcm-2-constitution-draft-upgrade",
+    "display_username": "Alejandro ",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.paladin.vote/t/decentralizing-paladin-the-path-onwards/201/2",
+      "internal": true,
+      "reflection": true,
+      "title": "Decentralizing Paladin - The path onwards",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 2,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pcm-2-constitution-draft-upgrade/193/2",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 520,
+    "name": "",
+    "username": "dwidoo",
+    "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/ed8c4c/{size}.png",
+    "created_at": "2022-04-18T22:39:17.078Z",
+    "cooked": "<p>Wow! Big <img src=\"https://emoji.discourse-cdn.com/twitter/clap.png?v=12\" title=\":clap:\" class=\"emoji\" alt=\":clap:\" loading=\"lazy\" width=\"20\" height=\"20\"> for this neat draft!<br>\nI do have some questions / comments (disclaimer : I don\u2019t have a legal background).</p>\n<ol>\n<li>\n<p>Does circulating supply include hPAL / locked PAL? + Maybe precising that staked and locked PAL holders are considered PAL holders.</p>\n</li>\n<li>\n<p>Need to define \u00ab simple majority \u00bb.</p>\n</li>\n<li>\n<p>Art. 13 No mention of renewing/replacement voting in Assembly for StratCom EdCom members (like SecCom)?</p>\n</li>\n<li>\n<p>How do holders/delegates push proposals to EdCom ?</p>\n</li>\n<li>\n<p>Art 14 2. Blacklist missed an \u00ab L \u00bb</p>\n</li>\n<li>\n<p>Art 15 Are they allowed to sign NDAs about these discussions with external parties?</p>\n</li>\n<li>\n<p>Art 16</p>\n</li>\n</ol>\n<blockquote>\n<p>Opinions on the smooth running of PALADIN from the most important technical and political contributors.</p>\n</blockquote>\n<p>Who are they? (\u201cthe most important\u201d)</p>\n<ol start=\"8\">\n<li>\n<p>\u00ab Provides assistance to anyone wishing to make a proposal. \u00bb Really anyone or those eligible under Article 9 ?</p>\n</li>\n<li>\n<p>I think we could make the articles 13 14 15 16 clearer by structuring more homogeneously each committee section (art 14 to 16) with - mission,  composition, election &amp; mandate duration - remuneration  etc. and avoid redundancy with art. 13</p>\n</li>\n<li>\n<p>Art 17   <code>A remuneration range is decided a priori during the Annual Assembly (in n)</code><br>\nWho exactly suggests this range a priori ?</p>\n</li>\n</ol>",
+    "post_number": 3,
+    "post_type": 1,
+    "posts_count": 3,
+    "updated_at": "2022-04-18T22:39:17.078Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 2,
+    "reads": 13,
+    "readers_count": 12,
+    "score": 12.6,
+    "yours": false,
+    "topic_id": 193,
+    "topic_slug": "pcm-2-constitution-draft-upgrade",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 111,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pcm-2-constitution-draft-upgrade/193/3",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   438,
+   439,
+   520
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1597
+  ],
+  [
+   3,
+   1571
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [],
+ "tags_descriptions": {},
+ "fancy_title": "PCM 2 : Constitution Draft Upgrade",
+ "id": 193,
+ "title": "PCM 2 : Constitution Draft Upgrade",
+ "posts_count": 3,
+ "created_at": "2022-03-23T20:37:56.771Z",
+ "views": 611,
+ "reply_count": 0,
+ "like_count": 2,
+ "last_posted_at": "2022-04-18T22:39:17.078Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "pcm-2-constitution-draft-upgrade",
+ "category_id": 13,
+ "word_count": 2964,
+ "deleted_at": null,
+ "user_id": 102,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": null,
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_193",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 3,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 3,
+ "show_read_indicator": false,
+ "thumbnails": null,
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PIP-2 : Paladin Constitution Draft (Formerly PCM-0)",
+   "id": 53,
+   "title": "PIP-2 : Paladin Constitution Draft (Formerly PCM-0)",
+   "slug": "pip-2-paladin-constitution-draft-formerly-pcm-0",
+   "posts_count": 11,
+   "reply_count": 5,
+   "highest_post_number": 12,
+   "image_url": null,
+   "created_at": "2021-11-22T19:54:56.222Z",
+   "last_posted_at": "2023-01-03T13:25:52.621Z",
+   "bumped": true,
+   "bumped_at": "2023-01-03T13:25:52.621Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 33,
+   "views": 1327,
+   "category_id": 26,
+   "featured_link": null,
+   "op_like_count": 17,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 75,
+      "username": "fig",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/fig/{size}/98_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 16,
+      "username": "jakelynch",
+      "name": "Jake Lynch",
+      "avatar_template": "/user_avatar/gov.paladin.vote/jakelynch/{size}/34_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-23: Switch governance to an Optimistic Council",
+   "id": 554,
+   "title": "PIP-23: Switch governance to an Optimistic Council",
+   "slug": "pip-23-switch-governance-to-an-optimistic-council",
+   "posts_count": 6,
+   "reply_count": 2,
+   "highest_post_number": 6,
+   "image_url": null,
+   "created_at": "2024-05-02T09:53:22.854Z",
+   "last_posted_at": "2024-05-19T13:32:30.959Z",
+   "bumped": true,
+   "bumped_at": "2024-05-19T13:44:52.419Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [
+    {
+     "id": 7,
+     "name": "governance",
+     "slug": "governance"
+    }
+   ],
+   "tags_descriptions": {},
+   "like_count": 3,
+   "views": 529,
+   "category_id": 22,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Redesigning Paladin Governance",
+   "id": 548,
+   "title": "Redesigning Paladin Governance",
+   "slug": "redesigning-paladin-governance",
+   "posts_count": 23,
+   "reply_count": 11,
+   "highest_post_number": 23,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/59b76deef0dc6e657af7ea7d945f8898a4d9a40c.png",
+   "created_at": "2024-03-25T12:34:20.718Z",
+   "last_posted_at": "2024-05-26T14:35:25.812Z",
+   "bumped": true,
+   "bumped_at": "2024-05-26T14:35:25.812Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 18,
+   "views": 1171,
+   "category_id": 1,
+   "featured_link": null,
+   "op_like_count": 5,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 187,
+      "username": "alex_eth",
+      "name": "alex_eth",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alex_eth/{size}/323_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 28,
+      "username": "Salome",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/salome/{size}/44_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 210,
+      "username": "bobbay",
+      "name": "bobby",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/f04885/{size}.png",
+      "trust_level": 0
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-8 : Paladin Governance Framework update (Formerly PGP-24)",
+   "id": 325,
+   "title": "PIP-8 : Paladin Governance Framework update (Formerly PGP-24)",
+   "slug": "pip-8-paladin-governance-framework-update-formerly-pgp-24",
+   "posts_count": 18,
+   "reply_count": 13,
+   "highest_post_number": 18,
+   "image_url": null,
+   "created_at": "2022-11-28T17:43:15.381Z",
+   "last_posted_at": "2022-12-26T11:46:10.644Z",
+   "bumped": true,
+   "bumped_at": "2022-12-26T11:46:10.644Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 33,
+   "views": 1562,
+   "category_id": 26,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 4,
+      "username": "Tomo",
+      "name": "Tomo",
+      "avatar_template": "/user_avatar/gov.paladin.vote/tomo/{size}/211_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 151,
+      "username": "Kene_StableLab",
+      "name": "Kene_StableLab",
+      "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 152,
+      "username": "StephaneSG",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/stephanesg/{size}/213_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Welcome to the Realm!",
+   "id": 7,
+   "title": "Welcome to the Realm!",
+   "slug": "welcome-to-the-realm",
+   "posts_count": 3,
+   "reply_count": 0,
+   "highest_post_number": 8,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/ab29e2c25eae2b7abdf1a0429264b60ddcb2ddcd_2_1024x537.png",
+   "created_at": "2021-11-10T13:23:41.688Z",
+   "last_posted_at": "2021-11-15T16:23:24.915Z",
+   "bumped": true,
+   "bumped_at": "2021-11-15T16:24:07.982Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": true,
+   "unpinned": null,
+   "excerpt": "Welcome to the Paladin\u2019s Realm traveler! \nHere, you can find thought provoking, engaging discussion on dGov (decentralized governance), DeFi (decentralized finance), and everything related to the (Paladin) Realm! \nYou wi&hellip;",
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 3,
+   "views": 1082,
+   "category_id": 24,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": -1,
+      "username": "system",
+      "name": "system",
+      "avatar_template": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/9df1ecd4bf9effb48d46a79a3a40b57f360e5372.png",
+      "admin": true,
+      "moderator": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 2,
+    "username": "AlejandroPaladin",
+    "name": "Alejandro ",
+    "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 4
+   },
+   {
+    "id": 102,
+    "username": "Roald",
+    "name": "Roald",
+    "avatar_template": "/user_avatar/gov.paladin.vote/roald/{size}/129_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 1
+   },
+   {
+    "id": 111,
+    "username": "dwidoo",
+    "name": "",
+    "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/ed8c4c/{size}.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   }
+  ],
+  "created_by": {
+   "id": 102,
+   "username": "Roald",
+   "name": "Roald",
+   "avatar_template": "/user_avatar/gov.paladin.vote/roald/{size}/129_2.png"
+  },
+  "last_poster": {
+   "id": 111,
+   "username": "dwidoo",
+   "name": "",
+   "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/ed8c4c/{size}.png"
+  }
+ },
+ "bookmarks": []
+}

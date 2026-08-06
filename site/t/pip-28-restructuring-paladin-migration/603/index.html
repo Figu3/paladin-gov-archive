@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-28: Restructuring Paladin - Migration — Paladin Governance</title>
+<meta name="description" content="TL-DR: This is part 1 of the DAO restructuring - setting up the parameters of the token migration Context : PAL has been the governance token of Paladin for the past 3 years. As th">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/paladin-improvement-protocol-pip/22/">Paladin Improvement Protocol (PIP)</a>
+      <span class="code mono">PIP-28</span>
+    </div>
+    <h1>PIP-28: Restructuring Paladin - Migration</h1>
+    <p class="tmeta mono">
+      11 April 2025 &middot;
+      11 posts &middot;
+      633 views &middot;
+      7 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2025-04-11T16:35:51.049Z">11 Apr 2025</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p><em>TL-DR: This is part 1 of the DAO restructuring - setting up the parameters of the token migration</em></p>
+<p><strong>Context</strong>:<br>
+PAL has been the governance token of Paladin for the past 3 years. As the project refocuses on its most profitable protocol (Rings), we believe that having one unified value accretive asset would streamline value in a significant way.</p>
+<p>We believe a migration is a better option than creating a fully new token since the same development team is behind the project. We’re also using Paladin technology at the core of the protocol (Quest) and have leveraged Paladin funds to build the project out. Protocol Owned Liquidity has always been a focus, and migrating to a new token would mean we can keep the same high quality liquidity at no additional costs. Furthermore, doing right by the current stakeholders seems simply a better alternative than maximising short term value from a new token. We want the project to succeed because it’s good, not because it’s the new FoMo.</p>
+<p>Our suggestion is to deploy on Sonic since this is where we are seeing the brunt of the economic activity of the protocol. Additionally FeeM will provide additional DAO revenue simply by the fact the token is Sonic native. The low fee environment will also help us make relatively complex tokenomics use-able for retail users.</p>
+<p><strong>Technical implementation:</strong><br>
+The migration will last two years exactly. After this period, all unclaimed NEWTOKENs will go to the DAO Treasury. All hPAL lockers will be mass unlocked once the migration process begins and PoL has been migrated. Currently locked users will have to lock for at least a year and will receive veNEWTOKEN During this period, users will be able to deposit their PAL into a contract and receive the NEWTOKEN.</p>
+<p><strong>Additional considerations</strong><br>
+<em>Total supply</em></p>
+<p>PAL is currently distributed in the following fashion:</p>
+<ul>
+<li>42.32% Paladin Community Stakeholders</li>
+<li>43.35% DAO treasury</li>
+<li>11.5% Mithras Labs Contributors</li>
+<li>2.83% PoL</li>
+</ul>
+<p>Supply numbers are a psychological tool, while the current numbers are acceptable we recommend moving to a total supply of 20,000,000 NEW TOKENS. Meaning that each stakeholder would receive 4 NEWTOKENS for each 10 PAL migrated.</p>
+<p><em>Inflation:</em><br>
+While we’re comfortable with executing on the short term with the available tokens, we do not want this to hinder us in the future. The goal of the coming proposals will be to allocate most of the supply (around 85%) to specific systems making emissions much more predictive. As such we will bring a future proposal up separately on the matter in order to avoid over-cluttering this proposal.</p>
+<p><em>Migration safeguards:</em><br>
+A big issue with migrations is arbitrage between the new token who has the most liquidity (all PoL will be migrated to NEWTOKEN pools) and the old token. A way to limit this is to vest / lock migrated users. This is especially important here as we will mass unlock all hPAL users and 53% of the supply will be entirely liquid with only 3% of it in guaranteed liquidity. We believe forcing a lock isn’t for everyone and as such, users will have 2 options:</p>
+<ul>
+<li>Lock for a year and earn 4 veNEWTOKENs per 10 PAL as well as upcoming revenue sharing in NEWTOKEN;</li>
+<li>Migrate 10 PAL for 3 liquid NEWTOKENs;</li>
+</ul>
+<p><em>Means:</em></p>
+<ul>
+<li>Cancel VoteFlywheel emissions immediately;</li>
+<li>Build a migration tool/UI;</li>
+<li>Cover development costs (40,000 EUR)</li>
+<li>Deploy NEWTOKEN</li>
+</ul>
+<p><em>Voting options:</em></p>
+<ul>
+<li>Do a token migration to NEWTOKEN and deploy it on Sonic;</li>
+<li>Do a token migration to NEWTOKEN and deploy it on Ethereum;</li>
+<li>Keep PAL</li>
+<li>Rework the proposal</li>
+</ul>
+<div class="poll" data-poll-charttype="bar" data-poll-name="poll" data-poll-public="true" data-poll-results="always" data-poll-status="open" data-poll-type="regular">
+<div class="poll-container">
+<ul>
+<li data-poll-option-id="723ce451375c76e5694a1c53e7884b54">Migrate on Sonic</li>
+<li data-poll-option-id="7a8374171e60ce42e8f6658229b591c9">Migrate on Ethereum</li>
+<li data-poll-option-id="564a5e8df9f4e044c6c92e7d2055f46a">Maintain PAL</li>
+<li data-poll-option-id="5e6fefa6f9ab192a314175ebbd6d6447">Rework</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/b7a18197d0-460_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">mermand0</span><span class="realname">MERMAND0</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2025-04-12T00:24:23.624Z">12 Apr 2025</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I think it makes the most sense to “Do a token migration to NEWTOKEN and deploy it on Sonic” but I think the vesting for the migration should be different to do something similar to xSHADOW so the lock users get the highest reward (4 tokens), a 6 month vest for 4 tokens liquid, or instant exit for 2 tokens with the forfetted tokens going back into a reward pool for lockers, as an example.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/381395bc2c-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Esaul</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2025-04-12T16:55:57.036Z">12 Apr 2025</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Its a no brainer to to Do a token migration to NEWTOKEN and deploy it on Sonic, since a lot of activity is on there.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2025-04-17T11:00:17.994Z">17 Apr 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for this proposal !</p>
+<p>I agree that unifying the protocols under a single brand makes sense, but I think this brand should be Paladin. Creating a new token doesn’t seems right as the goal was always to build an ecosystem that drives value around PAL.</p>
+<p>As for the migration, I understand the goal is to be native on Sonic to drive most supply &amp; volume there as that’s where most of the Rings activity is at the time, but it would also create complexity especially for hPAL lockers and penalize users with the vesting / lock on migrated tokens to prevent arbitrages. Moreover, the token is already live on Sonic and easily accessible with LayerZero so even the migration doesn’t seem worth it.</p>
+<p>Maybe another solution to drive most of the PAL supply &amp; volume on Sonic could be to simply increase the POL there (with or ideally without reducing the mainnet one). This + profit sharing introduction should help to organically reach this goal.</p>
+<p>The ability to stake/lock/relock on mainnet could also be restricted when profit sharing is launched, insuring that all new stakers/lockers would go on Sonic while making sure old lockers can receive rewards until their lock ends.</p>
+<p>This seems more efficient than building a migration tool &amp; dev costs, as well as vesting users. 40k could also increase Sonic POL by approx 30% at current prices.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2025-04-17T14:20:29.141Z">17 Apr 2025</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Keeping the Paladin brand is unfortunately not really possible.<br>
+Last event we attended, more people knew Rings, a two month old project, than Paladin, a 4 year old project.<br>
+The Rings X account has 8000+ followers in 4 months, while the Paladin X account has barely 6000 in for years, with a lot more marketing spending.</p>
+<p>It’s very obvious we are pivoting, and a rebrand would help a ton making this clearer to everyone.</p>
+<p>On the migration, we have no choice but to migrate the token if we want to enable inflation (keys were burned at TGE) and there are some design changes that we need to push (total supply change, ticker if rebrand, etc…). Each of these step will be pushed progressively, this one is specifically dedicated to the migration tool.</p>
+<p>In order to lessen the costs, we will not be asking for maintenance fee for April, focusing instead on the migration development fee.</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/b46f2ea06d-464_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">frieez_e</span><span class="realname">Frieeze</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2025-04-19T13:15:54.023Z">19 Apr 2025</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks fo the proposal.<br>
+I agree on the need to unify all of Paladin’s activities under the same brand.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="603">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Supply numbers are a psychological tool, while the current numbers are acceptable we recommend moving to a total supply of 20,000,000 NEW TOKENS. Meaning that each stakeholder would receive 4 NEWTOKENS for each 10 PAL migrated.</p>
+</blockquote>
+</aside>
+<p>Can you elaborate on the logic behind this choice ? Why chose 20 millions and not 25 or 100 ?</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="603">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>We believe forcing a lock isn’t for everyone and as such, users will have 2 options:</p>
+<ul>
+<li>Lock for a year and earn 4 veNEWTOKENs per 10 PAL as well as upcoming revenue sharing in NEWTOKEN;</li>
+<li>Migrate 10 PAL for 3 liquid NEWTOKENs;</li>
+</ul>
+</blockquote>
+</aside>
+<p>It doesn’t seem right to force a 1 year vesting or a 25% slash on holders that may only have a few weeks/months left in their lock.<br>
+If the megration period is scheduled to last 2 years it would be easier to let current locks expire and then migrate them.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2025-04-19T14:35:47.007Z">19 Apr 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>To be clear, everyone will be unlocked for the migration (this vote will mass unlock hPAL). Locked or liquid has no impact on your migration choices.</p>
+<p>As for the metric, the idea is that there is a clear disfavor towards assets worth a cent or less. 20m is a clean number, but closer to the BTC supply, which can help quick comparisons.</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2025-04-22T22:16:33.376Z">22 Apr 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><a href="https://snapshot.box/#/s:pip.palvote.eth/proposal/0x7c43fa6b3e07f09b5e54358ed0f940196fa3607a861468408a98c91334cdfd77" class="onebox" target="_blank" rel="noopener">https://snapshot.box/#/s:pip.palvote.eth/proposal/0x7c43fa6b3e07f09b5e54358ed0f940196fa3607a861468408a98c91334cdfd77</a></p>
+<p>Vote is now live</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/f34a8789a2-462_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">hanbonjovi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2025-04-22T23:59:57.590Z">22 Apr 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>lfg. looking forward to the rebrand!</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2025-04-26T05:12:57.112Z">26 Apr 2025</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="5" data-topic="603">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Keeping the Paladin brand is unfortunately not really possible.<br>
+Last event we attended, more people knew Rings, a two month old project, than Paladin, a 4 year old project.<br>
+The Rings X account has 8000+ followers in 4 months, while the Paladin X account has barely 6000 in for years, with a lot more marketing spending.</p>
+</blockquote>
+</aside>
+<p>This is mostly because it was pushed by big accounts like Sonic, Cronje etc but imo this should have been used as an opportunity to highlight the full Paladin ecosystem from the start, and it can still be done but gotta mention it as “Rings by Paladin”</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="603">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>On the migration, we have no choice but to migrate the token if we want to enable inflation (keys were burned at TGE) and there are some design changes that we need to push (total supply change, ticker if rebrand, etc…). Each of these step will be pushed progressively, this one is specifically dedicated to the migration tool.</p>
+</blockquote>
+</aside>
+<p>Sounds like the decision is already taken, but really not a fan of migrating the token as it can have very bad effect if done wrong / with bad timing which could be the case here considering market uncertainties.</p>
+<p>Also, agree with Frieeze on the slashing/vesting. If a migration is approved, long term holders shouldn’t be penalized. This should have been removed before pushing to vote.</p>
+<p>TLDR:</p>
+<ul>
+<li>For a visual rebrand (logo/UI) &amp; growing liquidity on Sonic</li>
+<li>Against a token migration (should remain PAL on mainnet)</li>
+<li>Strongly against migration with slashing and/or vesting for LT believers</li>
+</ul></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/6fc7ca7b8c-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">2beornot2be</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2025-05-23T09:51:04.392Z">23 May 2025</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Do you have any plan to expand Rings (and new token) to other chains than Sonic or Ethereum?<br>
+As Rings totally correlated to Sonic’s success.</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/reshaping-the-future-of-paladin/600/"><span class="pn-l">Previous</span>Reshaping the future of Paladin</a><a class="pn next" href="../../../t/pgm-66-grant-tholgar-team-for-rings-development/610/"><span class="pn-l">Next</span>PGM-66 : Grant Tholgar team for Rings development</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

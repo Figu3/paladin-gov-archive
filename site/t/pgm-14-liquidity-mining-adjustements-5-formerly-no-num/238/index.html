@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-14 : Liquidity Mining Adjustements #5 (Formerly No Num) — Paladin Governance</title>
+<meta name="description" content="TL-DR : Reducing StkAAVE emissions, stopping UNI emissions and providing a reserve for upcoming pool. Context : As stated in PuRe 1 , and confirmed in PGP-4 we have gathered data t">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-approved/28/">PGM - Approved</a>
+      <span class="code mono">PGM-14</span>
+    </div>
+    <h1>PGM-14 : Liquidity Mining Adjustements #5 (Formerly No Num)</h1>
+    <p class="tmeta mono">
+      12 May 2022 &middot;
+      15 posts &middot;
+      753 views &middot;
+      4 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2022-05-12T12:06:34.839Z">12 May 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>TL-DR : <em>Reducing StkAAVE emissions, stopping UNI emissions and providing a reserve for upcoming pool.</em></p>
+<p><strong>Context :</strong><br>
+As stated <a href="https://meet.google.com/zmj-svmu-pnp">in PuRe 1</a>, and confirmed in PGP-4 we have gathered data to optimize the distribution of PAL for deposits with April and the cataclysmic early May data. This is the last update as the program is reaching its end. We intend to propose a renewal in the next weeks, with a transparency report on the DAOs spendings for the handover of treasury to the Community Multisig.</p>
+<p>Reminder : <em>The LM campaign was created to push the deposit pools to proposal threshold, this goal hasn’t been reached yet, but the stkAave pool is still growing exponentially and we want to use this opportunity to make palStkAave the default wrapper.</em></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/8e3ea7ffa0-189f085c55a0032c42cf141f1a3afda0d722439a.png" data-download-href="../../../assets/0169d0421e-3vObtSdHRrRI1GwVEPQUcLCrQ4G.png" title=""><img src="../../../assets/dffcbaed69-189f085c55a0032c42cf141f1a3afda0d722439a_2_524x369.png" alt="" data-base62-sha1="3vObtSdHRrRI1GwVEPQUcLCrQ4G" width="524" height="369" role="presentation" srcset="../../../assets/dffcbaed69-189f085c55a0032c42cf141f1a3afda0d722439a_2_524x369.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/189f085c55a0032c42cf141f1a3afda0d722439a_2_786x553.png 1.5x, ../../../assets/8e3ea7ffa0-189f085c55a0032c42cf141f1a3afda0d722439a.png 2x" data-dominant-color="F0F0EF"><div class="meta">
+<svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">903×637 33.5 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg>
+</div></a></div></p>
+<p><strong>Proposal :</strong></p>
+<ul>
+<li>
+<p>Stop UNI pool emissions;</p>
+</li>
+<li>
+<p>Reduce to 20k PAL / month the Curve v2 palStkAave pool budget;</p>
+</li>
+<li>
+<p>Reduce to 60k PAL / month the palStkAave pool budget;</p>
+</li>
+<li>
+<p>Switch APWine strategy from PAL emissions to OTC swap and gauge redirection;</p>
+</li>
+<li>
+<p>Switch rewards to hPAL</p>
+</li>
+</ul>
+<p><strong>Rationale :</strong><br>
+The markets are bleeding very hard with the Terra implosion this week. PAL stood out quite well which means that APY increased significantly. Despite all of this and even having raised LM, the stkAave pool is at a standstill.</p>
+<p>We want to keep rewarding depositors while limiting the selling pressure for now.</p>
+<p>This LM program is set to expire towards the end of May. We believe it should be extended and will post a proposal soon on the topic.</p>
+<p><strong>Means :</strong><br>
+None outside of gas spendings to adjust mining output.</p>
+<p><strong>Voting Options :</strong><br>
+No / Not voting will execute the changes</p></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2022-05-12T13:40:20.030Z">12 May 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>As we have seen, despite the market dump, the $PAL is doing well compared to the market</p>
+<p>but I don’t necessarily understand why we have to reduce the rewards of the aave/palstkaave curve pool or the palstkaave pool?<br>
+The apy may have increased, but the position ($) has decreased, I farm as much $PAL as before the dump, and we see that there has not been much selling pressure</p>
+<p>On the other hand, I agree on the change of reward PAL-&gt;hPAL !</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2022-05-13T15:13:30.379Z">13 May 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>The question is more of the opposite. Why don’t we reduce them ? if APY is higher but it hasn’t attracted capital, why spend so much money on it ?</p>
+<p>Bear in mind that we are in a difficult macro cycle and we have to turtle and concentrate on high value creation opportunities</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2022-05-14T20:24:34.709Z">14 May 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Maybe 30k PAL / month on the palStkAave Curve pool during 1 month or until Gauge ?<br>
+-50% yield is maybe a bit excessive (imo)</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2022-05-16T07:52:59.404Z">16 May 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I agree with Starny here, it’s true that we need to be careful about the liquidity mining, however these are extreme measures discussed: -50% on Curve, -40% on Paladin and -100% on APWine with an token swap and -100% for Uni.</p>
+<p>Tbh not sure about the Uni pool, maybe it’s worth it to focus on StkAave but there is around 300K$ in UNI on Paladin that might leave without LM. I agree 35% is important (even if this is related to the market dropping), maybe we could try to reduce to 5K/month first ? Unless if we dont mind loosing some UNI TVL for now, in which case we could stop it</p>
+<p>About the Curve pool, the APR is also higher only because AAVE dropped from 160$ to 80$, however the liquidity on this pool is very important and needed, and I think removing 50% of the rewards to a pool that actually dropped 50% in value may not be the best move if we want to keep the current liquidity.<br>
+We might even want to consider increasing the liquidity considering the current slippage for ~10k$ worth of AAVE, in which case we shouldn’t reduce it at all but if the point is to reduce everything, starting from 35 or 30K instead of 40K as mentioned <span class="mention" title="starny">@Starny</span> makes more sense imo.</p>
+<p>About Paladin Lending, I agree that the growth has slowed and it’s mostly organic growth now, but we’re quite close of the 80K AAVE, and with the low price it should be easier to reach it, but by moving to 60K PAL/month, we might lose some of these deposits.<br>
+Iirc currently there is 100K PAL/month for 21% APR with 60K AAVE, so we could progressively lowering it and see how it goes, maybe 75K is a good start ?</p>
+<p>About APWine, I agree about the token swap idea, and it make sense to not have both LM + vote to allocate more APW rewards on the pool, but a token swap needs to be voted by both DAOs and maybe split on several tranches to have average prices. It also depends of the amount to be swapped to consider how much votes would be redirected so how much APR etc.</p>
+<p>For these reasons I believe we should wait for it to be voted and swapped to fully stop the LM, but we discussed on the last LM adjustment post to start with 15K PAL/month for 2 weeks before lowering it to 10K PAL if it doesn’t grow.<br>
+The LM started one month ago, I don’t have the exact numbers of tokens, but when the LM started, the pool was around 620K$, and it went up to 930K$ iirc, so there was more deposits since AAVE didn’t pump (even if we can argue that this might not be new users), then AAVE price /2, and since there is still 450K$ in the pool, there was probably almost no withdrawal.<br>
+So the APWine LM was reduced by 30% after two weeks even if the pool increased in token amount, so I think it should stay to 10K PAL / month until we have more information on the other possibilities such as the token swap.</p>
+<p>Finally, fully agree about moving to hPAL rewards to reduce the selling pressure.<br>
+So to summarize, imo:</p>
+<ul>
+<li>Reduce UNI from 10K to 5K PAL/month if we want to keep UNI TVL or kill the LM if not</li>
+<li>Reduce Curve palStkAAVE from 40k to 35-30K PAL month instead of 20</li>
+<li>Reduce Paladin lending on stkAave from 100K to 75-70K PAL/month instead of 60</li>
+<li>Keep the LM to 10K on APW instead of 0 until the token swap considering it was already reduced from 15K to 10K two weeks ago and that it started one month ago.</li>
+<li>Move from PAL to hPAL rewards</li>
+</ul></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2022-05-16T08:21:01.684Z">16 May 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>A bit more explanation on how we ended up on those proposed changes:</p>
+<ul>
+<li>UNI Pool =&gt; this is just following the trend we also applied to the others Pools earlier this year (COMP &amp; AAVE). The Pool does not grow, is not a a size where the votes can be useful, and even with current amount of rewards the Pool is actually seeing more withdraws than deposits</li>
+<li>Curve palStkAave Pool =&gt; We initially started at 20k/month, and are aiming to return to this value for now. We also think this pool is important for the stkAave PalPool, but the increase to 40k/month was trying to increase the depth of the pool, and by that increase the size of the stkAave PalPool. This was not as successful as expected, hence the change back to the 1st distribution amount.</li>
+<li>stkAAVE PalPool =&gt; This is the Pool we’ve been focusing on for a while now, as we think it shows the most potential. Maybe the decrease can be too steep there, and we can try and find a good monthly distribution amount. We want the total PalPool APR to stay around 20%.</li>
+<li>APWine palStkAave LM =&gt; We might have used the wrong wording here, the plan is to finish the current LM campaign (so another 10k/month for the last 2 weeks, then the token swap). But on the topic of growth, as much as it allowed the Apwine Vault &amp; Pools to grow, it was not beneficial for our PalPool: the most seen behavior we saw was users taking palStkAave out of the Paladin Controller, and withdraw half of that from the PalPool to deposit in the APWine PT/Underlying Pool. And this means reducing the amount of stkAave in the PalPool, instead of increasing it, reducing the progress to the 80k stkAave goal. With those results, we don’t think it’s wise to continue offering PAL rewards for users to withdraw from our own PalPool.</li>
+</ul></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2022-05-16T11:53:57.236Z">16 May 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="238">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>and even with current amount of rewards the Pool is actually seeing more withdraws than deposits</p>
+</blockquote>
+</aside>
+<p>I wasn’t aware of this, I guess it’s ok to cut this one then</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="238">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>We initially started at 20k/month, and are aiming to return to this value for now.</p>
+</blockquote>
+</aside>
+<p>I think it’s too early considering the liquidity is still not deep enough, and that we still d’ont have a gauge on this pool, earning CRV that might compensate for a 50% reduction of the PAL rewards, it’s probably better to not lower it too much imo.</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="238">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>This was not as successful as expected, hence the change back to the 1st distribution amount.</p>
+</blockquote>
+</aside>
+<p>Maybe not as expected but it was still successful, and I guess if the rewards drop too much we might loose part of the current TVL</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="238">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>Maybe the decrease can be too steep there, and we can try and find a good monthly distribution amount.</p>
+</blockquote>
+</aside>
+<p>Yes overall I think it’s the case for most of the proposed reductions, and 20% APR would mean a -40% of the PAL APR which is what’s proposed, but it’s calculated with a 80$ AAVE, and i’d be very surprised if it stay to this level, however since we can’t based the decisions on market feelings, if the community agree with 20% being a good long term APR for this pool, we could reduce it to match the expectations and increase it again if AAVE get back to higher prices</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="238">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>(so another 10k/month for the last 2 weeks, then the token swap).</p>
+</blockquote>
+</aside>
+<p>You mean that the swap should be done early June ?</p>
+<p>A vote like this requires 5 days of voting on APW governance + feedback time on the forum before, so we would have like 10 days to publish, discuss and vote on the proposals, assuming that the swap would be done in one time, which is unlikely because the APW price dropped a lot on the last crash,and because the previous token swap was spread over 10 weeks (which is a bit too long so we could aim for a lower period but it helped balance the short term variations of the market)</p>
+<p>This could be done progressively, let’s say over 4 weeks for example, then we could reduce the PAL LM of 25%, and swap, lock and vote on Palstkaave pools with 25% of the token swap value etc</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="238">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>the most seen behavior we saw was users taking palStkAave out of the Paladin Controller, and withdraw half of that from the PalPool to deposit in the APWine PT/Underlying Pool</p>
+</blockquote>
+</aside>
+<p>This could increase by reducing Curve LM and Palpool of 50 and 40% as the spread between the APRs would increase imo</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2022-05-16T12:08:51.818Z">16 May 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Imo good that we have a healthy debate on how Paladin should manage teh current downturn.</p>
+<p>To complete Koga’s explanations, it is important that LM on APWine has been a complete failure. It brought no extra liquidity tous, worse it actually made us lose 1200 stkAave deposits. Over-spending is a cardinal sin in the current market and we need to stop the bleeding as quickly as possible while keeping the integration healthy.</p>
+<p>Keeping the stkAave pool in its current state is of utmost importance as it is a bet that we will be well positioned for Aave’s new tokenomics.<br>
+For the Curve pool we doubled the incentives and the pool failed to grow…</p>
+<p>Here’s a revamp proposal:</p>
+<ul>
+<li>Stop UNI emissions</li>
+<li>Reduce to 20k PAL / month the Curve v2 palStkAave pool budget;</li>
+<li>Reduce to 80k PAL / month the palStkAave pool budget;</li>
+<li>Reduce by 50% APWine emissions and start engaging for a token swap;</li>
+<li>Switch rewards to hPAL</li>
+</ul>
+<p>We will put up the vote tonight to avoid delaying hPAL switch any further if no further complaints arise.</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2022-05-16T13:14:04.374Z">16 May 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Still 20k PAL / month on the Curve pool ? no linear decrease ? Or waiting for the gauge ?<br>
+Without the CRV rewards I’m afraid some people will leave, especially to go to APWine for example which offers a return of +60% apy atm.</p>
+<p>But yes, we should vote quickly to change rewards to hPAL.</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2022-05-16T13:20:59.671Z">16 May 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I’m sorry, what is the point of offering 50%+ APY if it brought no more liquidity vs 20% ? As long as we don’t have concrete arguments over the matter there is no point in changing value.</p>
+<p>For the gauge we have repeated multiple time that it wasn’t a priority. Anyone is free to launch it, but we simply do not have the bandwith to do it in the short term. Gauge votes are extremely taxing events and we have a protocol to build.</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2022-05-16T13:25:50.645Z">16 May 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I totally agree with the reduction of the emission, that’s not the problem.<br>
+I will vote for it in any case, it was only a suggestion (a bit biased certainly, as I am liquidity provider in Aave/palStkAave pool).</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2022-05-16T14:38:49.497Z">16 May 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="10" data-topic="238">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I’m sorry, what is the point of offering 50%+ APY if it brought no more liquidity vs 20% ?</p>
+</blockquote>
+</aside>
+<p>To keep the current liquidity, we should actually think about how we can increase the liquidity, because rn there is a huge slippage for 10k+ trades already, so if the TVL divides by two it will become useless imo</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2022-05-16T14:46:00.655Z">16 May 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I disagree for the Curve pool, it should start by a smaller reduction imo but I agree about other changes</p>
+<aside class="quote no-group" data-username="Figue" data-post="8" data-topic="238">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>We will put up the vote tonight to avoid delaying hPAL switch any further if no further complaints arise.</p>
+</blockquote>
+</aside>
+<p>It might be worth doing two proposals to not delay the switch but take the time to disuss the LM adjustments</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2022-05-16T19:56:36.420Z">16 May 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>We’re repeating arguments here folks and not giving more grounds to them. Let’s let the votes talk for themselves.</p>
+<p>We have doubled the APY on the curve pool and it has failed to attract more capital and your answer is to progressively reduce ? Why ? LPs got 2x money for nothing, how is not going back to the original budget a bad thing ?</p></div>
+</li><li class="post" id="post-15">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-15">#15</a>
+      <time datetime="2022-05-16T20:05:59.883Z">16 May 2022</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><a href="https://signal.paladin.vote/#/proposal/0x6687b6b988937b8d7129a8fac9101c2118ac9c9fe19f644669dfa9172c671f35" class="onebox" target="_blank" rel="noopener">https://signal.paladin.vote/#/proposal/0x6687b6b988937b8d7129a8fac9101c2118ac9c9fe19f644669dfa9172c671f35</a></p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-11-develop-paladins-visual-identity-formerly-pgp-11/236/"><span class="pn-l">Previous</span>PGM-11 : Develop Paladin&#x27;s Visual Identity (Formerly PGP-11)</a><a class="pn next" href="../../../t/pgm-12-2-extending-liquidity-mining-program-formerly-pgp-12/242/"><span class="pn-l">Next</span>PGM-12-2 : Extending Liquidity Mining Program (Formerly PGP-12)</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

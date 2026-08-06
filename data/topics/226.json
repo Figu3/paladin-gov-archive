@@ -1,0 +1,1433 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 567,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2022-04-26T11:21:01.828Z",
+    "cooked": "<p>The Tokemak Core 3 Event is starting on May the 2nd and we have devised a plan to maximize our chances of winning while limiting sunk costs</p>\n<p><strong>Goals :</strong></p>\n<ol>\n<li>Win a Tokemak Reactor to raise liquidity opportunities;</li>\n<li>Diversify treasury with a TOKE swap;</li>\n<li>Use the event as a large awareness campaign;</li>\n<li>Avoid overspending and create a sunk cost situation.</li>\n</ol>\n<p><strong>Context :</strong></p>\n<p>Paladin has been working on deepening its liquidity and closing partnerships to deepen its synergies with major protocols who are successfully creating governance wars.</p>\n<ul>\n<li>Our smart contracts are now one of the biggest Aave holders</li>\n<li>Warden is managing 5M veCRV and we\u2019re in the process of requesting a gauge.</li>\n</ul>\n<p>Tokemak can only be our next destination. Core 3 is an opportunity to attract the attention of the tokemechs, win an OTC swap with their DAO and kickstart the building of an influence market for them.</p>\n<p><strong>Strategy:</strong></p>\n<p>Our current main worry is overspending during the campaign and end up with large DAO sunk costs (ie: no reactor and major spendings). For this reason we simply cannot publicly bribe users to vote for us.</p>\n<p>It is however important to see the impact of bribing on the event\u2019s outcome. In round 2, three out of the five winners won by bribing. They spent over 500,000$ each to win a reactor. These amounts are simply too high for the current budget of our DAO. And public bribing has led to significant dumps later on, which would be net bad for us.</p>\n<p><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/94388cd4eb9d78a075c9877286a08d518ef2e28f.jpeg\" alt=\"\" data-base62-sha1=\"l9dP4kItj2ZJx5kZujn6NGbwxXh\" width=\"482\" height=\"158\" role=\"presentation\"></p>\n<p>During the past round, the bribing average on Votemak was 0.12$ / vote. So we\u2019ve been contacting a few DAOs to arrange OTC deals with actors who would be incentivized to not dump the PALs distributed.</p>\n<p>The biggest part of our campaign strategy is going to be on the marketing front. We\u2019re the project that is offering the most to Tokemak and we just have to make it obvious enough to get the community vote.</p>\n<p>Also, there\u2019s a surprise for those who vote for us, but me no leak.</p>\n<p><strong>Sustainability</strong> :</p>\n<ul>\n<li>We will hold a PGP to confirm the spending of the PALs for the OTC deals;</li>\n<li>No additional PALs will be allocated to avoid a sunk cost situation;</li>\n<li>Dev time for the technological solution that will be introduced;</li>\n</ul>\n<p><strong>Next Steps :</strong></p>\n<ol>\n<li>An article summarizing potential synergies;</li>\n<li>Tokemak\u2019s Spotlight (AMA) on 04/05/22;</li>\n<li>Answer on the 9th of May</li>\n</ol>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-01-03T13:10:10.503Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 9,
+    "reads": 19,
+    "readers_count": 18,
+    "score": 98.8,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 3,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.paladin.vote/t/pgm-12-1-allocating-250k-pal-to-win-a-tokemak-reactor-formerly-pgp-12/233",
+      "internal": true,
+      "reflection": true,
+      "title": "PGM-12-1 : Allocating 250k PAL to win a Tokemak reactor (Formerly PGP-12)",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 569,
+    "name": "",
+    "username": "FrenchTony",
+    "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+    "created_at": "2022-04-26T11:59:21.843Z",
+    "cooked": "<aside class=\"quote no-group\" data-username=\"Figue\" data-post=\"1\" data-topic=\"226\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/figue/48/38_2.png\" class=\"avatar\"> Figue:</div>\n<blockquote>\n<p>surprise for those who vote for us, but me no leak.</p>\n</blockquote>\n</aside>\n<p>If you tell me the secret, I promise I won\u2019t repeat it. <img src=\"https://emoji.discourse-cdn.com/twitter/zipper_mouth_face.png?v=12\" title=\":zipper_mouth_face:\" class=\"emoji\" alt=\":zipper_mouth_face:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n<p>It\u2019s great to see that the team is coming up with creative ways to avoid the high cost and non guaranteed outcome of bribing.<br>\nI\u2019m not entirely clear on the proposal though. Can you please clarify if you are suggesting an OTC swap directly with Tokemak, which would then effectively bypass the Core event?  Or are you saying that we would do OTC swaps with different DAOs that are Toke holders and who could vote for us during the event?</p>",
+    "post_number": 2,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2022-04-26T11:59:21.843Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 1,
+    "incoming_link_count": 3,
+    "reads": 17,
+    "readers_count": 16,
+    "score": 98.4,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 98,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/2",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 574,
+    "name": "",
+    "username": "Miaki",
+    "avatar_template": "/user_avatar/gov.paladin.vote/miaki/{size}/125_2.png",
+    "created_at": "2022-04-26T13:21:43.514Z",
+    "cooked": "<p>Very good question!<br>\nThis is the second option : <a href=\"https://gov.apwine.fi/t/apgp-7-vote-for-your-toke-pals/203\" rel=\"noopener nofollow ugc\">Paladin x APWine</a></p>\n<p>I know the marketing Guild has not been created yet but I invite all people to spread the word on social media with Threads, videos, memes etc !</p>\n<p>We will get this reactor Pals !</p>",
+    "post_number": 3,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2022-04-26T13:21:43.514Z",
+    "reply_count": 1,
+    "reply_to_post_number": 2,
+    "quote_count": 0,
+    "incoming_link_count": 1,
+    "reads": 17,
+    "readers_count": 16,
+    "score": 88.4,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.apwine.fi/t/apgp-7-vote-for-your-toke-pals/203",
+      "internal": false,
+      "reflection": false,
+      "title": "APGP 7: Vote for your Toke Pals - Governance Proposals (APGP) - APWine",
+      "clicks": 3
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "reply_to_user": {
+     "id": 98,
+     "username": "FrenchTony",
+     "name": "",
+     "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 96,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/3",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 575,
+    "name": "",
+    "username": "FrenchTony",
+    "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+    "created_at": "2022-04-26T13:44:22.431Z",
+    "cooked": "<p>Ok, great. How many other DAOs are we having talks with?<br>\nAPWine controls 43k tToke, but that\u2019s still far from the 6.4M votes they gathered to secure the 5th spot in the Core2 event. (I assume 1tToke = 1 vote?)</p>",
+    "post_number": 4,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2022-04-26T13:44:22.431Z",
+    "reply_count": 1,
+    "reply_to_post_number": 3,
+    "quote_count": 0,
+    "incoming_link_count": 2,
+    "reads": 15,
+    "readers_count": 14,
+    "score": 33.0,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 96,
+     "username": "Miaki",
+     "name": "",
+     "avatar_template": "/user_avatar/gov.paladin.vote/miaki/{size}/125_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 98,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/4",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 576,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2022-04-26T14:53:17.917Z",
+    "cooked": "<p>1 tToke=6 votes.<br>\nWe are discussing with 2 other DAOs but nothing conclusive yet.</p>",
+    "post_number": 5,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2022-04-26T14:53:17.917Z",
+    "reply_count": 0,
+    "reply_to_post_number": 4,
+    "quote_count": 0,
+    "incoming_link_count": 2,
+    "reads": 15,
+    "readers_count": 14,
+    "score": 103.0,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 98,
+     "username": "FrenchTony",
+     "name": "",
+     "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 4
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/5",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 4
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 4,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 577,
+    "name": "Jake Lynch",
+    "username": "jakelynch",
+    "avatar_template": "/user_avatar/gov.paladin.vote/jakelynch/{size}/34_2.png",
+    "created_at": "2022-04-26T14:53:41.911Z",
+    "cooked": "<p>Agreed - getting in the TOKE reactor is the next logical step and a priority. I think the question is how much are you thinking we will need to OTC with other DAOs?</p>\n<p>Also a more concrete explanation of how we will leverage the reactor would be helpful. I assume many PALs are unfamiliar with Tokemak.</p>",
+    "post_number": 6,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2022-04-26T14:53:41.911Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 1,
+    "reads": 14,
+    "readers_count": 13,
+    "score": 117.8,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "Jake Lynch",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 16,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/6",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 578,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2022-04-26T14:55:25.398Z",
+    "cooked": "<p>Article will be published end of week ser</p>",
+    "post_number": 7,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2022-04-26T14:55:25.398Z",
+    "reply_count": 1,
+    "reply_to_post_number": 6,
+    "quote_count": 0,
+    "incoming_link_count": 2,
+    "reads": 14,
+    "readers_count": 13,
+    "score": 77.8,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 16,
+     "username": "jakelynch",
+     "name": "Jake Lynch",
+     "avatar_template": "/user_avatar/gov.paladin.vote/jakelynch/{size}/34_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/7",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 579,
+    "name": "Jake Lynch",
+    "username": "jakelynch",
+    "avatar_template": "/user_avatar/gov.paladin.vote/jakelynch/{size}/34_2.png",
+    "created_at": "2022-04-26T14:59:13.455Z",
+    "cooked": "<p>looking forward to it<br>\n<img src=\"https://emoji.discourse-cdn.com/twitter/shield.png?v=12\" title=\":shield:\" class=\"emoji only-emoji\" alt=\":shield:\" loading=\"lazy\" width=\"20\" height=\"20\"> <img src=\"https://emoji.discourse-cdn.com/twitter/handshake.png?v=12\" title=\":handshake:\" class=\"emoji only-emoji\" alt=\":handshake:\" loading=\"lazy\" width=\"20\" height=\"20\"> <img src=\"https://emoji.discourse-cdn.com/twitter/shield.png?v=12\" title=\":shield:\" class=\"emoji only-emoji\" alt=\":shield:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
+    "post_number": 8,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2022-04-26T14:59:13.455Z",
+    "reply_count": 0,
+    "reply_to_post_number": 7,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 14,
+    "readers_count": 13,
+    "score": 47.8,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "Jake Lynch",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 1,
+     "username": "Figue",
+     "name": "Romain",
+     "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 16,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/8",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 580,
+    "name": "",
+    "username": "fig",
+    "avatar_template": "/user_avatar/gov.paladin.vote/fig/{size}/98_2.png",
+    "created_at": "2022-04-26T15:02:58.689Z",
+    "cooked": "<p>F-yea. Tokemak could be a major catalyst for the next stage of Paladin\u2019s growth.</p>\n<p>We have seen its efficacy with other partnerships and past C.o.R.E. events such as FXS, SUSHI, OHM, ILV, et al. All have seen a near-term jump in token valuations.</p>\n<p>I agree with the team\u2019s intent to \u201cwin a Tokemak Reactor to raise liquidity opportunities.\u201d This will massively benefit the DAO - in terms of liquidity, but also marketing and new-user onboarding.</p>\n<p>Best of luck, let us know how we can best support you.</p>",
+    "post_number": 9,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2022-04-26T15:02:58.689Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 2,
+    "reads": 13,
+    "readers_count": 12,
+    "score": 137.6,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 4
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 75,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/9",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 4
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 4,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 581,
+    "name": "Alejandro ",
+    "username": "AlejandroPaladin",
+    "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+    "created_at": "2022-04-26T15:10:46.373Z",
+    "cooked": "<p>Until the Orders are fully up and running, the best thing for the DAO to do is to share and RT all of our posts and articles to spread the world. <img src=\"https://emoji.discourse-cdn.com/twitter/muscle.png?v=12\" title=\":muscle:\" class=\"emoji\" alt=\":muscle:\" loading=\"lazy\" width=\"20\" height=\"20\"> <img src=\"https://emoji.discourse-cdn.com/twitter/shield.png?v=12\" title=\":shield:\" class=\"emoji\" alt=\":shield:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
+    "post_number": 10,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2022-04-26T15:10:46.373Z",
+    "reply_count": 0,
+    "reply_to_post_number": 9,
+    "quote_count": 0,
+    "incoming_link_count": 1,
+    "reads": 13,
+    "readers_count": 12,
+    "score": 22.6,
+    "yours": false,
+    "topic_id": 226,
+    "topic_slug": "tokemak-core-3-strategy",
+    "display_username": "Alejandro ",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "reply_to_user": {
+     "id": 75,
+     "username": "fig",
+     "name": "",
+     "avatar_template": "/user_avatar/gov.paladin.vote/fig/{size}/98_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 2,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/tokemak-core-3-strategy/226/10",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   567,
+   569,
+   574,
+   575,
+   576,
+   577,
+   578,
+   579,
+   580,
+   581
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1563
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [],
+ "tags_descriptions": {},
+ "fancy_title": "Tokemak Core 3 Strategy",
+ "id": 226,
+ "title": "Tokemak Core 3 Strategy",
+ "posts_count": 10,
+ "created_at": "2022-04-26T11:21:01.763Z",
+ "views": 529,
+ "reply_count": 6,
+ "like_count": 25,
+ "last_posted_at": "2022-04-26T15:10:46.373Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "tokemak-core-3-strategy",
+ "category_id": 13,
+ "word_count": 836,
+ "deleted_at": null,
+ "user_id": 1,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/94388cd4eb9d78a075c9877286a08d518ef2e28f.jpeg",
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_226",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 10,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 6,
+ "show_read_indicator": false,
+ "thumbnails": [
+  {
+   "max_width": null,
+   "max_height": null,
+   "width": 482,
+   "height": 158,
+   "url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/94388cd4eb9d78a075c9877286a08d518ef2e28f.jpeg"
+  }
+ ],
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PGM-12-1 : Allocating 250k PAL to win a Tokemak reactor (Formerly PGP-12)",
+   "id": 233,
+   "title": "PGM-12-1 : Allocating 250k PAL to win a Tokemak reactor (Formerly PGP-12)",
+   "slug": "pgm-12-1-allocating-250k-pal-to-win-a-tokemak-reactor-formerly-pgp-12",
+   "posts_count": 16,
+   "reply_count": 10,
+   "highest_post_number": 16,
+   "image_url": null,
+   "created_at": "2022-05-06T10:59:09.243Z",
+   "last_posted_at": "2022-05-09T11:02:33.518Z",
+   "bumped": true,
+   "bumped_at": "2022-05-09T11:02:33.518Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 20,
+   "views": 766,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 16,
+      "username": "jakelynch",
+      "name": "Jake Lynch",
+      "avatar_template": "/user_avatar/gov.paladin.vote/jakelynch/{size}/34_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Tokenomics Phase 2",
+   "id": 269,
+   "title": "Tokenomics Phase 2",
+   "slug": "tokenomics-phase-2",
+   "posts_count": 9,
+   "reply_count": 5,
+   "highest_post_number": 9,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/a49722218f91954839f8864a8079695961a40a13_2_1024x755.jpeg",
+   "created_at": "2022-06-30T12:37:36.885Z",
+   "last_posted_at": "2022-07-13T12:52:03.933Z",
+   "bumped": true,
+   "bumped_at": "2022-07-13T12:52:03.933Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [
+    {
+     "id": 7,
+     "name": "governance",
+     "slug": "governance"
+    }
+   ],
+   "tags_descriptions": {},
+   "like_count": 15,
+   "views": 739,
+   "category_id": 13,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 84,
+      "username": "Beguin",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/ecccb3/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-0 : Liquidity Mining (Formerly PURe-1)",
+   "id": 72,
+   "title": "PGM-0 : Liquidity Mining (Formerly PURe-1)",
+   "slug": "pgm-0-liquidity-mining-formerly-pure-1",
+   "posts_count": 14,
+   "reply_count": 6,
+   "highest_post_number": 14,
+   "image_url": null,
+   "created_at": "2021-12-07T12:38:52.165Z",
+   "last_posted_at": "2021-12-19T05:57:10.486Z",
+   "bumped": true,
+   "bumped_at": "2021-12-19T05:57:10.486Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 43,
+   "views": 1659,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 6,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 3,
+      "username": "Kogaroshi",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/85f322/{size}.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 49,
+      "username": "CosmicCollusion",
+      "name": "CosmicCollusion",
+      "avatar_template": "/user_avatar/gov.paladin.vote/cosmiccollusion/{size}/62_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 13,
+      "username": "TokenBrice",
+      "name": "TokenBrice",
+      "avatar_template": "/user_avatar/gov.paladin.vote/tokenbrice/{size}/29_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 74,
+      "username": "monet-supply",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/monet-supply/{size}/82_2.png",
+      "trust_level": 1
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-14: Tokenomics 2.0",
+   "id": 461,
+   "title": "PIP-14: Tokenomics 2.0",
+   "slug": "pip-14-tokenomics-2-0",
+   "posts_count": 11,
+   "reply_count": 5,
+   "highest_post_number": 11,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/c3a18eb4c3a448f6640e86970c25a7c4c4b210e3.png",
+   "created_at": "2023-08-04T15:00:53.526Z",
+   "last_posted_at": "2023-08-29T14:15:30.263Z",
+   "bumped": true,
+   "bumped_at": "2023-08-29T14:15:30.263Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 7,
+   "views": 1183,
+   "category_id": 26,
+   "featured_link": null,
+   "op_like_count": 1,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 160,
+      "username": "0xtekgrinder",
+      "name": "0xtekgrinder",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xtekgrinder/{size}/235_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 86,
+      "username": "Amadeo",
+      "name": "Amadeo",
+      "avatar_template": "/user_avatar/gov.paladin.vote/amadeo/{size}/107_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Paladin Tokenomics",
+   "id": 175,
+   "title": "Paladin Tokenomics",
+   "slug": "paladin-tokenomics",
+   "posts_count": 16,
+   "reply_count": 7,
+   "highest_post_number": 16,
+   "image_url": null,
+   "created_at": "2022-03-01T19:24:51.918Z",
+   "last_posted_at": "2022-03-17T23:33:25.295Z",
+   "bumped": true,
+   "bumped_at": "2022-03-17T23:33:25.295Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 68,
+   "views": 2171,
+   "category_id": 13,
+   "featured_link": null,
+   "op_like_count": 13,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 28,
+      "username": "Salome",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/salome/{size}/44_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 96,
+      "username": "Miaki",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/miaki/{size}/125_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 4,
+      "username": "Tomo",
+      "name": "Tomo",
+      "avatar_template": "/user_avatar/gov.paladin.vote/tomo/{size}/211_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 1,
+    "username": "Figue",
+    "name": "Romain",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "post_count": 3,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "admin": true,
+    "trust_level": 4
+   },
+   {
+    "id": 16,
+    "username": "jakelynch",
+    "name": "Jake Lynch",
+    "avatar_template": "/user_avatar/gov.paladin.vote/jakelynch/{size}/34_2.png",
+    "post_count": 2,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 98,
+    "username": "FrenchTony",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+    "post_count": 2,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 2,
+    "username": "AlejandroPaladin",
+    "name": "Alejandro ",
+    "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 4
+   },
+   {
+    "id": 75,
+    "username": "fig",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/fig/{size}/98_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 96,
+    "username": "Miaki",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/miaki/{size}/125_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   }
+  ],
+  "created_by": {
+   "id": 1,
+   "username": "Figue",
+   "name": "Romain",
+   "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+  },
+  "last_poster": {
+   "id": 2,
+   "username": "AlejandroPaladin",
+   "name": "Alejandro ",
+   "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png"
+  },
+  "links": [
+   {
+    "url": "https://gov.apwine.fi/t/apgp-7-vote-for-your-toke-pals/203",
+    "title": "APGP 7: Vote for your Toke Pals - Governance Proposals (APGP) - APWine",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 3,
+    "user_id": 96,
+    "domain": "gov.apwine.fi",
+    "root_domain": "apwine.fi"
+   }
+  ]
+ },
+ "bookmarks": []
+}

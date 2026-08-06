@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-19: Simplifying the fee framework for Quest v2 — Paladin Governance</title>
+<meta name="description" content="Summary: Adapt the fee framework to Quest v2 Context: Since launch, Quest became a more competitive product thanks to its fee rebate problem dependent both on loyalty and volume. W">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pip-approved/26/">PIP - Approved</a>
+      <span class="code mono">PIP-19</span>
+    </div>
+    <h1>PIP-19: Simplifying the fee framework for Quest v2</h1>
+    <p class="tmeta mono">
+      09 October 2023 &middot;
+      18 posts &middot;
+      941 views &middot;
+      5 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-10-09T15:45:37.697Z">09 Oct 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p><em>Summary: Adapt the fee framework to Quest v2</em></p>
+<p><strong>Context:</strong><br>
+Since launch, Quest became a more competitive product thanks to its fee rebate problem dependent both on loyalty and volume. While some of the conditions have proved useful in terms of BD, not all of them are efficient or operationally feasible. <a href="../../../t/pip-7-reduce-quest-fees-to-4-formerly-ppp-3/304/">This proposal aims to build on top of PIP-7</a> thanks to Quest v2’s new fee tiers feature. Starting with v2’s launch the DAO will be able to manually WL addresses to give them a custom fee tier (between 2 and 4%).</p>
+<p>For context, here is a table recapping the current fee structure (courtesy of Dydymoon):</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/49cb4bbf9f-84c31ea7da8182c18fea029fc79a5f343b6bdd59.png" data-download-href="../../../assets/ec6ea8e3d6-iWt4ehPd1EY6cej4kxSbEycnLGF.png" title=""><img src="../../../assets/49cb4bbf9f-84c31ea7da8182c18fea029fc79a5f343b6bdd59.png" alt="" data-base62-sha1="iWt4ehPd1EY6cej4kxSbEycnLGF" width="624" height="220" role="presentation" data-dominant-color="EBEBEC"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1003×354 13.3 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><strong>Rationale:</strong><br>
+First of all the market has shrunk to such an extent that the two final tiers are unlikely to be reachedon a weekly basis. Additionally, this large number of tiers creates additional operational overhead.</p>
+<p>We recommend reducing the framework to 5 tiers (vs 7 before):</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/f37cf0139b-267257aeaff813113f77e9c2771d68ca57001045.png" data-download-href="../../../assets/ac15052983-5u77xkkBdU2RTIU0oc5wMZf5qQt.png" title=""><img src="../../../assets/f37cf0139b-267257aeaff813113f77e9c2771d68ca57001045.png" alt="" data-base62-sha1="5u77xkkBdU2RTIU0oc5wMZf5qQt" width="624" height="201" role="presentation" data-dominant-color="EAEAEA"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">738×238 8.22 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>With such a framework we are suggesting to keep the loyalty discount and expand it to all tiers. Additionally, we are considering to reduce the maximum fee discount to 200,000$ as no project is currently distributing more incentives than this.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/80819ef987-4a093452eb9809477aad80d1219ff50af071bd6f.png" data-download-href="../../../assets/3af9e6fb04-ayX3idZnAmaZlEVLlTV9YfcFnVJ.png" title=""><img src="../../../assets/f87cad2b7e-4a093452eb9809477aad80d1219ff50af071bd6f_2_624x91.png" alt="" data-base62-sha1="ayX3idZnAmaZlEVLlTV9YfcFnVJ" width="624" height="91" role="presentation" srcset="../../../assets/f87cad2b7e-4a093452eb9809477aad80d1219ff50af071bd6f_2_624x91.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/4a093452eb9809477aad80d1219ff50af071bd6f_2_936x136.png 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/4a093452eb9809477aad80d1219ff50af071bd6f_2_1248x182.png 2x" data-dominant-color="242427"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1600×231 31.4 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><a href="https://llama.airforce/#/bribes/rounds/votium/cvx-crv/54">Source: LlamaAirforce</a></p>
+<p><strong>Voting options:</strong><br>
+For / Against / Abstain</p>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><ul>
+<li data-poll-option-id="3b5de5b5de94fcfa815a43238ade643e">For</li>
+<li data-poll-option-id="90f00905354f08ec064f0eb09f9c6f65">Against</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/dd64b8b04e-335_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Bozo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-10-11T08:35:53.593Z">11 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>How much do competitors charge, just to have a point of comparison?</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-10-11T08:42:11.055Z">11 Oct 2023</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Industry standard is 4% (Votium and HH), with Votemarket low balling everyone at 2% but only being relevant for veCRV incentives.</p>
+<p>The goal of this and the previous framework is to reward historic users for their loyalty by offering them competitive rates (3.5%) and attract larger bribers.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-10-12T10:31:00.692Z">12 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Gm, Thanks for this proposal ! Overall supportive of a framework update, as it make sense to simplify after a few months using it.</p>
+<p>The only aspect where I think we could update is on the Ecosystem partners conditions:</p>
+<ul>
+<li>Projects should be able to reach 2% with a high amount bribed weekly, even if they don’t fit the specific conditions mentioned below. It can be set high like 400K (even if no project is bribing that much atm, bear market won’t last forever)<br>
+So imo "Any amount should be replaced by “400K or x% veToken or x hPAL”</li>
+</ul>
+<p>Then on the specific conditions:</p>
+<ul>
+<li>Hold 10% of veToken Supply: We could reduce from 10% to 5% of holdings, attracting a few more whales. It could also make sense to switch this rule for x% of the veToken is voting on your Quest(s), rather than just holding it.</li>
+</ul>
+<p>The latter would enable to onboard projects like Aave if the SM upgrade is implemented, as the DAO would hold less than 5% but would have way more voting on its gauges.</p>
+<ul>
+<li>Hold at least 250K hPAL: I really like the idea of giving favorable conditions to holders, however imo requesting this amount staked is not enough compared to other conditions to be ecosystem partner, and is not really secure for the project since the holder can just exit after a cooldown.</li>
+</ul>
+<p>I think this rule should be moved to “Have x hPAL locked for at least 1 year”, which enables to align interests, and is much more fair compared to other conditions.<br>
+About the amount, why did you choose 250K ?</p>
+<p>Considering the volatility, it seems better to define a $ value, so the amount of PAL requested can’t become too high if price increase or too low if it decrease.</p>
+<p>So TLDR, Ecosystem partners conditions could be something like:</p>
+<ul>
+<li>Spend $400K of bribes weekly, OR</li>
+<li>Have 5% of a veToken Supply voting on your Quests, OR</li>
+<li>Hold x$ of hPAL locked for at least 1 year</li>
+</ul>
+<p>Considering the two solutions are expensive, the $ value for locked hPAL should be higher than 25K$ imo, maybe 50-100K$, wdyt ?</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-10-12T12:26:00.603Z">12 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group quote-modified" data-username="Dydymoon" data-post="4" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>So TLDR, Ecosystem partners conditions could be something like:</p>
+<ul>
+<li>Spend $400K of bribes weekly, OR</li>
+<li>Have 5% of a veToken Supply voting on your Quests, OR</li>
+<li>Hold 250,000$ of hPAL</li>
+</ul>
+</blockquote>
+</aside>
+<p>That sounds fair.<br>
+Why 250k hPAL?</p>
+<ul>
+<li>hPAL because it’s easier to oversee than checking locks (you complained by oversight complexity on another topic recently). I dont think we should have a problem in having clients buy to get the discount and sell later on. Vote incentive needs are never permanent and forcing it is just not aligned with our needs</li>
+<li>250k is ~25k$ at current prices. This means that you need 1,25M$ of vote incentives over a year to amorticize it at a rate or 25k$ per year. Anything over this is absolutely non realist for 99% of the ecosystem</li>
+</ul></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-10-13T08:10:35.466Z">13 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="5" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Why 250k hPAL?</p>
+<ul>
+<li>hPAL because it’s easier to oversee than checking locks (you complained by oversight complexity on another topic recently). I dont think we should have a problem in having clients buy to get the discount and sell later on. Vote incentive needs are never permanent and forcing it is just not aligned with our needs</li>
+</ul>
+</blockquote>
+</aside>
+<p>I don’t see where is the complexity to fetch projects positions value locked.<br>
+Yes votes incentives are not permanent, especially on the same gauge but strategies can be changed by projects (new pool, new dex etc).</p>
+<p>Offering the discount to aligned (locked) projects would also definitely reduce the risks of seing Quest users go to the competition imo.</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>250k is ~25k$ at current prices. This means that you need 1,25M$ of vote incentives over a year to amorticize it at a rate or 25k$ per year. Anything over this is absolutely non realist for 99% of the ecosystem</p>
+</blockquote>
+</aside>
+<p>This is incorrect as you’re only taking the discount into account here, however with the new voted tokenomics there should be other benefits interesting for projects.<br>
+Agree that $25K is great in deep bear, but it might need to be updated later.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-10-13T12:06:06.023Z">13 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>This is incorrect as you’re only taking the discount into account here</p>
+</blockquote>
+</aside>
+<p>Please can you refrain from trying to take the intellectual high ground by mistating everything I said. This is disrespectful, obnoxious and doesn’t bring anything to other participants.</p>
+<p>This argument was explained with hPAL users in mind. You are adding your own take by telling me I am incorrect for locked users. Sure, but that is not what I said.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Offering the discount to aligned (locked) projects would also definitely reduce the risks of seing Quest users go to the competition imo.</p>
+</blockquote>
+</aside>
+<p>Isn’t that already the goal of the tokenomics? It just feels like we’re trying to shove as much as possible into a tokenomics in hope of it working. I think having:</p>
+<ul>
+<li>PAL as a trading layer</li>
+<li>hPAL as a governance and discount layer</li>
+<li>Locked hPAL as a flywheel<br>
+is a good model enough, we do not need to push everyone to lock, that is simply not the point.</li>
+</ul>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Agree that $25K is great in deep bear, but it might need to be updated later.</p>
+</blockquote>
+</aside>
+<p>It’s not 25k$ it’s 250,000 hPAL, which is very different as it should more or less follow cycles.</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2023-10-13T13:13:39.997Z">13 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="7" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Please can you refrain from trying to take the intellectual high ground by mistating everything I said. This is disrespectful, obnoxious and doesn’t bring anything to other participants.</p>
+<p>This argument was explained with hPAL users in mind. You are adding your own take by telling me I am incorrect for locked users. Sure, but that is not what I said.</p>
+</blockquote>
+</aside>
+<p>I was talking about locked hPAL from the start &amp; you came back to hPAL staking without saying, so there is no need to be so aggressive because of a misunderstanding.</p>
+<p>Also, you replace part of my msg when quoting me (the last point), which is misleading &amp; disrespectful as just you ignored the alternative proposed.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/165c7f72be-648e5776fcded2054e9845901766fbaa866e9fcd.png" data-download-href="../../../assets/72d61f7a12-elyIboVeeHU7xJuHOm9G47sfyZn.png" title="" rel="noopener nofollow ugc"><img src="../../../assets/52145eec6b-648e5776fcded2054e9845901766fbaa866e9fcd_2_602x395.png" alt="" data-base62-sha1="elyIboVeeHU7xJuHOm9G47sfyZn" width="602" height="395" role="presentation" srcset="../../../assets/52145eec6b-648e5776fcded2054e9845901766fbaa866e9fcd_2_602x395.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/648e5776fcded2054e9845901766fbaa866e9fcd_2_903x592.png 1.5x, ../../../assets/165c7f72be-648e5776fcded2054e9845901766fbaa866e9fcd.png 2x" data-dominant-color="202020"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1188×780 73.4 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Isn’t that already the goal of the tokenomics? It just feels like we’re trying to shove as much as possible into a tokenomics in hope of it working.</p>
+</blockquote>
+</aside>
+<p>What’s the issue with trying to align stakeholders &amp; users on several aspects ?</p>
+<p>Anyway I shared my thoughts: If the goal is to implement a PAL condition for EP, I believe PAL staking will be less efficient to align interests than locking, the amount should be defined in $ value to avoid updating it too often, and it’s really far from other conditions requirements to be an ecosystem partner with the current value proposed.</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I think having:</p>
+<ul>
+<li>
+<p>PAL as a trading layer</p>
+</li>
+<li>
+<p>hPAL as a governance and discount layer</p>
+</li>
+<li>
+<p>Locked hPAL as a flywheel</p>
+</li>
+</ul>
+<p>is a good model enough, we do not need to push everyone to lock, that is simply not the point.</p>
+</blockquote>
+</aside>
+<p>Increasing the lock rate is a priority to reduce the risks of selling pressure, and because that’s needed for the tokenomics proposed to actually work.</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>It’s not 25k$ it’s 250,000 hPAL, which is very different as it should more or less follow cycles.</p>
+</blockquote>
+</aside>
+<p>As mentioned above, I believe it’s better to base this amount on a $ value to avoid changing it too frequently through governance if the token price increases or drops too much.</p>
+<p>Anyway, interested to get others delegates thoughts on this.</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2023-10-13T13:37:43.371Z">13 Oct 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I believe that introducing a discount for hPAL Lockers on Quest creation is not the best system right now, and I think it’s more interesting to see how the tokenomics play out on that matter.<br>
+Because coupling both system for hPAL Lockers would mean reducing both the size of rewards they bring in Quest (as it will be subsidized with LOOT) and the amount of fees they will pay when creating the Quest, which will mean they get a double discount on their fees.<br>
+I’d rather test one or the other solution, and following previous DAO votes, the decision is to test out the tokenomics logic 1st.<br>
+I do not exclude the idea to later apply a fee discount for hPAL Lockers, depending on the success of tokenomics and this new fee framework via an amendment of the framework, an deciding on a value of locked hPAL needed based on a percentage of the locked supply or total supply, which would make more sense than an arbitrary $ value.</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2023-10-16T15:31:34.244Z">16 Oct 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>If no more comment arise, I’ll push the vote tomorrow as we need this framework to be live for v2 mainnet</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/ea925da77f-323_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">alex_eth</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2023-10-17T11:38:31.125Z">17 Oct 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thank you for this update about the fee framework. This overall amount and categorization do make sense and is more appropriate with the curent market</p>
+<p>So if I understand well your point <span class="mention" title="kogaroshi">@Kogaroshi</span> if you have 250k hPAL locked you can’t get this discount, right ?  This means the discount is only for the holders of hPAL. In my view by allowing 250k hPAL holders to keep their discounts if they lock, you can introduce them to the flywheel tokenomics even if they originally came for the discounts. I understand the double discount point but if manageable it might be a good way to also onboard big players.</p>
+<p>I will support the system as it is designed, even if I think locking is very important especially with the new tokenomics. However, if I put myself in the shoes of a project that wants to incentivize its liquidity for a specific perdiod I might be ok with buying and holding hPAL for 3months to try the system and get the discount but not ready to commit for 1 full year lock.</p>
+<p>In any case I think this should be monitor closely with Paladin v2 as from etherscan there are currently only 6 addresses having more than 250k hPAL (locked or not) mostly Treasury, proxy and team I guess. So eager to see this number grows !</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2023-10-17T12:13:08.889Z">17 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="alex_eth" data-post="11" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/0ab31c66a9-323_2.png" class="avatar"> alex_eth:</div>
+<blockquote>
+<p>In any case I think this should be monitor closely with Paladin v2 as from etherscan there are currently only 6 addresses having more than 250k hPAL (locked or not) mostly Treasury, proxy and team I guess. So eager to see this number grows !</p>
+</blockquote>
+</aside>
+<p>Very much a metric to follow. Here is a link if anyone wants to follow: <a href="https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6#balances" class="inline-onebox">Holy Paladin Token (hPAL) Token Tracker | Etherscan</a></p>
+<p>I think this is also due to our emission schedule, as the tokenomics get setp we should start seeing more power players.</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2023-10-20T13:29:07.840Z">20 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>If not further comment arise, framework will be pushed to vote tomorrow</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2023-10-21T09:25:08.643Z">21 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>This proposal has been published on <a href="https://snapshot.org/#/palvote.eth/proposal/0x8c9d838859d3cc9d019a237561ff71258303b391c210a1b8e58bf09285d629aa" rel="noopener nofollow ugc">Snapshot</a>.</p>
+<p>Quorum PIP-19: 888 467 votes.</p>
+<p><img src="../../../assets/55e2d0f9eb-119ea9b06fad137ac145a1fe803ba69b2022a364.png" alt="image" data-base62-sha1="2vS38rgNo9JlZX6XkZtgTAbE6Uc" width="484" height="184"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,4 442 335,54
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,444 234
+PGM,15,00%,666 350
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li><li class="post" id="post-15">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-15">#15</a>
+      <time datetime="2023-10-23T16:23:51.952Z">23 Oct 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="alex_eth" data-post="11" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/0ab31c66a9-323_2.png" class="avatar"> alex_eth:</div>
+<blockquote>
+<p>So if I understand well your point <span class="mention" title="kogaroshi">@Kogaroshi</span> if you have 250k hPAL locked you can’t get this discount, right ? This means the discount is only for the holders of hPAL. In my view by allowing 250k hPAL holders to keep their discounts if they lock, you can introduce them to the flywheel tokenomics even if they originally came for the discounts. I understand the double discount point but if manageable it might be a good way to also onboard big players.</p>
+</blockquote>
+</aside>
+<p>Gm ! Trying to confirm this point</p>
+<p><span class="mention" title="figue">@Figue</span> if Option 2 is choosen, does it mean that this discount will only work for stakers, or staking is the minimum but lockers works too ?</p>
+<p>If Option 3, I guess you meant only lockers right ?</p></div>
+</li><li class="post" id="post-16">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-16">#16</a>
+      <time datetime="2023-10-23T16:59:30.957Z">23 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>You’re right, it is confusing, repushed the vote with clearer options: <a href="https://signal.paladin.vote/#/proposal/0x19eb4d66d41ccd153128763dc049cead7e7a921df64eb5aa63205e210bf65f89" class="inline-onebox">Snapshot</a></p>
+<p>Option 1: nothing changes</p>
+<p>Option 2: tiers are changed but no additional discount for stakers / lockers</p>
+<p>Option 3: tiers are changed + discount for stakers</p>
+<p>Option 4: tiers are changed + discount for lockers</p>
+<p>Option5: rework proposal</p></div>
+</li><li class="post" id="post-17">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-17">#17</a>
+      <time datetime="2023-10-23T19:13:40.970Z">23 Oct 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Ok thanks, so 3 is only staker and 4 is only locker correct ?</p>
+<p>Good point to add the option 2 about removing this topic since it’s the one which raised the most concerns.</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="9" data-topic="493">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>Because coupling both system for hPAL Lockers would mean reducing both the size of rewards they bring in Quest (as it will be subsidized with LOOT) and the amount of fees they will pay when creating the Quest, which will mean they get a double discount on their fees.</p>
+</blockquote>
+</aside>
+<p>I get the point about double discount for lockers from <span class="mention" title="kogaroshi">@Kogaroshi</span> indeed, but otherwise using PAL staking as a way to become ecosystem partner also means stakers can get better Quest parameters than projects aligned who locked PAL I guess.</p>
+<p>Not really taking LOOT account for two reasons:</p>
+<ul>
+<li>The amount of emission directed of one Quest can be variable depending on the amount of quests eligibles, the PAL lockers bribe budget etc</li>
+<li>It’s also possible to attract LOOT on Quests without being a locker (by bribing hPAL lockers)</li>
+</ul>
+<p>So with Option 3, hPAL stakers who bribe hPAL lockers can also get double discount (Reduced fees + LOOT emissions), despite having no locked hPAL right ?</p>
+<p>If yes, I’m confused about what is the best here so Option 2 might help ^^</p>
+<p>(Ps: Can this post be moved to PIP category on the forum pls ? <img src="../../../assets/29f88955d1-pray.png" title=":pray:" class="emoji" alt=":pray:" loading="lazy" width="20" height="20">)</p></div>
+</li><li class="post" id="post-18">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-18">#18</a>
+      <time datetime="2023-10-23T19:15:08.968Z">23 Oct 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum PIP-19: 888 555 votes</p>
+<p><img src="../../../assets/25c11c53c9-bb0077dfcee873a4f15c68f0138d061ac1de9180.png" alt="image" data-base62-sha1="qGihZA4KVAj7TAYUEmSiw5RT8Xu" width="486" height="183"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,4 442 773,44
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,444 277
+PGM,15,00%,666 416
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-41-reimburse-20-eth-of-the-110-eth-loan-to-mithras-labs/491/"><span class="pn-l">Previous</span>PGM-41: Reimburse 20 ETH of the 110 ETH loan to Mithras Labs</a><a class="pn next" href="../../../t/pgm-xx-establishing-the-knights-of-pal-with-coordinape/496/"><span class="pn-l">Next</span>PGM-XX- Establishing the “Knights of PAL” with Coordinape</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

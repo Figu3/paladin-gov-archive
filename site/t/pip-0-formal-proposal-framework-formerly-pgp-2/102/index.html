@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-0 : Formal Proposal framework (Formerly PGP-2) — Paladin Governance</title>
+<meta name="description" content="As mentioned by @jakelynch and @TokenBrice , good governance needs the right framework for the sake of clarity and ease of access. This post and thread aim to inspire ourselves fro">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pip-approved/26/">PIP - Approved</a>
+      <span class="code mono">PIP-0</span>
+    </div>
+    <h1>PIP-0 : Formal Proposal framework (Formerly PGP-2)</h1>
+    <p class="tmeta mono">
+      08 December 2021 &middot;
+      12 posts &middot;
+      1116 views &middot;
+      8 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2021-12-08T21:15:10.557Z">08 Dec 2021</time>
+      <span class="likes" title="5 likes">&hearts; 5</span>
+    </div>
+  </div>
+  <div class="cooked"><p>As mentioned by <span class="mention" title="jakelynch">@jakelynch</span> and <span class="mention" title="tokenbrice">@TokenBrice</span>, good governance needs the right framework for the sake of clarity and ease of access.</p>
+<p>This post and thread aim to inspire ourselves from other frameworks and find the right fit for the different proposal types of the Paladin Protocol. Once done, they will be hosted on the protocol’s Github and expanded on in the technical documentation (<a href="https://doc.paladin.vote/governance/voting" class="inline-onebox">Voting - Docs</a>)</p>
+<p>Currently we belive there is a need to tier proposal into 3 types :</p>
+<ul>
+<li>
+<p>Paladin Upgrade Requests (PURe) for addition of new dApps to be managed by the DAO or large modification of the Paladin codebase ;</p>
+</li>
+<li>
+<p>Paladin Constitution Modification (PCM) to any proposal needing a Constitution change, these will need a heavier quorum (20% or circulating supply right now) ;</p>
+</li>
+<li>
+<p>Paladin Governance Proposal (PGP) for the other proposals, concerning treasury allocation, parameter change, partnerships…</p>
+</li>
+</ul>
+<p>This categories will allow us to modify voting thresholds, vetoing needs, types of voting, etc…<br>
+For example, PCM could be done in a quadratic fashion.</p>
+<p>I’m a fan of the Aave template, but remain totally open to other models and spec modifications needed (<a href="https://github.com/aave/aip/blob/master/X-AIP.md" class="inline-onebox">aip/X-AIP.md at main · aave/aip · GitHub</a>)</p></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/07e625ae37-29_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">TokenBrice</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2021-12-09T11:33:32.244Z">09 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for starting the discussion on this <span class="mention" title="figue">@Figue</span></p>
+<p>To keep it on point, I recommend we discuss here the framework(s) only and leave the discussion surrounding parameters of governance (quorum, vote time, and such) for another topic.</p>
+<p>At the end of the day in my book, the framework is more critical since we can start with conservative defaults on the governance parameters.</p>
+<p>I think PURe, PCM, and PGP could share a common high-level base, things such as:</p>
+<ul>
+<li>Proposal name + ID</li>
+<li>Oneliner description</li>
+<li>ELI5/Simple explainer</li>
+<li>Overview of means (PAL/dev time/other efforts) required by the proposal</li>
+<li>Implementation schedule/overview</li>
+</ul>
+<p>I like Aave’s too, but it’s a framework made for on-chain proposals so it’s quite heavy and pretty over-engineered in our situation. There’s still an inspiration to draw from it though!</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/e43b6a3646-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">disiaque.eth</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2021-12-09T17:47:28.609Z">09 Dec 2021</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hi there !</p>
+<p>I completely agree with TokenBrice’s distinction: we need to consider separately the framework proposal and the governance parameters. Regarding the framework, a short form seems efficient to me so that members can make it their own.</p>
+<p>I would add a section that would already contain the different voting proposals like “Yes”, “No”, “Abstention”. I have seen in other communities that these are often forgotten in discussions.</p>
+<p>Also, maybe we need to clarify one point: the framework should be a minimal form that members can improve depending on the nature of the proposal. Some need more details like statistical measures to explain the process. Just an idea !</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2021-12-10T00:50:20.782Z">10 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>So, to summarize, a basic Paladin Proposal should include :</p>
+<ul>
+<li>Name ID</li>
+<li>A summary</li>
+<li>Abstract</li>
+</ul>
+<ul>
+<li>Reasoning behind the proposal</li>
+</ul>
+<ul>
+<li>Overview of means (Specifications ?)</li>
+<li>Implementation schedule<br>
+-Voting options</li>
+</ul>
+<p>That seems quite complete, anything else ?</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/07e625ae37-29_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">TokenBrice</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2021-12-10T09:50:40.888Z">10 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>The bases are a set indeed, the one last thing I see missing is the rationale: what the proposal intends to achieve (qualitative evaluation) and how will it be measured (quantitative evaluation).</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/7d9676c747-8_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">AlejandroPaladin</span><span class="realname">Alejandro </span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2021-12-10T13:22:10.557Z">10 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I believe that would be covered under reasoning behind the proposal. Or it could always be tacked on to that section. I think the current layout presenting by <span class="mention" title="figue">@Figue</span> is good. Short, sweet, succinct and to the point.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/07e625ae37-29_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">TokenBrice</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2021-12-10T16:19:27.776Z">10 Dec 2021</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Yep, it’s best to not over-engineer the base framework indeed, and quickly take it for a trial run with the next proposals.</p>
+<p>Using it, we’ll understand very quickly its limits and lacks and be able to review the framework with additional context.</p>
+<p>Should we take it to the tentative stage then, encourage users to comply with it for now, and look for our first scribes who will be championing this framework, help governance participants comply with it, and be responsible for its submission to the community when it’s time + updates?</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/0124fbc659-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">xxg970307</span><span class="realname">xuxiangeng</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2021-12-16T13:32:51.805Z">16 Dec 2021</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I agree, but how is the qualitative assessment weighed?</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2021-12-26T15:27:49.670Z">26 Dec 2021</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Dear everyone,</p>
+<p>Here is a comprehensive and finale proposation of Proposal framework. We intend to attach this framework to the Constitution vote coming early next month :</p>
+<p>Paladin Proposal framework :</p>
+<ol>
+<li>
+<p>Title: Type of proposal (see here : <a href="https://doc.paladin.vote/governance/voting" class="inline-onebox">Voting - Docs</a>) + ID number of the proposal + 7 words max summary ;</p>
+</li>
+<li>
+<p>Summary : One sentence explanation of the proposal ;</p>
+</li>
+<li>
+<p>Context &amp; Reasoning : Comprehensive overview of the proposal ;</p>
+</li>
+<li>
+<p>Rationale : Why is this proposal the best available solution to the problem it tackled ;</p>
+</li>
+<li>
+<p>Means : What resources are needed to enable the proposal : parameter modification, expertise, code modification specifications, cost in PALs / $ ;</p>
+</li>
+<li>
+<p>Sustainability : Is there a next step ? How is the implementation overseen ? What metrics can be used to measure its success ?</p>
+</li>
+<li>
+<p>Voting Options : Please don’t forget to add an abstain option ;</p>
+</li>
+</ol></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/43d7d6730d-119_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Will</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2021-12-29T17:09:46.474Z">29 Dec 2021</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>This is a well thought out and solid proposal framework.</p>
+<p>It provides the structure we need during the early stages of the community governance system.</p>
+<p>What was the thinking behind 5% of circulating supply required in vote power to put up a snapshot?</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2021-12-30T12:03:03.086Z">30 Dec 2021</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Great proposal framework !</p>
+<p>Maybe we can add % of the total treasury allocated for a proposal in 5-Means ?</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2023-01-03T13:33:55.239Z">03 Jan 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><a href="https://snapshot.org/#/palvote.eth/proposal/0x73c8316146ecb5ae980e010eee6764ecde2b881648f3544d769cae733cb1905e" class="onebox" target="_blank" rel="noopener">https://snapshot.org/#/palvote.eth/proposal/0x73c8316146ecb5ae980e010eee6764ecde2b881648f3544d769cae733cb1905e</a></p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/about-the-research-category/101/"><span class="pn-l">Previous</span>About the Research category</a><a class="pn next" href="../../../t/community-call-minutes-discussion/125/"><span class="pn-l">Next</span>Community Call Minutes/Discussion</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

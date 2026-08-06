@@ -1,0 +1,1567 @@
+{
+ "site": "https://gov.paladin.vote",
+ "fetched_at": "2026-08-06T14:47:41Z",
+ "topic_count": 173,
+ "post_count": 1645,
+ "sitemap_topic_count": 173,
+ "failed_topic_ids": [],
+ "topics": [
+  {
+   "id": 7,
+   "slug": "welcome-to-the-realm",
+   "title": "Welcome to the Realm!",
+   "category_id": 24,
+   "created_at": "2021-11-10T13:23:41.688Z",
+   "posts": 10,
+   "expected_posts": 10
+  },
+  {
+   "id": 17,
+   "slug": "state-of-metagovernance-and-daos",
+   "title": "State of Metagovernance and DAOs",
+   "category_id": 24,
+   "created_at": "2021-11-12T18:55:41.547Z",
+   "posts": 6,
+   "expected_posts": 6
+  },
+  {
+   "id": 20,
+   "slug": "about-the-delegates-category",
+   "title": "About the Delegates category",
+   "category_id": 8,
+   "created_at": "2021-11-12T19:16:45.989Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 21,
+   "slug": "delegate-intros",
+   "title": "Delegate Intros",
+   "category_id": 8,
+   "created_at": "2021-11-12T19:17:59.355Z",
+   "posts": 20,
+   "expected_posts": 20
+  },
+  {
+   "id": 33,
+   "slug": "paladin-protocol-announcements",
+   "title": "Paladin Protocol Announcements",
+   "category_id": 24,
+   "created_at": "2021-11-15T15:24:37.074Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 53,
+   "slug": "pip-2-paladin-constitution-draft-formerly-pcm-0",
+   "title": "PIP-2 : Paladin Constitution Draft (Formerly PCM-0)",
+   "category_id": 26,
+   "created_at": "2021-11-22T19:54:56.222Z",
+   "posts": 11,
+   "expected_posts": 11
+  },
+  {
+   "id": 72,
+   "slug": "pgm-0-liquidity-mining-formerly-pure-1",
+   "title": "PGM-0 : Liquidity Mining (Formerly PURe-1)",
+   "category_id": 28,
+   "created_at": "2021-12-07T12:38:52.165Z",
+   "posts": 14,
+   "expected_posts": 14
+  },
+  {
+   "id": 100,
+   "slug": "pgm-1-team-allocation-formerly-pgp-1",
+   "title": "PGM-1 : Team Allocation (Formerly PGP-1)",
+   "category_id": 28,
+   "created_at": "2021-12-08T21:03:56.346Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 101,
+   "slug": "about-the-research-category",
+   "title": "About the Research category",
+   "category_id": 13,
+   "created_at": "2021-12-08T21:08:10.347Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 102,
+   "slug": "pip-0-formal-proposal-framework-formerly-pgp-2",
+   "title": "PIP-0 : Formal Proposal framework (Formerly PGP-2)",
+   "category_id": 26,
+   "created_at": "2021-12-08T21:15:10.474Z",
+   "posts": 12,
+   "expected_posts": 12
+  },
+  {
+   "id": 125,
+   "slug": "community-call-minutes-discussion",
+   "title": "Community Call Minutes/Discussion",
+   "category_id": 24,
+   "created_at": "2022-01-07T13:49:36.528Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 126,
+   "slug": "pgm-3-liquidity-mining-adjustment-1-and-optimistic-governance-formerly-pgp-3",
+   "title": "PGM-3 : Liquidity Mining Adjustment #1 and Optimistic Governance (Formerly PGP-3)",
+   "category_id": 28,
+   "created_at": "2022-01-09T21:19:44.532Z",
+   "posts": 13,
+   "expected_posts": 13
+  },
+  {
+   "id": 130,
+   "slug": "gas-refund-for-warden-depositor",
+   "title": "Gas refund for Warden depositor",
+   "category_id": 13,
+   "created_at": "2022-01-12T17:52:46.030Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 133,
+   "slug": "pure-rfp-creation-and-election-of-an-incentive-allocation-committee",
+   "title": "PURe RFP : Creation and election of an Incentive Allocation Committee",
+   "category_id": 13,
+   "created_at": "2022-01-12T22:49:00.465Z",
+   "posts": 8,
+   "expected_posts": 8
+  },
+  {
+   "id": 136,
+   "slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+   "title": "PGM-4 : Allocate PAL rewards for palStkAave on APWine (Formerly PGP-4)",
+   "category_id": 28,
+   "created_at": "2022-01-19T19:53:04.790Z",
+   "posts": 8,
+   "expected_posts": 8
+  },
+  {
+   "id": 141,
+   "slug": "using-palstkaave-as-a-liquid-wrapper-for-staked-aave",
+   "title": "Using palStkAave as a liquid wrapper for Staked Aave :",
+   "category_id": 13,
+   "created_at": "2022-01-24T18:11:11.936Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 144,
+   "slug": "preparing-pal-transferability-event",
+   "title": "Preparing PAL transferability event",
+   "category_id": 13,
+   "created_at": "2022-01-26T17:24:48.646Z",
+   "posts": 16,
+   "expected_posts": 16
+  },
+  {
+   "id": 150,
+   "slug": "pip-1-elect-a-transferability-committee-formerly-pgp-5",
+   "title": "PIP-1 : Elect a Transferability Committee (Formerly PGP-5)",
+   "category_id": 26,
+   "created_at": "2022-01-28T13:01:44.751Z",
+   "posts": 15,
+   "expected_posts": 15
+  },
+  {
+   "id": 157,
+   "slug": "pgm-6-transferability-event-strategy-formerly-pgp-6",
+   "title": "PGM-6 : Transferability Event Strategy (Formerly PGP-6)",
+   "category_id": 28,
+   "created_at": "2022-02-01T17:38:08.209Z",
+   "posts": 26,
+   "expected_posts": 26
+  },
+  {
+   "id": 165,
+   "slug": "pgm-2-liquidity-mining-adjustment-2-formerly-no-num",
+   "title": "PGM-2 : Liquidity Mining Adjustment #2 (Formerly No Num)",
+   "category_id": 28,
+   "created_at": "2022-02-10T02:17:11.958Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 175,
+   "slug": "paladin-tokenomics",
+   "title": "Paladin Tokenomics",
+   "category_id": 13,
+   "created_at": "2022-03-01T19:24:51.918Z",
+   "posts": 16,
+   "expected_posts": 16
+  },
+  {
+   "id": 188,
+   "slug": "pgm-5-liquidity-mining-adjustment-3-formerly-no-num",
+   "title": "PGM-5 : Liquidity Mining Adjustment #3 (Formerly No Num)",
+   "category_id": 28,
+   "created_at": "2022-03-15T20:21:53.336Z",
+   "posts": 9,
+   "expected_posts": 9
+  },
+  {
+   "id": 193,
+   "slug": "pcm-2-constitution-draft-upgrade",
+   "title": "PCM 2 : Constitution Draft Upgrade",
+   "category_id": 13,
+   "created_at": "2022-03-23T20:37:56.771Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 194,
+   "slug": "pgm-7-adding-pol-depth-formerly-pgp-7",
+   "title": "PGM-7 : Adding POL Depth (Formerly PGP-7)",
+   "category_id": 28,
+   "created_at": "2022-03-26T12:01:44.528Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 198,
+   "slug": "pip-3-tokenomics-formerly-pure-2",
+   "title": "PIP-3 : Tokenomics (Formerly PURe-2)",
+   "category_id": 26,
+   "created_at": "2022-03-28T16:01:23.304Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 201,
+   "slug": "decentralizing-paladin-the-path-onwards",
+   "title": "Decentralizing Paladin - The path onwards",
+   "category_id": 25,
+   "created_at": "2022-04-05T15:32:20.520Z",
+   "posts": 16,
+   "expected_posts": 16
+  },
+  {
+   "id": 208,
+   "slug": "pip-4-community-multisig-election-formerly-pgp-8",
+   "title": "PIP-4 : Community Multisig Election (Formerly PGP-8)",
+   "category_id": 26,
+   "created_at": "2022-04-11T14:25:21.203Z",
+   "posts": 30,
+   "expected_posts": 30
+  },
+  {
+   "id": 209,
+   "slug": "pgm-8-liquidity-mining-adjustment-4-formerly-no-num",
+   "title": "PGM-8 : Liquidity Mining Adjustment #4 (Formerly No Num)",
+   "category_id": 28,
+   "created_at": "2022-04-12T15:20:38.343Z",
+   "posts": 12,
+   "expected_posts": 12
+  },
+  {
+   "id": 216,
+   "slug": "pgm-9-tip-primedao-for-their-support-during-the-lpal-lbp-formerly-pgp-9",
+   "title": "PGM-9 : Tip PrimeDAO for their support during the lPAL LBP (Formerly PGP-9)",
+   "category_id": 28,
+   "created_at": "2022-04-14T15:33:09.268Z",
+   "posts": 15,
+   "expected_posts": 15
+  },
+  {
+   "id": 224,
+   "slug": "pgm-10-expanding-liquidity-into-other-dexes-with-an-under-collateralized-loan-formerly-pgp-10",
+   "title": "PGM-10 : Expanding liquidity into other DEXes with an under-collateralized loan (Formerly PGP-10)",
+   "category_id": 28,
+   "created_at": "2022-04-25T11:35:53.481Z",
+   "posts": 15,
+   "expected_posts": 15
+  },
+  {
+   "id": 226,
+   "slug": "tokemak-core-3-strategy",
+   "title": "Tokemak Core 3 Strategy",
+   "category_id": 13,
+   "created_at": "2022-04-26T11:21:01.763Z",
+   "posts": 10,
+   "expected_posts": 10
+  },
+  {
+   "id": 233,
+   "slug": "pgm-12-1-allocating-250k-pal-to-win-a-tokemak-reactor-formerly-pgp-12",
+   "title": "PGM-12-1 : Allocating 250k PAL to win a Tokemak reactor (Formerly PGP-12)",
+   "category_id": 28,
+   "created_at": "2022-05-06T10:59:09.243Z",
+   "posts": 16,
+   "expected_posts": 16
+  },
+  {
+   "id": 236,
+   "slug": "pgm-11-develop-paladins-visual-identity-formerly-pgp-11",
+   "title": "PGM-11 : Develop Paladin's Visual Identity (Formerly PGP-11)",
+   "category_id": 28,
+   "created_at": "2022-05-06T14:48:30.656Z",
+   "posts": 6,
+   "expected_posts": 6
+  },
+  {
+   "id": 238,
+   "slug": "pgm-14-liquidity-mining-adjustements-5-formerly-no-num",
+   "title": "PGM-14 : Liquidity Mining Adjustements #5 (Formerly No Num)",
+   "category_id": 28,
+   "created_at": "2022-05-12T12:06:34.776Z",
+   "posts": 15,
+   "expected_posts": 15
+  },
+  {
+   "id": 242,
+   "slug": "pgm-12-2-extending-liquidity-mining-program-formerly-pgp-12",
+   "title": "PGM-12-2 : Extending Liquidity Mining Program (Formerly PGP-12)",
+   "category_id": 28,
+   "created_at": "2022-05-20T10:17:24.033Z",
+   "posts": 11,
+   "expected_posts": 11
+  },
+  {
+   "id": 245,
+   "slug": "pir-0-paladin-partner-program-formerly-pure-3",
+   "title": "PIR-0 : Paladin Partner Program (Formerly PURe-3)",
+   "category_id": 27,
+   "created_at": "2022-05-31T15:06:03.255Z",
+   "posts": 24,
+   "expected_posts": 24
+  },
+  {
+   "id": 247,
+   "slug": "pgm-13-pol-strategy-formerly-pgp-13",
+   "title": "PGM-13 : POL Strategy (Formerly PGP-13)",
+   "category_id": 28,
+   "created_at": "2022-06-02T08:43:19.374Z",
+   "posts": 8,
+   "expected_posts": 8
+  },
+  {
+   "id": 253,
+   "slug": "pgm-xx-creative-order",
+   "title": "PGM-XX: Creative Order",
+   "category_id": 13,
+   "created_at": "2022-06-05T13:00:36.715Z",
+   "posts": 17,
+   "expected_posts": 17
+  },
+  {
+   "id": 254,
+   "slug": "pip-5-stakedao-as-a-launch-partner-formerly-ppp-0",
+   "title": "PIP-5 : StakeDAO as a launch partner (Formerly PPP-0)",
+   "category_id": 26,
+   "created_at": "2022-06-06T08:51:04.462Z",
+   "posts": 20,
+   "expected_posts": 20
+  },
+  {
+   "id": 255,
+   "slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+   "title": "PGM-15 : Token Swap with PrimeDAO (Formerly PGP-15)",
+   "category_id": 28,
+   "created_at": "2022-06-06T11:40:53.824Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 265,
+   "slug": "pgm-16-pal-x-apw-token-swap-formerly-pgp-16",
+   "title": "PGM-16 : PAL x APW token swap (Formerly PGP-16)",
+   "category_id": 28,
+   "created_at": "2022-06-13T18:37:47.083Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 269,
+   "slug": "tokenomics-phase-2",
+   "title": "Tokenomics Phase 2",
+   "category_id": 13,
+   "created_at": "2022-06-30T12:37:36.885Z",
+   "posts": 9,
+   "expected_posts": 9
+  },
+  {
+   "id": 271,
+   "slug": "treasury-transfer-to-community-ms",
+   "title": "Treasury transfer to Community MS",
+   "category_id": 25,
+   "created_at": "2022-07-05T15:16:38.824Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 272,
+   "slug": "our-stance-on-gho-as-a-dao",
+   "title": "Our stance on GHO as a DAO",
+   "category_id": 13,
+   "created_at": "2022-07-07T18:57:43.525Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 274,
+   "slug": "pgm-24-liquidity-mining-adjustment-6-formerly-no-num",
+   "title": "PGM-24 : Liquidity Mining Adjustment #6 (Formerly No Num)",
+   "category_id": 28,
+   "created_at": "2022-07-15T18:10:18.964Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 275,
+   "slug": "pgm-17-treasury-management-1-formerly-pgp-17",
+   "title": "PGM-17 : Treasury Management #1 (Formerly PGP-17)",
+   "category_id": 28,
+   "created_at": "2022-08-04T09:15:59.281Z",
+   "posts": 19,
+   "expected_posts": 19
+  },
+  {
+   "id": 277,
+   "slug": "pgm-18-migrating-palstkaave-aave-incentives-to-a-balancer-pool-formerly-pgp-18",
+   "title": "PGM-18 : Migrating palStkAave-Aave incentives to a Balancer pool (Formerly PGP-18)",
+   "category_id": 28,
+   "created_at": "2022-08-09T12:22:33.024Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 279,
+   "slug": "pgm-19-vote-on-palstkaave-pools-with-the-veapw-voting-power-formerly-pgp-19",
+   "title": "PGM-19 : Vote on palStkAAVE pools with the veAPW voting power (Formerly PGP-19)",
+   "category_id": 28,
+   "created_at": "2022-08-13T08:20:59.007Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 283,
+   "slug": "pgp-xx-incentivizing-the-growth-of-our-delegation-address-for-vlaura-and-vlcvx",
+   "title": "PGP-XX: Incentivizing the growth of our delegation address for vlAURA and vlCVX",
+   "category_id": 13,
+   "created_at": "2022-09-18T16:56:58.908Z",
+   "posts": 13,
+   "expected_posts": 13
+  },
+  {
+   "id": 286,
+   "slug": "pip-6-revamping-our-fees-on-quest-to-stay-competitive-in-a-bear-market-formerly-ppp-2",
+   "title": "PIP-6 : Revamping our fees on Quest to stay competitive in a bear market (Formerly PPP-2)",
+   "category_id": 26,
+   "created_at": "2022-09-20T17:35:03.173Z",
+   "posts": 18,
+   "expected_posts": 18
+  },
+  {
+   "id": 291,
+   "slug": "pgm-20-bug-bounty-proposal-by-hats-finance-formerly-pgp-20",
+   "title": "PGM-20 : Bug Bounty Proposal by Hats Finance (Formerly PGP-20)",
+   "category_id": 28,
+   "created_at": "2022-09-30T09:36:52.969Z",
+   "posts": 9,
+   "expected_posts": 9
+  },
+  {
+   "id": 294,
+   "slug": "pgm-24-2-liquidity-adjustment-7-formerly-no-num",
+   "title": "PGM-24.2 : Liquidity Adjustment #7 (Formerly No Num)",
+   "category_id": 28,
+   "created_at": "2022-10-04T11:03:42.178Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 296,
+   "slug": "pgm-21-optimizing-liquidity-management-for-pal-via-arrakis-genesis-house-formerly-pgp-21",
+   "title": "PGM-21 : Optimizing liquidity management for $PAL via Arrakis Genesis House (Formerly PGP-21)",
+   "category_id": 28,
+   "created_at": "2022-10-11T07:30:25.129Z",
+   "posts": 11,
+   "expected_posts": 11
+  },
+  {
+   "id": 304,
+   "slug": "pip-7-reduce-quest-fees-to-4-formerly-ppp-3",
+   "title": "PIP-7 : Reduce Quest fees to 4% (Formerly PPP-3)",
+   "category_id": 26,
+   "created_at": "2022-10-17T11:09:38.029Z",
+   "posts": 6,
+   "expected_posts": 6
+  },
+  {
+   "id": 308,
+   "slug": "pgm-xx-refinancing-our-ageur-loan-with-a-loan-on-atlendis",
+   "title": "PGM-XX : Refinancing our agEUR loan with a loan on Atlendis",
+   "category_id": 31,
+   "created_at": "2022-10-20T15:17:34.734Z",
+   "posts": 10,
+   "expected_posts": 10
+  },
+  {
+   "id": 324,
+   "slug": "pgm-22-pol-strategy-2-formerly-pgp-22",
+   "title": "PGM-22 : POL Strategy #2 (Formerly PGP-22)",
+   "category_id": 28,
+   "created_at": "2022-11-28T11:59:20.588Z",
+   "posts": 6,
+   "expected_posts": 6
+  },
+  {
+   "id": 325,
+   "slug": "pip-8-paladin-governance-framework-update-formerly-pgp-24",
+   "title": "PIP-8 : Paladin Governance Framework update (Formerly PGP-24)",
+   "category_id": 26,
+   "created_at": "2022-11-28T17:43:15.381Z",
+   "posts": 18,
+   "expected_posts": 18
+  },
+  {
+   "id": 327,
+   "slug": "pgm-23-treasury-management-2-formerly-pgp-23",
+   "title": "PGM-23 : Treasury Management #2 (Formerly PGP-23)",
+   "category_id": 28,
+   "created_at": "2022-12-04T09:52:30.202Z",
+   "posts": 9,
+   "expected_posts": 9
+  },
+  {
+   "id": 337,
+   "slug": "pgm-25-treasury-management-3-1",
+   "title": "PGM-25: Treasury Management #3.1",
+   "category_id": 28,
+   "created_at": "2023-01-02T20:56:00.380Z",
+   "posts": 11,
+   "expected_posts": 11
+  },
+  {
+   "id": 338,
+   "slug": "pgm-27-treasury-management-3-2",
+   "title": "PGM-27: Treasury Management #3.2",
+   "category_id": 28,
+   "created_at": "2023-01-02T21:24:37.614Z",
+   "posts": 13,
+   "expected_posts": 13
+  },
+  {
+   "id": 343,
+   "slug": "about-the-paladin-integration-request-pir-category",
+   "title": "About the Paladin Integration Request (PIR) category",
+   "category_id": 20,
+   "created_at": "2023-01-03T12:59:56.344Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 344,
+   "slug": "about-the-paladin-governance-management-pgm-category",
+   "title": "About the Paladin Governance Management (PGM) category",
+   "category_id": 21,
+   "created_at": "2023-01-03T13:01:15.121Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 345,
+   "slug": "about-the-paladin-improvement-protocol-pip-category",
+   "title": "About the Paladin Improvement Protocol (PIP) category",
+   "category_id": 22,
+   "created_at": "2023-01-03T13:02:01.559Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 346,
+   "slug": "about-the-paladin-emergency-protocol-pep-category",
+   "title": "About the Paladin Emergency Protocol (PEP) category",
+   "category_id": 23,
+   "created_at": "2023-01-03T13:02:39.516Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 347,
+   "slug": "about-the-general-category",
+   "title": "About the General category",
+   "category_id": 24,
+   "created_at": "2023-01-03T13:03:06.296Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 348,
+   "slug": "about-the-update-reporting-category",
+   "title": "About the Update Reporting category",
+   "category_id": 25,
+   "created_at": "2023-01-03T13:28:19.433Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 349,
+   "slug": "about-the-pip-approved-category",
+   "title": "About the PIP - Approved category",
+   "category_id": 26,
+   "created_at": "2023-01-03T13:56:19.016Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 350,
+   "slug": "about-the-pir-approved-category",
+   "title": "About the PIR - Approved category",
+   "category_id": 27,
+   "created_at": "2023-01-03T13:57:39.830Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 351,
+   "slug": "about-the-pgm-approved-category",
+   "title": "About the PGM - Approved category",
+   "category_id": 28,
+   "created_at": "2023-01-03T13:57:57.019Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 352,
+   "slug": "about-the-pep-approved-category",
+   "title": "About the PEP - Approved category",
+   "category_id": 29,
+   "created_at": "2023-01-03T13:58:09.736Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 354,
+   "slug": "about-the-pip-unapproved-category",
+   "title": "About the PIP - Unapproved category",
+   "category_id": 30,
+   "created_at": "2023-01-03T18:35:18.401Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 355,
+   "slug": "about-the-pgm-unapproved-category",
+   "title": "About the PGM - Unapproved category",
+   "category_id": 31,
+   "created_at": "2023-01-03T18:35:41.296Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 356,
+   "slug": "about-the-pir-unapproved-category",
+   "title": "About the PIR - Unapproved category",
+   "category_id": 32,
+   "created_at": "2023-01-03T18:36:10.301Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 357,
+   "slug": "about-the-pep-unapproved-category",
+   "title": "About the PEP - Unapproved category",
+   "category_id": 33,
+   "created_at": "2023-01-03T18:37:00.735Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 358,
+   "slug": "pip-9-signer-rotation",
+   "title": "PIP-9: Signer rotation",
+   "category_id": 26,
+   "created_at": "2023-01-06T08:56:55.409Z",
+   "posts": 8,
+   "expected_posts": 8
+  },
+  {
+   "id": 360,
+   "slug": "pgm-26-retro-active-grant-jan-2023",
+   "title": "PGM-26 :Retro-Active Grant #Jan 2023",
+   "category_id": 28,
+   "created_at": "2023-01-06T09:14:37.613Z",
+   "posts": 6,
+   "expected_posts": 6
+  },
+  {
+   "id": 369,
+   "slug": "stablelab-delegate-profile",
+   "title": "StableLab Delegate Profile",
+   "category_id": 8,
+   "created_at": "2023-01-13T08:58:18.335Z",
+   "posts": 22,
+   "expected_posts": 22
+  },
+  {
+   "id": 376,
+   "slug": "pip-xx-amending-the-paladin-emergency-proposal-pep-process",
+   "title": "PIP-XX: Amending The Paladin Emergency Proposal (PEP) Process",
+   "category_id": 22,
+   "created_at": "2023-01-23T10:59:54.462Z",
+   "posts": 6,
+   "expected_posts": 6
+  },
+  {
+   "id": 377,
+   "slug": "pep-01-refinancing-the-angle-loan",
+   "title": "PEP-01: Refinancing the Angle loan",
+   "category_id": 29,
+   "created_at": "2023-01-25T17:26:19.119Z",
+   "posts": 10,
+   "expected_posts": 10
+  },
+  {
+   "id": 380,
+   "slug": "pip-10-creating-legal-wrapper-for-paladin",
+   "title": "PIP-10: Creating legal wrapper for Paladin",
+   "category_id": 26,
+   "created_at": "2023-02-10T10:02:26.942Z",
+   "posts": 8,
+   "expected_posts": 8
+  },
+  {
+   "id": 385,
+   "slug": "paladin-governance-process-v0",
+   "title": "Paladin Governance Process V0",
+   "category_id": 24,
+   "created_at": "2023-02-21T12:42:07.843Z",
+   "posts": 4,
+   "expected_posts": 4
+  },
+  {
+   "id": 386,
+   "slug": "pgm-28-protecting-paladins-contracts",
+   "title": "PGM-28: Protecting Paladin's contracts",
+   "category_id": 28,
+   "created_at": "2023-02-27T11:14:53.327Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 394,
+   "slug": "pgm-29-retro-active-grant-feb-2023",
+   "title": "PGM-29 :Retro-Active Grant #Feb 2023",
+   "category_id": 28,
+   "created_at": "2023-03-06T08:54:55.609Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 396,
+   "slug": "pgm-30-treasury-management-4",
+   "title": "PGM-30: Treasury Management #4",
+   "category_id": 28,
+   "created_at": "2023-03-09T09:24:06.221Z",
+   "posts": 29,
+   "expected_posts": 29
+  },
+  {
+   "id": 400,
+   "slug": "pip-xx-election-of-the-paladin-association-treasurer",
+   "title": "PIP-XX: Election of the Paladin Association Treasurer",
+   "category_id": 22,
+   "created_at": "2023-03-20T12:03:31.736Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 401,
+   "slug": "pip-xx-election-of-the-paladin-association-co-presidents",
+   "title": "PIP-XX: Election of the Paladin Association Co-Presidents",
+   "category_id": 22,
+   "created_at": "2023-03-20T12:05:40.557Z",
+   "posts": 9,
+   "expected_posts": 9
+  },
+  {
+   "id": 404,
+   "slug": "pip-11-enabling-warlord-into-the-paladin-protocol",
+   "title": "PIP-11: Enabling Warlord into the Paladin Protocol",
+   "category_id": 26,
+   "created_at": "2023-03-23T21:51:51.549Z",
+   "posts": 21,
+   "expected_posts": 21
+  },
+  {
+   "id": 407,
+   "slug": "pgm-xx-treasury-management-5",
+   "title": "PGM-XX: Treasury Management #5",
+   "category_id": 31,
+   "created_at": "2023-03-24T12:28:23.436Z",
+   "posts": 16,
+   "expected_posts": 16
+  },
+  {
+   "id": 416,
+   "slug": "pgm-31-allocation-of-resources-in-warlord",
+   "title": "PGM-31 :Allocation of resources in Warlord",
+   "category_id": 28,
+   "created_at": "2023-04-14T22:25:23.876Z",
+   "posts": 6,
+   "expected_posts": 6
+  },
+  {
+   "id": 422,
+   "slug": "pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap",
+   "title": "PGM-XX: Spiral DAO x Paladin strategic partnership & Token Swap",
+   "category_id": 31,
+   "created_at": "2023-04-23T12:53:03.983Z",
+   "posts": 4,
+   "expected_posts": 4
+  },
+  {
+   "id": 426,
+   "slug": "pgm-32-treasury-management-6",
+   "title": "PGM-32 Treasury Management #6",
+   "category_id": 28,
+   "created_at": "2023-05-01T08:28:36.972Z",
+   "posts": 14,
+   "expected_posts": 14
+  },
+  {
+   "id": 427,
+   "slug": "pgm-33-allocating-pal-to-incentivize-delegates",
+   "title": "PGM-33 : Allocating PAL to incentivize delegates",
+   "category_id": 28,
+   "created_at": "2023-05-08T12:35:40.863Z",
+   "posts": 34,
+   "expected_posts": 34
+  },
+  {
+   "id": 434,
+   "slug": "pip-12-activate-a-maintenance-fee-on-paladin-delegation-address",
+   "title": "PIP-12 : Activate a maintenance fee on Paladin delegation address",
+   "category_id": 26,
+   "created_at": "2023-05-22T12:20:57.691Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 438,
+   "slug": "pgm-34-appoint-delegates-to-better-represent-our-dapps-in-their-respective-ecosystem",
+   "title": "PGM-34: Appoint delegates to better represent our dapps in their respective ecosystem",
+   "category_id": 28,
+   "created_at": "2023-06-15T12:26:39.197Z",
+   "posts": 13,
+   "expected_posts": 13
+  },
+  {
+   "id": 439,
+   "slug": "pip-13-deploying-dullahan",
+   "title": "PIP-13: Deploying Dullahan",
+   "category_id": 26,
+   "created_at": "2023-06-19T08:40:58.400Z",
+   "posts": 17,
+   "expected_posts": 17
+  },
+  {
+   "id": 443,
+   "slug": "pgm-xx-paladin-alerts-analytics",
+   "title": "PGM-XX : Paladin Alerts (Analytics)",
+   "category_id": 31,
+   "created_at": "2023-06-22T04:06:00.064Z",
+   "posts": 4,
+   "expected_posts": 4
+  },
+  {
+   "id": 451,
+   "slug": "pgm-34-2-election-of-paladin-meta-governance-delegates",
+   "title": "PGM-34.2: Election of Paladin meta-governance delegates",
+   "category_id": 28,
+   "created_at": "2023-07-04T14:00:12.759Z",
+   "posts": 6,
+   "expected_posts": 6
+  },
+  {
+   "id": 454,
+   "slug": "pgm-12-3-extending-liquidity-mining-program-formerly-pgp-12",
+   "title": "PGM-12-3 : Extending Liquidity Mining Program (Formerly PGP-12)",
+   "category_id": 28,
+   "created_at": "2023-07-11T14:39:55.215Z",
+   "posts": 16,
+   "expected_posts": 16
+  },
+  {
+   "id": 455,
+   "slug": "tokenomics-2-0-the-vote-flywheel",
+   "title": "Tokenomics 2.0: The vote flywheel",
+   "category_id": 1,
+   "created_at": "2023-07-13T16:20:01.713Z",
+   "posts": 4,
+   "expected_posts": 4
+  },
+  {
+   "id": 460,
+   "slug": "pgm-35-treasury-management-7",
+   "title": "PGM-35 Treasury Management #7",
+   "category_id": 28,
+   "created_at": "2023-07-26T20:18:52.706Z",
+   "posts": 17,
+   "expected_posts": 17
+  },
+  {
+   "id": 461,
+   "slug": "pip-14-tokenomics-2-0",
+   "title": "PIP-14: Tokenomics 2.0",
+   "category_id": 26,
+   "created_at": "2023-08-04T15:00:53.526Z",
+   "posts": 11,
+   "expected_posts": 11
+  },
+  {
+   "id": 463,
+   "slug": "pgm-36-treasury-management-8",
+   "title": "PGM-36: Treasury Management #8",
+   "category_id": 28,
+   "created_at": "2023-08-14T11:20:09.246Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 465,
+   "slug": "pgm-37-treasury-management-9",
+   "title": "PGM-37: Treasury Management #9",
+   "category_id": 28,
+   "created_at": "2023-08-29T11:34:22.921Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 466,
+   "slug": "pip-15-signer-rotation-aug-23",
+   "title": "PIP-15: Signer Rotation Aug.23",
+   "category_id": 26,
+   "created_at": "2023-09-05T17:48:03.774Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 467,
+   "slug": "pgm-39-quest-round-of-distribution-post-mortem",
+   "title": "PGM-39: Quest Round of Distribution Post-Mortem",
+   "category_id": 28,
+   "created_at": "2023-09-07T08:11:30.686Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 469,
+   "slug": "pgm-38-tholgar-grant",
+   "title": "PGM-38 : Tholgar Grant",
+   "category_id": 28,
+   "created_at": "2023-09-14T17:12:26.830Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 476,
+   "slug": "automated-workflow-for-paladin",
+   "title": "Automated workflow for Paladin",
+   "category_id": 24,
+   "created_at": "2023-09-18T08:57:17.859Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 477,
+   "slug": "pip-17-tokenomics-2-0-boosting-system",
+   "title": "PIP-17: Tokenomics 2.0 - Boosting system",
+   "category_id": 26,
+   "created_at": "2023-09-18T12:51:36.912Z",
+   "posts": 8,
+   "expected_posts": 8
+  },
+  {
+   "id": 478,
+   "slug": "pip-16-tokenomics-2-0-emission-budget",
+   "title": "PIP-16: Tokenomics 2.0 - Emission budget",
+   "category_id": 26,
+   "created_at": "2023-09-18T12:52:42.923Z",
+   "posts": 14,
+   "expected_posts": 14
+  },
+  {
+   "id": 479,
+   "slug": "pgm-40-renew-delegates-incentives-program",
+   "title": "PGM-40: Renew Delegates Incentives Program",
+   "category_id": 28,
+   "created_at": "2023-09-27T10:11:38.961Z",
+   "posts": 22,
+   "expected_posts": 22
+  },
+  {
+   "id": 489,
+   "slug": "pip-18-adding-sdai-lusd-to-dullahan",
+   "title": "PIP-18: Adding sDAI & LUSD to Dullahan",
+   "category_id": 1,
+   "created_at": "2023-10-05T17:36:52.237Z",
+   "posts": 11,
+   "expected_posts": 11
+  },
+  {
+   "id": 491,
+   "slug": "pgm-41-reimburse-20-eth-of-the-110-eth-loan-to-mithras-labs",
+   "title": "PGM-41: Reimburse 20 ETH of the 110 ETH loan to Mithras Labs",
+   "category_id": 28,
+   "created_at": "2023-10-06T16:29:14.871Z",
+   "posts": 13,
+   "expected_posts": 13
+  },
+  {
+   "id": 493,
+   "slug": "pip-19-simplifying-the-fee-framework-for-quest-v2",
+   "title": "PIP-19: Simplifying the fee framework for Quest v2",
+   "category_id": 26,
+   "created_at": "2023-10-09T15:45:37.595Z",
+   "posts": 18,
+   "expected_posts": 18
+  },
+  {
+   "id": 496,
+   "slug": "pgm-xx-establishing-the-knights-of-pal-with-coordinape",
+   "title": "PGM-XX- Establishing the \u201cKnights of PAL\u201d with Coordinape",
+   "category_id": 31,
+   "created_at": "2023-10-15T09:17:04.328Z",
+   "posts": 13,
+   "expected_posts": 13
+  },
+  {
+   "id": 497,
+   "slug": "pgm-42-allocating-a-budget-to-a-gauge-market-making-budget-on-curve",
+   "title": "PGM-42: Allocating a budget to a Gauge Market Making budget on Curve",
+   "category_id": 28,
+   "created_at": "2023-10-16T15:51:10.327Z",
+   "posts": 16,
+   "expected_posts": 16
+  },
+  {
+   "id": 498,
+   "slug": "pip-18-updating-warlord-weights",
+   "title": "PIP-18: Updating Warlord weights",
+   "category_id": 26,
+   "created_at": "2023-10-16T16:16:26.270Z",
+   "posts": 11,
+   "expected_posts": 11
+  },
+  {
+   "id": 504,
+   "slug": "pip-20-whitelisting-process-for-tokenomics-emissions",
+   "title": "PIP-20: Whitelisting process for tokenomics emissions",
+   "category_id": 26,
+   "created_at": "2023-10-29T17:47:36.269Z",
+   "posts": 16,
+   "expected_posts": 16
+  },
+  {
+   "id": 505,
+   "slug": "pgm-xx-tokenomics-onboarding-program-with-otc-deals",
+   "title": "PGM-XX: Tokenomics onboarding program with OTC deals",
+   "category_id": 31,
+   "created_at": "2023-10-29T17:53:11.666Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 510,
+   "slug": "pgm-43-treasury-management-10",
+   "title": "PGM-43 Treasury Management #10",
+   "category_id": 28,
+   "created_at": "2023-11-09T15:55:14.184Z",
+   "posts": 8,
+   "expected_posts": 8
+  },
+  {
+   "id": 511,
+   "slug": "pgm-44-treasury-management-11",
+   "title": "PGM-44: Treasury Management #11",
+   "category_id": 28,
+   "created_at": "2023-12-04T15:02:52.884Z",
+   "posts": 20,
+   "expected_posts": 20
+  },
+  {
+   "id": 516,
+   "slug": "pgm-45-mithras-labs-q1-24-budget-request",
+   "title": "PGM-45: Mithras Labs Q1-24 Budget Request",
+   "category_id": 28,
+   "created_at": "2023-12-13T16:58:55.830Z",
+   "posts": 12,
+   "expected_posts": 12
+  },
+  {
+   "id": 518,
+   "slug": "pip-21-tokenomics-2-0-the-reward-system",
+   "title": "PIP-21: Tokenomics 2.0 The Reward System",
+   "category_id": 26,
+   "created_at": "2023-12-19T14:24:25.858Z",
+   "posts": 22,
+   "expected_posts": 22
+  },
+  {
+   "id": 521,
+   "slug": "solution-to-improve-dao-efficiency",
+   "title": "Solution to improve Dao efficiency",
+   "category_id": 24,
+   "created_at": "2024-01-02T02:51:23.310Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 526,
+   "slug": "pgm-46-renew-delegate-incentives-program",
+   "title": "PGM-46: Renew delegate incentives program",
+   "category_id": 28,
+   "created_at": "2024-01-20T09:43:06.221Z",
+   "posts": 34,
+   "expected_posts": 34
+  },
+  {
+   "id": 528,
+   "slug": "pip-22-multisigs-rotations-framework-update",
+   "title": "PIP-22: Multisigs rotations framework update",
+   "category_id": 22,
+   "created_at": "2024-01-24T15:46:17.388Z",
+   "posts": 47,
+   "expected_posts": 47
+  },
+  {
+   "id": 529,
+   "slug": "pgp-47-allocate-390-000-pal-for-an-audit-of-the-vote-flywheel",
+   "title": "PGP-47: Allocate 390,000 PAL for an audit of the vote flywheel",
+   "category_id": 28,
+   "created_at": "2024-01-25T16:27:22.201Z",
+   "posts": 15,
+   "expected_posts": 15
+  },
+  {
+   "id": 536,
+   "slug": "pgm-48-migrate-50-000-of-liquidity-to-a-blueprint-pal-lusd-pool",
+   "title": "PGM-48: Migrate 50,000$ of liquidity to a Blueprint PAL-LUSD pool",
+   "category_id": 21,
+   "created_at": "2024-02-07T21:54:35.107Z",
+   "posts": 9,
+   "expected_posts": 9
+  },
+  {
+   "id": 537,
+   "slug": "pgm-49-prepare-for-the-mimo-loan-repayment",
+   "title": "PGM-49: Prepare for the Mimo loan repayment",
+   "category_id": 21,
+   "created_at": "2024-02-09T17:09:07.481Z",
+   "posts": 10,
+   "expected_posts": 10
+  },
+  {
+   "id": 540,
+   "slug": "pip-xx-multisig-signers-rotation-3",
+   "title": "PIP-XX: Multisig signers rotation #3",
+   "category_id": 22,
+   "created_at": "2024-02-21T03:38:48.795Z",
+   "posts": 15,
+   "expected_posts": 15
+  },
+  {
+   "id": 542,
+   "slug": "pgm-50-retroactive-grant-request",
+   "title": "PGM-50: Retroactive Grant Request",
+   "category_id": 21,
+   "created_at": "2024-02-25T22:44:25.076Z",
+   "posts": 29,
+   "expected_posts": 29
+  },
+  {
+   "id": 545,
+   "slug": "pir-1-whitelisted-gauges-for-tokenomics-2-0",
+   "title": "PIR-1: Whitelisted gauges for tokenomics 2.0",
+   "category_id": 20,
+   "created_at": "2024-03-07T15:09:13.453Z",
+   "posts": 6,
+   "expected_posts": 6
+  },
+  {
+   "id": 547,
+   "slug": "pgm-51-mithras-labs-q2-24-budget-request",
+   "title": "PGM-51: Mithras Labs Q2-24 Budget Request",
+   "category_id": 21,
+   "created_at": "2024-03-18T17:00:54.964Z",
+   "posts": 15,
+   "expected_posts": 15
+  },
+  {
+   "id": 548,
+   "slug": "redesigning-paladin-governance",
+   "title": "Redesigning Paladin Governance",
+   "category_id": 1,
+   "created_at": "2024-03-25T12:34:20.718Z",
+   "posts": 23,
+   "expected_posts": 23
+  },
+  {
+   "id": 552,
+   "slug": "pgm-52-treasury-management-12",
+   "title": "PGM-52 Treasury Management #12",
+   "category_id": 21,
+   "created_at": "2024-04-22T19:16:31.994Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 554,
+   "slug": "pip-23-switch-governance-to-an-optimistic-council",
+   "title": "PIP-23: Switch governance to an Optimistic Council",
+   "category_id": 22,
+   "created_at": "2024-05-02T09:53:22.854Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 556,
+   "slug": "pip-24-councilor-election-s2-2024",
+   "title": "PIP-24: Councilor election - S2 2024",
+   "category_id": 1,
+   "created_at": "2024-05-21T20:38:16.910Z",
+   "posts": 12,
+   "expected_posts": 12
+  },
+  {
+   "id": 557,
+   "slug": "pir-2-whitelisted-gauges-for-f-x-quests-for-tokenomics-2-0",
+   "title": "PIR-2: Whitelisted gauges for F(x) quests for tokenomics 2.0",
+   "category_id": 27,
+   "created_at": "2024-05-22T07:43:16.998Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 558,
+   "slug": "pgm-54-vote-on-upcoming-thwar-spectra-pool-with-veapw-voting-power",
+   "title": "PGM-54 - Vote on upcoming thWAR Spectra pool with veAPW voting power",
+   "category_id": 1,
+   "created_at": "2024-05-28T19:35:30.837Z",
+   "posts": 4,
+   "expected_posts": 4
+  },
+  {
+   "id": 561,
+   "slug": "pgm-53-grant-crvhub-team-retro-actively-for-an-integration-of-quest-into-our-incentive-hub",
+   "title": "PGM-53: Grant crvhub team retro-actively for an integration of Quest into our incentive hub",
+   "category_id": 21,
+   "created_at": "2024-05-31T12:25:49.523Z",
+   "posts": 7,
+   "expected_posts": 7
+  },
+  {
+   "id": 567,
+   "slug": "pir-3-whitelist-opal-treasury-to-lock-hpal",
+   "title": "PIR-3 : Whitelist Opal treasury to lock hPAL",
+   "category_id": 20,
+   "created_at": "2024-06-05T09:05:06.258Z",
+   "posts": 4,
+   "expected_posts": 4
+  },
+  {
+   "id": 568,
+   "slug": "pgm-55-renew-delegate-incentives-program-for-s2-24",
+   "title": "PGM-55: Renew delegate incentives program for S2-24",
+   "category_id": 1,
+   "created_at": "2024-06-10T17:34:05.959Z",
+   "posts": 24,
+   "expected_posts": 24
+  },
+  {
+   "id": 569,
+   "slug": "pgm-56-allocate-300-000-pal-to-cover-paladin-council-for-s-2",
+   "title": "PGM-56 - Allocate 300,000 PAL to cover Paladin Council for S-2",
+   "category_id": 1,
+   "created_at": "2024-06-11T11:10:49.612Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 571,
+   "slug": "pgm-57-s2-2024-protocol-owned-liquidity-revamp",
+   "title": "PGM-57: S2-2024 Protocol Owned Liquidity revamp",
+   "category_id": 21,
+   "created_at": "2024-06-14T08:34:59.851Z",
+   "posts": 10,
+   "expected_posts": 10
+  },
+  {
+   "id": 572,
+   "slug": "pgm-59-grow-warlord-with-pol-liquidity",
+   "title": "PGM-59: Grow Warlord with PoL liquidity",
+   "category_id": 1,
+   "created_at": "2024-06-26T15:35:32.520Z",
+   "posts": 14,
+   "expected_posts": 14
+  },
+  {
+   "id": 573,
+   "slug": "pgm-58-mithras-labs-july-august-budget-request",
+   "title": "PGM-58: Mithras Labs July-August Budget Request",
+   "category_id": 21,
+   "created_at": "2024-06-27T13:47:41.581Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 577,
+   "slug": "pir-4-whitelisted-usual-gauge-for-f-x-quests-for-the-vote-flywheel",
+   "title": "PIR-4: Whitelisted Usual gauge for F(x) quests for the Vote Flywheel",
+   "category_id": 20,
+   "created_at": "2024-07-08T06:45:49.934Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 579,
+   "slug": "pgm-60-veapw-unlock-handling",
+   "title": "PGM-60 - veAPW unlock handling",
+   "category_id": 21,
+   "created_at": "2024-08-03T12:40:19.626Z",
+   "posts": 12,
+   "expected_posts": 12
+  },
+  {
+   "id": 581,
+   "slug": "pgm-61-mithras-labs-sept-december-budget-request",
+   "title": "PGM-61: Mithras Labs Sept - December Budget Request",
+   "category_id": 1,
+   "created_at": "2024-08-30T14:53:23.243Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 582,
+   "slug": "pip-25-update-hpal-gauges-weights-cap",
+   "title": "PIP 25: Update hPAL gauges weights cap",
+   "category_id": 1,
+   "created_at": "2024-09-17T11:29:21.596Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 583,
+   "slug": "pip-26-enable-revenue-sharing-in-the-vote-flywheel",
+   "title": "PIP 26: Enable revenue sharing in the vote flywheel",
+   "category_id": 1,
+   "created_at": "2024-09-23T07:50:59.735Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 584,
+   "slug": "pir-5-whitelist-threshold-and-aave-gho-gauges-for-curve-and-balancer-quests-under-the-vote-flywheel",
+   "title": "PIR-5: Whitelist Threshold and Aave $GHO Gauges for Curve and Balancer Quests under the Vote Flywheel",
+   "category_id": 20,
+   "created_at": "2024-10-04T12:45:48.568Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 586,
+   "slug": "reservoir-tokenomics",
+   "title": "Reservoir Tokenomics",
+   "category_id": 13,
+   "created_at": "2024-11-27T13:15:48.042Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 587,
+   "slug": "pgm-56-pol-strategy-3",
+   "title": "PGM-56: PoL Strategy #3",
+   "category_id": 21,
+   "created_at": "2024-12-02T15:57:19.499Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 588,
+   "slug": "pip-27-paladin-council-elections-for-2025",
+   "title": "PIP-27: Paladin Council & Elections for 2025",
+   "category_id": 22,
+   "created_at": "2024-12-09T16:55:12.010Z",
+   "posts": 11,
+   "expected_posts": 11
+  },
+  {
+   "id": 589,
+   "slug": "pir-6-update-the-list-of-paladin-tokenomic-loot-gauges",
+   "title": "PIR #6: Update the list of Paladin tokenomic LOOT gauges",
+   "category_id": 20,
+   "created_at": "2024-12-16T19:09:38.485Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 590,
+   "slug": "pgm-62-mithras-labs-q1-2025-development-budget",
+   "title": "PGM-62: Mithras Labs Q1-2025 Development budget",
+   "category_id": 21,
+   "created_at": "2024-12-30T10:13:43.207Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 591,
+   "slug": "pgm-63-simplify-current-treasury-and-reinforce-pol",
+   "title": "PGM-63: Simplify current treasury and reinforce PoL",
+   "category_id": 21,
+   "created_at": "2025-01-20T11:05:09.273Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 592,
+   "slug": "pgm-64-extend-vespectra-lock",
+   "title": "PGM-64: Extend veSPECTRA lock",
+   "category_id": 21,
+   "created_at": "2025-02-11T22:45:30.718Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 594,
+   "slug": "pgm-65-migrate-base-liquidity-to-sonic",
+   "title": "PGM-65 Migrate Base liquidity to Sonic",
+   "category_id": 21,
+   "created_at": "2025-03-14T06:54:17.212Z",
+   "posts": 2,
+   "expected_posts": 2
+  },
+  {
+   "id": 600,
+   "slug": "reshaping-the-future-of-paladin",
+   "title": "Reshaping the future of Paladin",
+   "category_id": 1,
+   "created_at": "2025-04-02T16:31:24.656Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 603,
+   "slug": "pip-28-restructuring-paladin-migration",
+   "title": "PIP-28: Restructuring Paladin - Migration",
+   "category_id": 22,
+   "created_at": "2025-04-11T16:35:50.975Z",
+   "posts": 11,
+   "expected_posts": 11
+  },
+  {
+   "id": 610,
+   "slug": "pgm-66-grant-tholgar-team-for-rings-development",
+   "title": "PGM-66 : Grant Tholgar team for Rings development",
+   "category_id": 21,
+   "created_at": "2025-05-12T11:07:23.303Z",
+   "posts": 14,
+   "expected_posts": 14
+  },
+  {
+   "id": 615,
+   "slug": "pip-29-restructuring-paladin-the-rebranding",
+   "title": "PIP-29: Restructuring Paladin - The rebranding",
+   "category_id": 22,
+   "created_at": "2025-05-13T17:17:51.099Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 617,
+   "slug": "pip-30-restructuring-paladin-tokenomics",
+   "title": "PIP-30: Restructuring Paladin - Tokenomics",
+   "category_id": 1,
+   "created_at": "2025-05-20T09:28:51.946Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 622,
+   "slug": "pip-31-restructuring-paladin-winding-down-warlord",
+   "title": "PIP-31: Restructuring Paladin - Winding down Warlord",
+   "category_id": 22,
+   "created_at": "2025-05-27T12:06:39.337Z",
+   "posts": 3,
+   "expected_posts": 3
+  },
+  {
+   "id": 626,
+   "slug": "pip-32-restructuring-paladin-transitioning-veda-into-a-service-provider",
+   "title": "PIP-32: Restructuring Paladin - Transitioning Veda into a Service Provider",
+   "category_id": 22,
+   "created_at": "2025-06-05T14:43:47.061Z",
+   "posts": 12,
+   "expected_posts": 12
+  },
+  {
+   "id": 631,
+   "slug": "pgm-67-mithras-grant-2025-2027",
+   "title": "PGM-67: Mithras Grant 2025-2027",
+   "category_id": 21,
+   "created_at": "2025-06-13T16:39:57.625Z",
+   "posts": 1,
+   "expected_posts": 1
+  },
+  {
+   "id": 632,
+   "slug": "pgm-68-trevee-q3-2025-development-budget-june-august",
+   "title": "PGM-68: Trevee Q3-2025 Development budget (June-August)",
+   "category_id": 1,
+   "created_at": "2025-06-13T16:46:30.782Z",
+   "posts": 5,
+   "expected_posts": 5
+  },
+  {
+   "id": 636,
+   "slug": "pgm-66-grant-tholgar-team",
+   "title": "PGM-66: Grant Tholgar team",
+   "category_id": 21,
+   "created_at": "2025-07-16T06:23:14.197Z",
+   "posts": 8,
+   "expected_posts": 8
+  },
+  {
+   "id": 638,
+   "slug": "pgm-69-establishing-trevee-legal-wrapper-via-cayman-foundation",
+   "title": "PGM-69:Establishing Trevee Legal Wrapper via Cayman Foundation",
+   "category_id": 21,
+   "created_at": "2025-07-17T02:46:33.423Z",
+   "posts": 21,
+   "expected_posts": 21
+  },
+  {
+   "id": 639,
+   "slug": "pip-33-simplify-the-token-migration",
+   "title": "PIP-33: Simplify the token migration",
+   "category_id": 1,
+   "created_at": "2025-07-22T17:28:45.922Z",
+   "posts": 10,
+   "expected_posts": 10
+  },
+  {
+   "id": 640,
+   "slug": "pgm-70-allocate-a-budget-to-cex-listings",
+   "title": "PGM-70: Allocate a budget to CEX listings",
+   "category_id": 21,
+   "created_at": "2025-07-22T17:30:36.705Z",
+   "posts": 12,
+   "expected_posts": 12
+  },
+  {
+   "id": 646,
+   "slug": "pgm-70-covering-the-trevee-earn-bad-debt-accrued",
+   "title": "PGM-70: Covering the Trevee Earn bad debt accrued",
+   "category_id": 1,
+   "created_at": "2025-09-05T10:22:17.280Z",
+   "posts": 2,
+   "expected_posts": 2
+  }
+ ]
+}

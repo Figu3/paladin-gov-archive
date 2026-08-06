@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-18 : Migrating palStkAave-Aave incentives to a Balancer pool (Formerly PGP-18) — Paladin Governance</title>
+<meta name="description" content="TL-DR: Move incentives for the Curve palStkAave pool to a Balancer 80/20 pool; Context: In order to bolster the integrations of palStkAave we introduced an Aave / palStkAave pool t">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-approved/28/">PGM - Approved</a>
+      <span class="code mono">PGM-18</span>
+    </div>
+    <h1>PGM-18 : Migrating palStkAave-Aave incentives to a Balancer pool (Formerly PGP-18)</h1>
+    <p class="tmeta mono">
+      09 August 2022 &middot;
+      7 posts &middot;
+      696 views &middot;
+      4 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2022-08-09T12:22:33.123Z">09 Aug 2022</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p>TL-DR: <em>Move incentives for the Curve palStkAave pool to a Balancer 80/20 pool;</em></p>
+<p><strong>Context:</strong><br>
+In order to bolster the integrations of palStkAave we introduced an Aave / palStkAave pool that we have been incentivising for the past few months. While it has proved to be an efficient entry / exit opportunity for users, the $ spent to attract TVL and the chosen AMM have posed some problems.</p>
+<p><strong>Rationale:</strong><br>
+During the past quarter we have considerably upped our game in liquidity management for PAL.</p>
+<p>This has led us not just in optimizing the yield from our POL but also making us Quest’s biggest user, which not only allows us to confirm its efficiency in broad daylight but also keep tweaking it to create the 10x product we’re looking to unleash on DeFi.</p>
+<p>The palStkAave core pool is suffering from a strange parameters problem where it is currently impossible to arbitrage the pool without incurring loss. Furthermore, we have been inefficiently spending the LM budget for this pool, as most LPs have shown very little stickiness.</p>
+<p>To top it off, the price tracker comes from a Sushi pool we have deployed and that is way too deep to enable leveraged opportunities for the token.</p>
+<p>We propose to move the incentives to a Balance 80/20 pool. This will have the following positive effects:</p>
+<ul>
+<li>Create a deeper tracked pool that could potentially be then used to enable palStkAave as a lendable asset;</li>
+<li>An 80/20 pool palStkAave pool would, unlike the current 50/50 pool, push users to have more of their LP in the palStkAave side, which implies more potential deposits;</li>
+<li>Additionally, Balancer v2 allows user to auto-compound yield to their LP token and use the part the protocol takes as fees to be re-used in a bribes, which would create BAL incentives on top of the ones we could create with PAL bribe (more efficient than simple LM);</li>
+</ul>
+<p><strong>Means:</strong><br>
+Not more than what was currently deployed in the LM program<a href="../../../t/pgm-12-2-extending-liquidity-mining-program-formerly-pgp-12/242/#post-11"> (PGP-12).</a></p>
+<p><strong>Voting Options:</strong><br>
+Yes / No / Abstain</p>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div>
+<div class="poll-container">
+<ul>
+<li data-poll-option-id="277962ea3b8227e06ed3eb378fbdba0d">Yes</li>
+<li data-poll-option-id="720aa6324194f0ccd395b3cd0ed76f0e">No</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<p>
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</p>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2022-08-09T13:39:19.496Z">09 Aug 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I am for it. <img src="../../../assets/278c263d07-_1.png" title=":+1:" class="emoji" alt=":+1:" loading="lazy" width="20" height="20"></p>
+<p>… plus my usual list of questions &amp; comments:</p>
+<ul>
+<li>What do you mean when you say LPs have shown very little stickiness?  It seems to me that the deposits have been stable since March, so LPs must be satisfied with the current 40 to 50% APR.</li>
+<li>or do you just mean that the amount of incentives spent by Paladin for the stkAAVE TVL is too high?<br>
+Why would it be different with a 80/20 pool on Balancer?  Are you thinking we’d attract a higher number of LP, or that we could just reduce the incentives which would be offset by the additional yield from balancer bribes if we get recognised as a Core pool?</li>
+<li>when you say “not more than what is currently deployed on the LM program”… are you thinking about reallocating the entire PAL incentives from the Curve to Balancer pool at the same rate per month, or would you reduce it to distribute over a longer period?</li>
+<li>it’s not the first time you mention small bugs or problems (which is fine, no protocol is perfect from the get go), but it would be nice to get a small writeup that’s understandable by non-techies that have been LPs in that pool for several weeks now. I’m not sure from this post if the issue was negatively impacting users swapping on the pool, the LPs or both.</li>
+<li>I’m not sure i understand the sushi pool price tracker reference.  Is there anything i can read up to understand how this works?</li>
+<li>I am assuming/hoping that the veBoost market for Balancer is coming soon (or that the pool would be added to Aura as an alternative)?  It would be a shame not to max boost the APR on the newly created pool.</li>
+<li>it’s already been mentioned multiple times, we are all curious to find out more details about minting GHO… I am assuming there is no impact, whether we have all the palStkAAVE in a Curve or Balancer pool.</li>
+</ul></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2022-08-09T14:08:27.496Z">09 Aug 2022</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>We weren’t farming CRV trough this pool before, so, being able to farm BAL instead, I’m totally for it.<br>
+Even more since we have the Balancer Quest! <img src="../../../assets/01c0a436e1-rocket.png" title=":rocket:" class="emoji" alt=":rocket:" loading="lazy" width="20" height="20"></p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2022-08-12T14:57:46.887Z">12 Aug 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Damn, apologies, it seems this topic wen under my radar.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>What do you mean when you say LPs have shown very little stickiness?</p>
+</blockquote>
+</aside>
+<p>I meant to say LPs are not attracted very much by the incentives. IMO 50% is extremely high, and it has been consistent in not getting diluted out. At some point we tried to double the APR, had no new deposits, and when we went back to normal amounts we lost half the TVL…</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Why would it be different with a 80/20 pool on Balancer?</p>
+</blockquote>
+</aside>
+<aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Why would it be different with a 80/20 pool on Balancer?</p>
+</blockquote>
+</aside>
+<p>I’m not saying it’s going to be different in this sense, I’m saying it’s saying it’s going to be more logical all around.</p>
+<ol>
+<li>This pool will be its own oracle (unlike Curve)</li>
+<li>It will enable to showcase Quest and drive more volume there</li>
+<li>The pool will push for muhc more stkAave deposits in Paladin</li>
+<li>Users will farm BAL instead of PAL, which is better for us as we have noted it was more logical for us to disitrubte tokens to voters than farmers.</li>
+</ol>
+<aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>when you say “not more than what is currently deployed on the LM program”… are you thinking about reallocating the entire PAL incentives from the Curve to Balancer pool at the same rate per month, or would you reduce it to distribute over a longer period?</p>
+</blockquote>
+</aside>
+<p>Same rates, but through Quest.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>it’s not the first time you mention small bugs or problems (which is fine, no protocol is perfect from the get go), but it would be nice to get a small writeup that’s understandable by non-techies that have been LPs in that pool for several weeks now. I’m not sure from this post if the issue was negatively impacting users swapping on the pool, the LPs or both.</p>
+</blockquote>
+</aside>
+<p>Can you ping me on the public Discord ? I’ll give a more thorough answer there. Here is not the most appropriate place for this.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>’m not sure i understand the sushi pool price tracker reference. Is there anything i can read up to understand how this works?</p>
+</blockquote>
+</aside>
+<p>It’s a normal Sushiswap pool,  but Curve doesn’t give access to its internal pricing mechanism, so the price displayed by Curve is actually the one from Coingecko (which doesn’t display Curve price, so you need another LP)…</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>I am assuming/hoping that the veBoost market for Balancer is coming soon</p>
+</blockquote>
+</aside>
+<p><strong><img src="../../../assets/ff22f99695-smirk.png" title=":smirk:" class="emoji only-emoji" alt=":smirk:" loading="lazy" width="20" height="20"></strong></p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>it’s already been mentioned multiple times, we are all curious to find out more details about minting GHO… I am assuming there is no impact, whether we have all the palStkAAVE in a Curve or Balancer pool.</p>
+</blockquote>
+</aside>
+<p>No idea, we haven’t seen the code yet</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2022-08-13T08:18:19.463Z">13 Aug 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I was waiting for your answers to <span class="mention" title="frenchtony">@FrenchTony</span> questions to answer, but I’m for migrating this pool to a 80/20 on Balancer.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Create a deeper tracked pool that could potentially be then used to enable palStkAave as a lendable asset;</p>
+</blockquote>
+</aside>
+<p>Can’t wait to lend my PalstkAAVE <img src="../../../assets/0da746a584-eyes.png" title=":eyes:" class="emoji" alt=":eyes:" loading="lazy" width="20" height="20"></p>
+<aside class="quote no-group" data-username="Figue" data-post="4" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Same rates, but through Quest.</p>
+</blockquote>
+</aside>
+<p>Not sure to understand why it’s the same rate if we’re keeping the same budget to bribe instead of LM, the APR should be higher than curve since it’s more interesting to bribe no ?</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2022-08-13T08:27:27.081Z">13 Aug 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="5" data-topic="277">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Not sure to understand why it’s the same rate if we’re keeping the same budget to bribe instead of LM, the APR should be higher than curve since it’s more interesting to bribe no ?</p>
+</blockquote>
+</aside>
+<p>I meant same budget, my bad. At max output, yes, APR should be higher, depends on how many votes we are able to attract.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2022-08-15T12:33:02.997Z">15 Aug 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Vote is now live : <a href="https://signal.paladin.vote/#/proposal/0xf1374f2b530f6f938f1ab250550e1e49590d2b80a1e511256198e8f0db19029b" class="inline-onebox">Snapshot</a></p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-17-treasury-management-1-formerly-pgp-17/275/"><span class="pn-l">Previous</span>PGM-17 : Treasury Management #1 (Formerly PGP-17)</a><a class="pn next" href="../../../t/pgm-19-vote-on-palstkaave-pools-with-the-veapw-voting-power-formerly-pgp-19/279/"><span class="pn-l">Next</span>PGM-19 : Vote on palStkAAVE pools with the veAPW voting power (Formerly PGP-19)</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

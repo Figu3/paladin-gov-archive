@@ -1,0 +1,1245 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 285,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2022-01-19T19:53:04.877Z",
+    "cooked": "<p><strong>Summary:</strong><br>\n<em>The goal of this proposal is to allocate PAL rewards for palStkAave pools on Apwine according to the PGP2.</em></p>\n<p><strong>Context &amp; Reasoning:</strong><br>\nOne month ago, one of the Paladin assets(palStkAave) was<a href=\"https://apwine.medium.com/winelisting-winners-and-v1-launch-90d5eef6b8a1\" rel=\"noopener nofollow ugc\"> integrated to the winelisting and on the liquidity mining program on APWine</a> to receive APW rewards.</p>\n<p>APWine is a yield tokenizing protocol with allows to sell some yield in advance, and works with two mechanism :</p>\n<ul>\n<li>PT (Principal token): Represent the deposit on a 90 days period</li>\n<li>FYT (Future yield token) : Represent the yield after 90 days period</li>\n</ul>\n<p>Each asset voted on a winelisting gets two pools: PT/Underlying (palStkAave toknized/StkAave) and PT/FYT (palStkAave tokenized/ yield tokenized) in our case.</p>\n<p>The palStkAave auto compounds the yield of the safety module (~6% APR in Aave), but also earns additional PAL rewards when staked on the reward contract, which are not taken into account when palStkAave is deposited into APWine.</p>\n<p><strong>Rationale:</strong><br>\nTo continue bootstraping the palStkAave TVL, and to compensate with the issue described above, I propose to allocate 20k $PAL / month, split on both palStkAave pools on Apwine over the next two months.</p>\n<p>The rewards can be allocated as follow:</p>\n<ul>\n<li>PT/Underlying pool : 3500 $PAL/week</li>\n<li>PT/FYT pool : 1500 $PAL/week</li>\n</ul>\n<p><strong>Means:</strong><br>\n20K $PAL/month over the next two months : 40K $PAL</p>\n<p>(100% of the additional PAL external rewards budget, 0.116% of the total treasury)</p>\n<p><strong>Sustainability:</strong><br>\nI suggested a two months program to finish the first period on APWine, then we can submit a new proposal to renew, adjust, raise, or stop this program before the next period.</p>\n<p><strong>Voting options:</strong></p>\n<ul>\n<li>Yes</li>\n<li>No</li>\n<li>Abstain</li>\n</ul>\n<div class=\"poll\" data-poll-status=\"open\" data-poll-close=\"2022-01-22T23:00:00.000Z\" data-poll-results=\"always\" data-poll-charttype=\"bar\" data-poll-type=\"regular\" data-poll-name=\"poll\">\n<div>\n<div class=\"poll-container\">\n<div class=\"poll-title\">Should we publish the PGP 4 on snapshot ?</div>\n<ul>\n<li data-poll-option-id=\"cabcc0b41c6d76a6f359098301066bfa\">Yes, I support this proposal</li>\n<li data-poll-option-id=\"e35d8994951c8febc17ce3df1ed38d4d\">No, rework proposal</li>\n<li data-poll-option-id=\"d28722ed31d2410f46a95e3b0f143f91\">Abstain</li>\n</ul>\n</div>\n<div class=\"poll-info\">\n<p>\n<span class=\"info-number\">0</span>\n<span class=\"info-label\">voters</span>\n</p>\n</div>\n</div>\n</div>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2023-01-03T14:45:30.112Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 80,
+    "reads": 30,
+    "readers_count": 29,
+    "score": 496.0,
+    "yours": false,
+    "topic_id": 136,
+    "topic_slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 3,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://apwine.medium.com/winelisting-winners-and-v1-launch-90d5eef6b8a1",
+      "internal": false,
+      "reflection": false,
+      "title": "Winelisting Winners and V1 Launch! | by APWine Finance | Dec, 2021 | Medium",
+      "clicks": 5
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 4
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4/136/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 4
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 4,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null,
+    "polls": [
+     {
+      "id": 5,
+      "name": "poll",
+      "type": "regular",
+      "status": "closed",
+      "dynamic": false,
+      "results": "always",
+      "options": [
+       {
+        "id": "cabcc0b41c6d76a6f359098301066bfa",
+        "html": "Yes, I support this proposal",
+        "votes": 12
+       },
+       {
+        "id": "e35d8994951c8febc17ce3df1ed38d4d",
+        "html": "No, rework proposal",
+        "votes": 2
+       },
+       {
+        "id": "d28722ed31d2410f46a95e3b0f143f91",
+        "html": "Abstain",
+        "votes": 0
+       }
+      ],
+      "voters": 14,
+      "close": "2022-01-22T23:00:00.000Z",
+      "chart_type": "bar",
+      "title": "Should we publish the PGP 4 on snapshot ?",
+      "closed_at": null,
+      "closed_by": null
+     }
+    ]
+   },
+   {
+    "id": 287,
+    "name": "Slash",
+    "username": "Slash",
+    "avatar_template": "/user_avatar/gov.paladin.vote/slash/{size}/103_2.png",
+    "created_at": "2022-01-20T10:29:16.692Z",
+    "cooked": "<p>Hi Dydymoon, thanks for this proposal !<br>\nI think we should share at least an equal amount between the 2 pools as PT/FYT needs a good liquidity too to be efficient. We already see most of people sell their FYT to provide only the PT/underlying pool (wich is less risky), my concern here with this rewards\u2019 allocation is that it should accentuate this and make the FYT/PT market even more inefficient.<br>\nI understand from Paladin side it\u2019s not really a concern but from Apwine side it is and I think it\u2019s worth to help them too with this proposal <img src=\"https://emoji.discourse-cdn.com/twitter/slight_smile.png?v=12\" title=\":slight_smile:\" class=\"emoji\" alt=\":slight_smile:\"><br>\n(I vote for rework this part)</p>",
+    "post_number": 2,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2022-01-20T10:31:36.303Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 28,
+    "readers_count": 27,
+    "score": 85.6,
+    "yours": false,
+    "topic_id": 136,
+    "topic_slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+    "display_username": "Slash",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 82,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4/136/2",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 289,
+    "name": "Alejandro ",
+    "username": "AlejandroPaladin",
+    "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+    "created_at": "2022-01-20T14:30:05.701Z",
+    "cooked": "<p>I second your point. Even though I am not 100% familiar with APWine\u2019s mechanisms it sounds reasonable to evenly split the pools to:</p>\n<p>-As you said, to make it efficient<br>\n-Added benefit of extending a 90 day period to 180.</p>\n<p>I am also in favor of a rework.</p>",
+    "post_number": 3,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2022-01-20T14:31:24.834Z",
+    "reply_count": 0,
+    "reply_to_post_number": 2,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 22,
+    "readers_count": 21,
+    "score": 19.4,
+    "yours": false,
+    "topic_id": 136,
+    "topic_slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+    "display_username": "Alejandro ",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "reply_to_user": {
+     "id": 82,
+     "username": "Slash",
+     "name": "Slash",
+     "avatar_template": "/user_avatar/gov.paladin.vote/slash/{size}/103_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 2,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4/136/3",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 290,
+    "name": "",
+    "username": "fig",
+    "avatar_template": "/user_avatar/gov.paladin.vote/fig/{size}/98_2.png",
+    "created_at": "2022-01-20T16:45:48.973Z",
+    "cooked": "<p><a class=\"mention\" href=\"/u/dydymoon\">@Dydymoon</a> thanks for bringing this idea forward.</p>\n<p>In addition to a range of strong, qualified investors, APWine is an innovative product that is yet to garner its deserving attention.</p>\n<p>There is a mutual benefit of these two budding protocols, APWine and Paladin, partnering together.</p>\n<p>We will be voting YES for this proposal if it goes up for Snapshot voting.</p>",
+    "post_number": 4,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2022-01-20T16:45:48.973Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 20,
+    "readers_count": 19,
+    "score": 109.0,
+    "yours": false,
+    "topic_id": 136,
+    "topic_slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 75,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4/136/4",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 291,
+    "name": "William X",
+    "username": "william",
+    "avatar_template": "/user_avatar/gov.paladin.vote/william/{size}/32_2.png",
+    "created_at": "2022-01-20T17:36:57.684Z",
+    "cooked": "<p>Seems a tad expensive to do this amount of LM rewards for only stkAave, I\u2019m a cautious yes.</p>",
+    "post_number": 5,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2022-01-20T17:36:57.684Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 20,
+    "readers_count": 19,
+    "score": 69.0,
+    "yours": false,
+    "topic_id": 136,
+    "topic_slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+    "display_username": "William X",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 14,
+    "hidden": false,
+    "trust_level": 1,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4/136/5",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 292,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2022-01-20T17:43:40.261Z",
+    "cooked": "<p><a class=\"mention\" href=\"/u/slash\">@Slash</a> <a class=\"mention\" href=\"/u/alejandropaladin\">@AlejandroPaladin</a> <a class=\"mention\" href=\"/u/fig\">@fig</a> Thanks for your feedback !</p>\n<p>I picked this allocation according to the current liquidity on APWine (3x more liquidity on PT/Underlying than PT/FYT: 288K$ VS 81K$)</p>\n<p>PALs will not change the APR anyway since it has no price yet, but if we do some calculation at 2$/PAL as an example, we should have APR around:</p>\n<ul>\n<li>PT/Underlying: ((3500x52x2)/288000)*100= 126% in PAL only</li>\n<li>PT/FYT: ((1500x52x2)/81000)*100= 195% in PAL only<br>\n(with the current distribution proposed and liquidity)</li>\n</ul>\n<p>If the difference is too small between both APR, we can consider to allocate 3K/week on PT/Underlying and 2k/week on PT/FYT. With a PAL price at 2$ and the current liquidity, the APR would be around:</p>\n<ul>\n<li>PT/Underlying: ((3000x52x2)/288000)*100= 108% in PAL only</li>\n<li>PT/FYT: ((2000x52x2)/81000)*100= 256% in PAL only</li>\n</ul>\n<p>And to have more data, with an equal split and a 2$ PAL price, we should have:</p>\n<ul>\n<li>PT/Underlying: ((2500x52x2)/288000)*100= 90% in PAL only</li>\n<li>PT/FYT: ((2500x52x2)/81000)*100= 320% in PAL only</li>\n</ul>\n<p>I think 3K/2K might be a better distribution, but let me know your thoughts on this</p>",
+    "post_number": 6,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2022-01-20T17:44:33.062Z",
+    "reply_count": 2,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 20,
+    "readers_count": 19,
+    "score": 59.0,
+    "yours": false,
+    "topic_id": 136,
+    "topic_slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4/136/6",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 293,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2022-01-21T09:37:54.994Z",
+    "cooked": "<p>Hey guys, I like this logic of following the APWine distribution logic. Would love to see a core APW member pop in and confirm this decision !</p>\n<aside class=\"quote no-group\" data-username=\"william\" data-post=\"5\" data-topic=\"136\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/william/48/32_2.png\" class=\"avatar\"> william:</div>\n<blockquote>\n<p>Seems a tad expensive to do this amount of LM rewards for only stkAave, I\u2019m a cautious yes.</p>\n</blockquote>\n</aside>\n<p>This is actual utility for palStkAave, by incentivizing the bahviour we\u2019re creating a win-win-win situation (Paladin, users &amp; APWine) for a penta-yield situation.<br>\nAlso please note that APWine currently manages ~10% of the palStkAAve.</p>\n<p>Creating utility for our token will be a huge deciding factor in maintaining the great growth the pool has been seeing as we will <strong>very soon</strong> no longer have the monopoly over stkAave utility (good ideas tend to get copied).</p>",
+    "post_number": 7,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2022-01-21T09:37:54.994Z",
+    "reply_count": 0,
+    "reply_to_post_number": 6,
+    "quote_count": 1,
+    "incoming_link_count": 0,
+    "reads": 19,
+    "readers_count": 18,
+    "score": 33.8,
+    "yours": false,
+    "topic_id": 136,
+    "topic_slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 31,
+     "username": "Dydymoon",
+     "name": "",
+     "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4/136/7",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 295,
+    "name": "Slash",
+    "username": "Slash",
+    "avatar_template": "/user_avatar/gov.paladin.vote/slash/{size}/103_2.png",
+    "created_at": "2022-01-21T19:03:18.645Z",
+    "cooked": "<p>Thanks for your calculations, still think we should go for a 50/50 alloc tho as it would incentivize people to providing the less liquid pair ; because a huge PT/underlying liq is not needed if the related FYT/PT is skiny</p>",
+    "post_number": 8,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2022-01-21T19:03:18.645Z",
+    "reply_count": 0,
+    "reply_to_post_number": 6,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 17,
+    "readers_count": 16,
+    "score": 3.4,
+    "yours": false,
+    "topic_id": 136,
+    "topic_slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+    "display_username": "Slash",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.paladin.vote/t/pgm-2-liquidity-mining-adjustment-2-formerly-no-num/165",
+      "internal": true,
+      "reflection": true,
+      "title": "PGM-2 : Liquidity Mining Adjustment #2 (Formerly No Num)",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "reply_to_user": {
+     "id": 31,
+     "username": "Dydymoon",
+     "name": "",
+     "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 82,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4/136/8",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   285,
+   287,
+   289,
+   290,
+   291,
+   292,
+   293,
+   295
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1660
+  ],
+  [
+   2,
+   1659
+  ],
+  [
+   7,
+   1658
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [],
+ "tags_descriptions": {},
+ "fancy_title": "PGM-4 : Allocate PAL rewards for palStkAave on APWine (Formerly PGP-4)",
+ "id": 136,
+ "title": "PGM-4 : Allocate PAL rewards for palStkAave on APWine (Formerly PGP-4)",
+ "posts_count": 8,
+ "created_at": "2022-01-19T19:53:04.790Z",
+ "views": 1113,
+ "reply_count": 3,
+ "like_count": 16,
+ "last_posted_at": "2022-01-21T19:03:18.645Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "pgm-4-allocate-pal-rewards-for-palstkaave-on-apwine-formerly-pgp-4",
+ "category_id": 28,
+ "word_count": 913,
+ "deleted_at": null,
+ "user_id": 31,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": null,
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_136",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 8,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 6,
+ "show_read_indicator": false,
+ "thumbnails": null,
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PGM-8 : Liquidity Mining Adjustment #4 (Formerly No Num)",
+   "id": 209,
+   "title": "PGM-8 : Liquidity Mining Adjustment #4 (Formerly No Num)",
+   "slug": "pgm-8-liquidity-mining-adjustment-4-formerly-no-num",
+   "posts_count": 12,
+   "reply_count": 5,
+   "highest_post_number": 12,
+   "image_url": null,
+   "created_at": "2022-04-12T15:20:38.343Z",
+   "last_posted_at": "2022-04-14T18:35:06.314Z",
+   "bumped": true,
+   "bumped_at": "2022-04-14T18:35:06.314Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 34,
+   "views": 926,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 109,
+      "username": "Enerow.eth",
+      "name": "Enerow.eth",
+      "avatar_template": "/user_avatar/gov.paladin.vote/enerow.eth/{size}/138_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 13,
+      "username": "TokenBrice",
+      "name": "TokenBrice",
+      "avatar_template": "/user_avatar/gov.paladin.vote/tokenbrice/{size}/29_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-19 : Vote on palStkAAVE pools with the veAPW voting power (Formerly PGP-19)",
+   "id": 279,
+   "title": "PGM-19 : Vote on palStkAAVE pools with the veAPW voting power (Formerly PGP-19)",
+   "slug": "pgm-19-vote-on-palstkaave-pools-with-the-veapw-voting-power-formerly-pgp-19",
+   "posts_count": 5,
+   "reply_count": 1,
+   "highest_post_number": 5,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/cdeda024ac9da7e37b30e9720074375a4abf8a66.png",
+   "created_at": "2022-08-13T08:20:59.007Z",
+   "last_posted_at": "2022-09-09T17:59:29.811Z",
+   "bumped": true,
+   "bumped_at": "2022-09-09T17:59:29.811Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 11,
+   "views": 612,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 5,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 112,
+      "username": "L0GYKAL",
+      "name": "Antoine",
+      "avatar_template": "/user_avatar/gov.paladin.vote/l0gykal/{size}/482_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-16 : PAL x APW token swap (Formerly PGP-16)",
+   "id": 265,
+   "title": "PGM-16 : PAL x APW token swap (Formerly PGP-16)",
+   "slug": "pgm-16-pal-x-apw-token-swap-formerly-pgp-16",
+   "posts_count": 3,
+   "reply_count": 0,
+   "highest_post_number": 3,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/1bb3c85cf672086602dfd23dbee61c9709542e81_2_1024x497.png",
+   "created_at": "2022-06-13T18:37:47.083Z",
+   "last_posted_at": "2022-06-16T15:46:27.817Z",
+   "bumped": true,
+   "bumped_at": "2022-06-16T15:46:27.817Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 9,
+   "views": 642,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 84,
+      "username": "Beguin",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/ecccb3/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-18 : Migrating palStkAave-Aave incentives to a Balancer pool (Formerly PGP-18)",
+   "id": 277,
+   "title": "PGM-18 : Migrating palStkAave-Aave incentives to a Balancer pool (Formerly PGP-18)",
+   "slug": "pgm-18-migrating-palstkaave-aave-incentives-to-a-balancer-pool-formerly-pgp-18",
+   "posts_count": 7,
+   "reply_count": 4,
+   "highest_post_number": 7,
+   "image_url": null,
+   "created_at": "2022-08-09T12:22:33.024Z",
+   "last_posted_at": "2022-08-15T12:33:02.997Z",
+   "bumped": true,
+   "bumped_at": "2022-08-15T12:33:02.997Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 16,
+   "views": 696,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-14 : Liquidity Mining Adjustements #5 (Formerly No Num)",
+   "id": 238,
+   "title": "PGM-14 : Liquidity Mining Adjustements #5 (Formerly No Num)",
+   "slug": "pgm-14-liquidity-mining-adjustements-5-formerly-no-num",
+   "posts_count": 15,
+   "reply_count": 8,
+   "highest_post_number": 15,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/189f085c55a0032c42cf141f1a3afda0d722439a.png",
+   "created_at": "2022-05-12T12:06:34.776Z",
+   "last_posted_at": "2022-05-16T20:05:59.883Z",
+   "bumped": true,
+   "bumped_at": "2022-05-16T20:05:59.883Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 14,
+   "views": 753,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 0,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 3,
+      "username": "Kogaroshi",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/85f322/{size}.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 82,
+    "username": "Slash",
+    "name": "Slash",
+    "avatar_template": "/user_avatar/gov.paladin.vote/slash/{size}/103_2.png",
+    "post_count": 2,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 31,
+    "username": "Dydymoon",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "post_count": 2,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 2,
+    "username": "AlejandroPaladin",
+    "name": "Alejandro ",
+    "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 4
+   },
+   {
+    "id": 1,
+    "username": "Figue",
+    "name": "Romain",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "admin": true,
+    "trust_level": 4
+   },
+   {
+    "id": 14,
+    "username": "william",
+    "name": "William X",
+    "avatar_template": "/user_avatar/gov.paladin.vote/william/{size}/32_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 1
+   },
+   {
+    "id": 75,
+    "username": "fig",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/fig/{size}/98_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   }
+  ],
+  "created_by": {
+   "id": 31,
+   "username": "Dydymoon",
+   "name": "",
+   "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+  },
+  "last_poster": {
+   "id": 82,
+   "username": "Slash",
+   "name": "Slash",
+   "avatar_template": "/user_avatar/gov.paladin.vote/slash/{size}/103_2.png"
+  },
+  "links": [
+   {
+    "url": "https://apwine.medium.com/winelisting-winners-and-v1-launch-90d5eef6b8a1",
+    "title": "Winelisting Winners and V1 Launch! | by APWine Finance | Dec, 2021 | Medium",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 5,
+    "user_id": 31,
+    "domain": "apwine.medium.com",
+    "root_domain": "medium.com"
+   }
+  ]
+ },
+ "bookmarks": []
+}

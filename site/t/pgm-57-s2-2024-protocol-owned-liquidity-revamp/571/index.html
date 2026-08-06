@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-57: S2-2024 Protocol Owned Liquidity revamp — Paladin Governance</title>
+<meta name="description" content="Summary This proposal aims to revamp the DAO’s farming strategy to achieve a target of 40% APR on Paladin’s protocol-owned liquidity (POL). The new strategy involves reallocating l">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/paladin-governance-management-pgm/21/">Paladin Governance Management (PGM)</a>
+      <span class="code mono">PGM-57</span>
+    </div>
+    <h1>PGM-57: S2-2024 Protocol Owned Liquidity revamp</h1>
+    <p class="tmeta mono">
+      14 June 2024 &middot;
+      10 posts &middot;
+      837 views &middot;
+      5 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/6a0816776f-427_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">AkgEmilio</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2024-06-14T08:34:59.938Z">14 Jun 2024</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p><strong>Summary</strong></p>
+<p>This proposal aims to revamp the DAO’s farming strategy to achieve a target of 40% APR on Paladin’s protocol-owned liquidity (POL). The new strategy involves reallocating liquidity across three DEXs: CURVE, AERODROME, and MAVERICK.</p>
+<p><strong>Context</strong></p>
+<p>Currently, the DAO covers half of the operational costs from Quest fees only, the other half being covered by treasury farms thus far… Historically, farming rewards from protocol-owned liquidity have sufficed to cover costs, but some current farming strategies are proving inefficient. To address this, we need to optimize our approach to ensure sustainability and profitability.</p>
+<p><strong>Rationale</strong></p>
+<p><strong>Achieving Financial Stability:</strong> The DAO needs to double its current earnings from Quest to cover operational costs. By revamping our farming strategy, we aim to achieve a 40% APR on our $620,000 POL, which is necessary to meet our financial needs.</p>
+<p><img src="../../../assets/c5a30d4b3d-90aa0d3874191d550327b475b14da94fbe693191.png" alt="" data-base62-sha1="kDL5yQ721Kq1Bt27sINbugHBcfT" width="401" height="111" role="presentation"></p>
+<p><strong>Optimizing Farming Strategies:</strong> Current farming yields around 22% APR across six farms (CURVEx2, AURA, AERODROME, LIQUIS). This proposal suggests a more focused approach to maximize returns.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/2e7dbd2f75-ad4538c0e04ee86c4bb7ab3ecadeaa2e532c1709.png" data-download-href="../../../assets/96ab5dfcd9-oIOUmTj5Ebqi4UxGYfbDQfhI4Yx.png" title="" rel="noopener nofollow ugc"><img src="../../../assets/480c21ef72-ad4538c0e04ee86c4bb7ab3ecadeaa2e532c1709_2_624x208.png" alt="" data-base62-sha1="oIOUmTj5Ebqi4UxGYfbDQfhI4Yx" width="624" height="208" role="presentation" srcset="../../../assets/480c21ef72-ad4538c0e04ee86c4bb7ab3ecadeaa2e532c1709_2_624x208.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/ad4538c0e04ee86c4bb7ab3ecadeaa2e532c1709_2_936x312.png 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/ad4538c0e04ee86c4bb7ab3ecadeaa2e532c1709_2_1248x416.png 2x" data-dominant-color="ECECEC"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1600×532 89.6 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><strong>Consolidating Liquidity on L2:</strong> Base has emerged as the hottest L2, hosting the majority of the volume. Aerodrome, the largest DEX on this chain, competes with Uniswap across various metrics including TVL, volume, and incentives. With PAL LPs consistently earning triple-digit APRs, Aerodrome stands out as the best option for optimizing our POL. By unifying L2 liquidity on Base to farm Aerodrome, and reallocating funds from Liquis, we make Aerodrome Paladin’s home DEX for L2 and stableswaps.</p>
+<p><strong>Maverick Strategy:</strong> Since its launch last year, Maverick has demonstrated exceptional liquidity efficiency by processing large volumes with relatively low TVL. With native emissions starting next epoch, we have a prime opportunity to benefit from these initial emissions. Historical examples like F(x) and Aura illustrate the substantial rewards early LPs can reap during first epochs. Therefore, we propose reallocating approximately 15% of Curve’s POL and all of Aura’s POL to Maverick, totaling around $100K in PAL and ETH.</p>
+<p>Regarding Maverick farming, there are additional considerations to take into account.</p>
+<ul>
+<li>To qualify for a 6x matching in MAV emissions, incentive providers must distribute incentives in MAV alongside their dedicated asset. Therefore, we are requesting the DAO to purchase $3,000 worth of MAV. This will be a one-time purchase, as future epochs will allow us to utilize the MAV earned from farming.</li>
+<li>Additionally, Maverick’s liquidity shaping through their concentrated liquidity boosted pool will enhance PAL depth and enable larger trades with minimal slippage. This setup will also facilitate positive arbitrage opportunities between Maverick and Curve’s pools.</li>
+</ul>
+<p><strong>PAL budget:</strong> To fund this new initiative, a weekly budget of 60,000 PAL will be needed. The breakdown would be the following :</p>
+<ul>
+<li>15k per week for Curve</li>
+<li>25k per week for Maverick</li>
+<li>20k per week for Aerodrome.</li>
+</ul>
+<p>The Curve budget will remain unchanged, while the Aerodrome budget will be doubled to accommodate our goal of doubling the POL there. For Maverick, the strategy is to capitalize on the minimal competition in voting incentives during the initial epochs to attract substantial emissions afterward.</p>
+<p>It is important to note that these budgets represent upper limits and may not be fully utilized. For instance, in the last quarter, around 25% of the incentives for the PAL/ETH Quests were reclaimed and will be reallocated in this new program.</p>
+<p><strong>Specifications</strong></p>
+<ul>
+<li>
+<p>Liquidity Allocation:</p>
+<ul>
+<li>CURVE: Allocate 70% of POL ($420,000).</li>
+<li>MAVERICK: Allocate 17% of POL ($100,000).</li>
+<li>AERODROME: Allocate 13% of POL ($80,000).</li>
+</ul>
+</li>
+<li>
+<p>Implementation Plan:</p>
+<ul>
+<li>Purchase $3,000 worth of MAV to facilitate the new strategy on Maverick.</li>
+<li>Allow for up to a 50,000 PAL biweekly allocation for voting incentives on Maverick.</li>
+<li>Allow for up to a 20,000 PAL weekly allocation for voting incentives on Aerodrome.</li>
+</ul>
+</li>
+<li>
+<p>New Strategy Deployment:</p>
+<ul>
+<li>Reallocate liquidity from Liquis to Aerodrome.</li>
+<li>Deploy $100,000 in Maverick to utilize their concentrated liquidity and first farming epoch.</li>
+</ul>
+</li>
+</ul>
+<div class="poll" data-poll-charttype="bar" data-poll-name="poll" data-poll-public="true" data-poll-results="always" data-poll-status="open" data-poll-type="regular">
+<div class="poll-container">
+<ul>
+<li data-poll-option-id="3b5de5b5de94fcfa815a43238ade643e">For</li>
+<li data-poll-option-id="90f00905354f08ec064f0eb09f9c6f65">Against</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/eb86f07659-235_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xtekgrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2024-06-14T13:10:52.598Z">14 Jun 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I am not a pro at all but it looks like a good proposal to be more efficient with our POL.</p>
+<p>I have just one question: What should we do with our vlAURA locked and vlLIQ ? Should we delegate them to the auto voter ?</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2024-06-17T09:18:09.499Z">17 Jun 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I think we should vote on WAR-ETH with our vlAURA and keep voting for the FRAX-PAL on Bunni, just not farming it anymore.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2024-06-20T17:09:10.699Z">20 Jun 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Vote is now live: <a href="https://snapshot.org/#/palvote.eth/proposal/0x661a84fbc9011bd960c81c50c485eecf3f879af8243a7078d0ab345786237eb8" class="inline-onebox">Snapshot</a></p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2024-06-21T12:04:33.674Z">21 Jun 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for this proposal !</p>
+<p>In favor of updating the POL strategies, especially increasing Aerodrome liquidity as it’s really complex to swap without slippage, wondering if we shouldn’t allocate more from Curve there. Makes sense to migrate from Liquis Mainnet to Base &amp; try Maverick in first weeks.</p>
+<aside class="quote no-group" data-username="Figue" data-post="3" data-topic="571" data-full="true">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I think we should vote on WAR-ETH with our vlAURA and keep voting for the FRAX-PAL on Bunni, just not farming it anymore.</p>
+</blockquote>
+</aside>
+<p>However I agree with 0xTekGrinder here, if the DAO doesn’t have any POL in these farms anymore, vlAURA &amp; vlLIQ should really be delegated to the auto voter to enable stablecoins accumulation once the loan repayment is over.</p>
+<p>Will vote for &amp; add the quorum in the next comment since vote is already live.</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2024-06-21T12:05:34.289Z">21 Jun 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum PGM-57: 754 259 votes</p>
+<p><img src="../../../assets/2c4b424531-c62273300ac1a71185942a8600876b2623e06119.png" alt="image" data-base62-sha1="sgMlz3GWaY9y8iB6MVjeRCrcW9P" width="404" height="155"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,5 028 396,44
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,502 840
+PGM,15,00%,754 259
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2024-06-21T12:16:51.634Z">21 Jun 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="5" data-topic="571">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>However I agree with 0xTekGrinder here, if the DAO doesn’t have any POL in these farms anymore, vlAURA &amp; vlLIQ should really be delegated to the auto voter to enable stablecoins accumulation once the loan repayment is over.</p>
+</blockquote>
+</aside>
+<p>There’s a calculation to do here, is it better for us to:</p>
+<ul>
+<li>Delegate our vlAURA and earn ~2000 USDC a month (~24k$ a year):</li>
+<li>Vote in WAR-ETH pool and provide PoL (<span class="mention" title="0xtekgrinder">@0xtekgrinder</span> was suggesting writing another PGM to sell half our WAR and LP the total) would yield 28k$ a year in BAL and AURA if we own all the pool, (and grow WAR yield by ~5%);</li>
+<li>Vote in WAR-ETH and let users deposit liquidity. This has the advantage of raising everyone else’s yield on stkWAR. We expect to attract a least 50k$ of liquidity by doing so;</li>
+</ul>
+<p>As for Liquid, there isn’t much we can do, there are close to no more bribes</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2024-06-26T17:16:22.112Z">26 Jun 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey folks, small update on the PoL strategy. A few unexpected conditions were added with no prior warning on the Maverick tokenomics and the council believes we should postpone depositing liquidity while it is still uncertain. We will migrate the liquidity on the v2 Curve pool in the meantime.</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/dd64b8b04e-335_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Bozo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2024-07-01T20:45:26.876Z">01 Jul 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>What are the changes in tokenomics? I haven’t had time to follow the Maverick ecosystem.</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2024-07-08T06:47:28.682Z">08 Jul 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>LP rewards are vested over 4 years</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-56-allocate-300-000-pal-to-cover-paladin-council-for-s-2/569/"><span class="pn-l">Previous</span>PGM-56 - Allocate 300,000 PAL to cover Paladin Council for S-2</a><a class="pn next" href="../../../t/pgm-59-grow-warlord-with-pol-liquidity/572/"><span class="pn-l">Next</span>PGM-59: Grow Warlord with PoL liquidity</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

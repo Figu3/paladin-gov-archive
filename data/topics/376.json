@@ -1,0 +1,1099 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 1064,
+    "name": "Kene_StableLab",
+    "username": "Kene_StableLab",
+    "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+    "created_at": "2023-01-23T10:59:54.575Z",
+    "cooked": "<h1><a name=\"p-1064-pip-xx-amending-the-paladin-emergency-proposal-pep-process-1\" class=\"anchor\" href=\"#p-1064-pip-xx-amending-the-paladin-emergency-proposal-pep-process-1\"></a>PIP-XX: Amending The Paladin Emergency Proposal (PEP) Process</h1>\n<p><strong>Authors</strong>: Kene_stablenode, Bobbay_stablenode</p>\n<p><strong>References</strong></p>\n<aside class=\"quote quote-modified\" data-post=\"4\" data-topic=\"325\">\n  <div class=\"title\">\n    <div class=\"quote-controls\"></div>\n    <img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/dydymoon/48/85_2.png\" class=\"avatar\">\n    <div class=\"quote-title__text-content\">\n      <a href=\"https://gov.paladin.vote/t/pip-8-paladin-governance-framework-update-formerly-pgp-24/325/4\">PIP-8 : Paladin Governance Framework update (Formerly PGP-24)</a> <a class=\"badge-category__wrapper \" href=\"/c/paladin-improvement-protocol-pip/pip-approved/26\"><span data-category-id=\"26\" style=\"--category-badge-color: #3AB54A; --category-badge-text-color: #00ff55; --parent-category-badge-color: #BF1E2E;\" data-parent-category-id=\"22\" data-drop-close=\"true\" class=\"badge-category --style-square --has-parent\"><span class=\"badge-category__name\">PIP - Approved</span></span></a>\n    </div>\n  </div>\n  <blockquote>\n    Agree it make sense to add this later as not very important \n\nI added this in PIP as I believe Governance committees, multisig signers etc are very important as it defines who \u201ccontrols\u201d the treasury, or the contracts admin once transfered. \nFor sure I can do a recap table and if anyone has questions please dont hesitate guys it\u2019s a very important topic. \n\nAbout this point, I was thinking to calculate and add the Quorum on each proposal, so we dont need different snapshot spaces, wdyt ? \nWe can\u2026\n  </blockquote>\n</aside>\n\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://docs.paladin.vote/governance/voting\">\n  <header class=\"source\">\n      <img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/e646acf6534e3d3f24630fe1aad6798a966a82d7.jpeg\" class=\"site-icon\" alt=\"\" data-dominant-color=\"EF815D\" width=\"48\" height=\"48\">\n\n      <a href=\"https://docs.paladin.vote/governance/voting\" target=\"_blank\" rel=\"noopener nofollow ugc\">docs.paladin.vote</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <div class=\"aspect-image\" style=\"--aspect-ratio:690/362;\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/0d38b8d888a59cf1f9cbe95a786ec68ee0e9cfc0_2_690x362.jpeg\" class=\"thumbnail\" alt=\"\" data-dominant-color=\"FCE8E1\" width=\"690\" height=\"362\"></div>\n\n<h3><a href=\"https://docs.paladin.vote/governance/voting\" target=\"_blank\" rel=\"noopener nofollow ugc\">Voting | Paladin Docs</a></h3>\n\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<h2><a name=\"p-1064-simple-summary-2\" class=\"anchor\" href=\"#p-1064-simple-summary-2\"></a>Simple Summary</h2>\n<p>PIP-XX introduces an amendment to the Paladin Emergency Proposal (PEP) type, which is a proposal type used to shorten the proposal life cycle in an emergency. PEP has a lifecycle of 24 hours due to the nature of the proposal.</p>\n<h2><a name=\"p-1064-abstract-3\" class=\"anchor\" href=\"#p-1064-abstract-3\"></a>Abstract</h2>\n<p>This proposal amends the PEP to include a number of responsibilities for the existing Paladin <a href=\"https://gov.paladin.vote/t/pip-4-community-multisig-election-formerly-pgp-8/208\">Community Elected Multi-Sig</a>, Community Multi-Sig members will work hand in hand with the Core Team to address emergencies; this proposal also proposes decreasing the quorum for PEP to pass and increasing the scope of PEP to include time-sensitive financial opportunities that could be beneficial to the Paladin DAO.</p>\n<p>As Paladin DAO further decentralizes, an emergency proposal process will address emergencies in a decentralized and coordinated manner.</p>\n<p><strong>Motivation</strong></p>\n<p>There will be emergencies for an urgent vote for the sake of the DAO. For example, since Paladin operates within the voting markets space, if members of the DAO identify a time-sensitive treasury strategy opportunity by utilizing this PEP process, the DAO can take advantage of this opportunity.</p>\n<p>On the contrary, where there is a time-sensitive opportunity or emergency involving the DAOs assets or technological infrastructure, through this PEP process, the DAO can take action to perform damage control in such a situation.</p>\n<h2><a name=\"p-1064-specification-4\" class=\"anchor\" href=\"#p-1064-specification-4\"></a>Specification</h2>\n<ol>\n<li>Current Process</li>\n<li>Amendment to PEP Quorum</li>\n<li>Scope of the PEP process</li>\n<li>Additional Community Multi-Sig Responsibilities</li>\n</ol>\n<h3><a name=\"p-1064-current-process-5\" class=\"anchor\" href=\"#p-1064-current-process-5\"></a>Current Process.</h3>\n<p>According to the Governance Framework Amendment Proposal, here is the current <a href=\"https://gov.paladin.vote/t/pip-8-paladin-governance-framework-update-formerly-pgp-24/325\">PEP process</a>.</p>\n<p>\u201cPEP: Paladin Emergency Protocol</p>\n<p>Considering the importance of timing in certain situations, this category was recently brought to Paraswap Governance and aimed to prepare the DAO for any potential emergency action that might have to be done.</p>\n<p><strong>Tier 1</strong></p>\n<p>Scope: User funds are at risk</p>\n<p>Actions: Immediate intervention by pausing the system, then a community discussion + PEP 24h vote time for further actions. Since the admin rights are held by the Paladin Core multisig at the moment, only the Core Team will be able to pause the contracts and should release a postmortem on the forum.</p>\n<p>However, we could consider electing a Governance committee to take this function and further decentralize the protocol ownership in the future.</p>\n<p><strong>Tier 2</strong></p>\n<p>Scope: Risk on protocol economic activity (eg: Bug on Warden allowing to keep a boost after the renting period, bug on Quest allowing to be in several ones at the same time etc, or any economic attack/exploit possible)</p>\n<p>Actions: 6-12h feedback emergency on the discord/forum then PEP 24h vote time. If the attack happens 24h before the distribution, the reaction should be immediate and follows the same process as Tier-1. The action should be to pause the compromised module only, if possible. A post-mortem is also needed in this case.</p>\n<p>Admin: Team multisig</p>\n<p>Quorum: 5% of the hPAL total supply (vs 15% currently)</p>\n<p>Voting duration: 1 day (vs 3 days currently)\u201d</p>\n<p><strong>Amendment to PEP Quorum</strong></p>\n<p>We propose reducing the quorum for PEP proposals from 5% of the hPAL total supply to 3% of the hPAL total supply; by reducing this number, we believe we can ensure that these proposals pass.</p>\n<p>A possible criticism of further reducing the quorum would be the possibility of a governance attack; however, with the creation of additional responsibilities for the Community Multi-Sig Signers, the signers would be able to veto any malicious proposals.</p>\n<h3><a name=\"p-1064-proposed-scope-of-the-pep-process-6\" class=\"anchor\" href=\"#p-1064-proposed-scope-of-the-pep-process-6\"></a>Proposed Scope of the PEP process</h3>\n<p>This process can be utilized under the following circumstances.</p>\n<ol>\n<li>Addressing a potential or actual vulnerability could put user funds/assets or Paladin technological infrastructure at risk. (This is covered under Tier 1 and 2 of PEP in the Paladin Governance Framework Amendment)</li>\n<li>Where there is a time-sensitive opportunity that could bring significant benefits to the DAO, for example, where purchasing a strategic asset over Over-The-Counter (OTC) within a limited time frame would grant the DAO access to more voting power to boost our quest rewards.</li>\n<li>Where market conditions necessitate a quick change in the protocol\u2019s risk parameters or smart contracts.</li>\n<li>The PEP process can also be used in any emergency where time is of the essence.</li>\n</ol>\n<p><strong>Additional Community Multi-Sig Responsibilities</strong></p>\n<p>It is essential to acknowledge that introducing the PEP process can open the Paladin DAO to particular vulnerabilities. Malicious actors can take advantage of the PEP process, so we recommend creating additional responsibilities for the Community Multi-Sig Signers, this will give the signers the power to veto certain decisions if they aren\u2019t suitable for the community.</p>\n<p>Community Multi-Sig Signers can approve or reject PEP proposals before going to a snapshot vote.</p>\n<p>At least three Community Multi-Sig Signers must leave a comment showing their approval or disapproval of a PEP on the forum post. It will need to be a unanimous approval for a vote to move forward to Snapshot.</p>\n<p>In practice, if someone introduced an emergency vote to claim the treasury for themselves and passed the vote, the Community Multi-Sig Signers could veto this before it moved to Snapshot.</p>\n<p>We believe this is important because some malicious actors might try to take advantage of a PEP. Due to its swift nature, these votes could go unnoticed; therefore, we must have a Community Multi-Sig Signers in place to prevent this damaging behaviour.</p>\n<h3><a name=\"p-1064-implementation-7\" class=\"anchor\" href=\"#p-1064-implementation-7\"></a>Implementation</h3>\n<p>To indicate a PEP proposal, community members will have to insert \u201c[PEP]\u201d into the title of a proposal, i.e., \u201c[PEP] PIP-20: Remove liquidity from XYZ\u201d. This is to alert community members about the nature of the proposal. This will also introduce a new tag to the Paladin forum, \u201cPEP\u201d, to keep track of all fast-track proposals.</p>\n<p>However, this is how the PEP proposal process would look in some specific circumstances:</p>\n<ol>\n<li>If Paladin user funds are at risk, immediate action will be taken by the core team, and a post-mortem of what actions were taken will be posted on the forum by the Community members involved or core team, the post shall carry the tag [PEP Post Mortem].</li>\n<li>If there is a bug in any of Paladin\u2019s Smart Contracts then a forum post should be posted on the forum with the tag [PEP Bug] to notify the community of the existence of a bug, this post should contain a brief overview of the issue. The core team will be required to intervene and address the bug immediately. After the bug has been addressed, there shall be a [PEP Bug Post Mortem] posted on the forum where at least three Community Multi-Sig Signersl will give the community an overview of the bug, how it was addressed, and any next steps required; this must be done, within 12 hours after the bug has been addressed.</li>\n<li>If there is an attack 24h before the distribution, the reaction should be immediate and follows the same process as Tier-1. The action should be to pause the compromised module only, if possible. A post-mortem is also needed in this case.</li>\n<li>If there is a financially viable opportunity that could bring benefits to the DAO, the proposer will post the proposal with the following tag [PEP Oppurtunity]; the Community Multi-Sig Signers will have 24 hours to comment on the forum to indicate with a rationale whether it should move forward to SnapShot 24h vote time.</li>\n<li>Once a proposal is approved by at least three members of the Community Multi-Sig, hPAL token holders will vote on the proposal via SnapShot.</li>\n</ol>\n<h2><a name=\"p-1064-rationale-8\" class=\"anchor\" href=\"#p-1064-rationale-8\"></a>Rationale</h2>\n<p>Every DAO needs a fast-track proposal process to cater to emergencies; the Paladin Governance process would require a significant amount of time from discussion to voting duration to cater to an emergency. As the Paladin protocol decentralizes, the community needs this fast-track process to address time-sensitive emergencies.</p>\n<h2><a name=\"p-1064-next-steps-9\" class=\"anchor\" href=\"#p-1064-next-steps-9\"></a>Next Steps</h2>\n<ol>\n<li>\n<p>Discuss the Amendment</p>\n</li>\n<li>\n<p>Forum Poll</p>\n</li>\n<li>\n<p>Move it to a vote</p>\n</li>\n<li>\n<p>[Yes]: Amend the PEP Process</p>\n</li>\n<li>\n<p>[No]: Do not amend the PEP Process</p>\n</li>\n</ol>\n<div class=\"poll\" data-poll-charttype=\"bar\" data-poll-name=\"poll\" data-poll-results=\"always\" data-poll-status=\"open\" data-poll-type=\"regular\">\n<div class=\"poll-container\">\n<ul>\n<li data-poll-option-id=\"09abca73202fe5da407073e8eec2828f\">[Yes] Amend the PEP Process</li>\n<li data-poll-option-id=\"2aa1cb7094886bd1f2940879e08976df\">[No] Do not amend the PEP Process</li>\n</ul>\n</div>\n<div class=\"poll-info\">\n<div class=\"poll-info_counts\">\n<div class=\"poll-info_counts-count\">\n<span class=\"info-number\">0</span>\n<span class=\"info-label\">voters</span>\n</div>\n</div>\n</div>\n</div>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-01-23T19:57:19.362Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 21,
+    "reads": 11,
+    "readers_count": 10,
+    "score": 157.2,
+    "yours": false,
+    "topic_id": 376,
+    "topic_slug": "pip-xx-amending-the-paladin-emergency-proposal-pep-process",
+    "display_username": "Kene_StableLab",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 2,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.paladin.vote/t/pip-8-paladin-governance-framework-update-formerly-pgp-24/325",
+      "internal": true,
+      "reflection": false,
+      "title": "PIP-8 : Paladin Governance Framework update (Formerly PGP-24)",
+      "clicks": 1
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pip-8-paladin-governance-framework-update-formerly-pgp-24/325/4",
+      "internal": true,
+      "reflection": false,
+      "title": "PIP-8 : Paladin Governance Framework update (Formerly PGP-24)",
+      "clicks": 0
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pip-4-community-multisig-election-formerly-pgp-8/208",
+      "internal": true,
+      "reflection": false,
+      "title": "PIP-4 : Community Multisig Election (Formerly PGP-8)",
+      "clicks": 0
+     },
+     {
+      "url": "https://docs.paladin.vote/governance/voting",
+      "internal": false,
+      "reflection": false,
+      "title": "Voting | Paladin Docs",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 151,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-xx-amending-the-paladin-emergency-proposal-pep-process/376/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null,
+    "polls": [
+     {
+      "id": 36,
+      "name": "poll",
+      "type": "regular",
+      "status": "open",
+      "dynamic": false,
+      "results": "always",
+      "options": [
+       {
+        "id": "09abca73202fe5da407073e8eec2828f",
+        "html": "[Yes] Amend the PEP Process",
+        "votes": 0
+       },
+       {
+        "id": "2aa1cb7094886bd1f2940879e08976df",
+        "html": "[No] Do not amend the PEP Process",
+        "votes": 1
+       }
+      ],
+      "voters": 1,
+      "chart_type": "bar",
+      "title": null,
+      "closed_at": null,
+      "closed_by": null
+     }
+    ]
+   },
+   {
+    "id": 1066,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-01-23T15:10:46.382Z",
+    "cooked": "<p>From my understanding these oversight tasks were included in the role of the Community Multisig. Could you highlight the need for an additional council?</p>",
+    "post_number": 2,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-01-23T15:10:54.582Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 10,
+    "readers_count": 9,
+    "score": 7.0,
+    "yours": false,
+    "topic_id": 376,
+    "topic_slug": "pip-xx-amending-the-paladin-emergency-proposal-pep-process",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-xx-amending-the-paladin-emergency-proposal-pep-process/376/2",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1067,
+    "name": "Kene_StableLab",
+    "username": "Kene_StableLab",
+    "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+    "created_at": "2023-01-23T15:25:14.453Z",
+    "cooked": "<aside class=\"quote quote-modified\" data-post=\"1\" data-topic=\"208\">\n  <div class=\"title\">\n    <div class=\"quote-controls\"></div>\n    <img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/figue/48/38_2.png\" class=\"avatar\">\n    <a href=\"https://gov.paladin.vote/t/pip-4-community-multisig-election-formerly-pgp-8/208\">PIP-4 : Community Multisig Election (Formerly PGP-8)</a> <a class=\"badge-category__wrapper \" href=\"/c/paladin-improvement-protocol-pip/pip-approved/26\"><span data-category-id=\"26\" data-parent-category-id=\"22\" data-drop-close=\"true\" class=\"badge-category --has-parent\"><span class=\"badge-category__name\">PIP - Approved</span></span></a>\n  </div>\n  <blockquote>\n    Summary: The goal of this proposal is to elect 9 members that will manage the community treasury and protocol parameters eventually. \nContext: \nA protocol can only be decentralized if a single actor doesn\u2019t have control over any aspect of the smart contracts. The creation of this multisig is the beginning of this transition. Let\u2019s become trustless ! \nThree members of the core team will present themselves with the goal of creating a 5 out of 9 multisig. \nMeans: \n1000 PAL/member/ year to cover mul\u2026\n  </blockquote>\n</aside>\n\n<p>The community-multi sig is to manage the community treasury and eventually protocol parameters.</p>\n<p>With this governance council the sole purpose of this Governance Council would be to manage the PEP process and ensure that it is used correctly.</p>\n<p>Could you please point to the proposal where the Community Multi-Sig responsibilities are stated?</p>\n<p>The goal of this proposal is to clearly define all aspects of the PEP process and give ownership to the community; from what I have seen, I am not sure the Community Multi-Sig Covers that.</p>",
+    "post_number": 3,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-01-23T15:25:14.453Z",
+    "reply_count": 0,
+    "reply_to_post_number": 2,
+    "quote_count": 0,
+    "incoming_link_count": 1,
+    "reads": 10,
+    "readers_count": 9,
+    "score": 7.0,
+    "yours": false,
+    "topic_id": 376,
+    "topic_slug": "pip-xx-amending-the-paladin-emergency-proposal-pep-process",
+    "display_username": "Kene_StableLab",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.paladin.vote/t/pip-4-community-multisig-election-formerly-pgp-8/208",
+      "internal": true,
+      "reflection": false,
+      "title": "PIP-4 : Community Multisig Election (Formerly PGP-8)",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 1,
+     "username": "Figue",
+     "name": "Romain",
+     "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 151,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-xx-amending-the-paladin-emergency-proposal-pep-process/376/3",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1068,
+    "name": "Kene_StableLab",
+    "username": "Kene_StableLab",
+    "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+    "created_at": "2023-01-23T20:00:07.753Z",
+    "cooked": "<p>Upon further analysis I have edited the Proposal and removed the creation of a new Governance Council, the responsibilities I laid down for the Governance Council have now been given to the existing Community Multi-Sig.</p>",
+    "post_number": 4,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-01-23T20:00:07.753Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 9,
+    "readers_count": 8,
+    "score": 1.8,
+    "yours": false,
+    "topic_id": 376,
+    "topic_slug": "pip-xx-amending-the-paladin-emergency-proposal-pep-process",
+    "display_username": "Kene_StableLab",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 151,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-xx-amending-the-paladin-emergency-proposal-pep-process/376/4",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1070,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2023-01-30T09:01:03.600Z",
+    "cooked": "<p>Gm, sorry for the late feedback !</p>\n<aside class=\"quote no-group\" data-username=\"Kene_StableLab\" data-post=\"1\" data-topic=\"376\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/kene_stablelab/48/255_2.png\" class=\"avatar\"> Kene_StableLab:</div>\n<blockquote>\n<p>Where there is a time-sensitive opportunity that could bring significant benefits to the DAO, for example, where purchasing a strategic asset over Over-The-Counter (OTC) within a limited time frame would grant the DAO access to more voting power to boost our quest rewards.</p>\n</blockquote>\n</aside>\n<p>It feels like a way to bypass the PGM process, which can be definitely risky since it\u2019s about the treasury changes. About OTC deals (if we find some as this never happened yet) I have trouble understanding why there would be a limited time, I believe this can be settled in the current associated category</p>\n<aside class=\"quote no-group\" data-username=\"Kene_StableLab\" data-post=\"1\" data-topic=\"376\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/kene_stablelab/48/255_2.png\" class=\"avatar\"> Kene_StableLab:</div>\n<blockquote>\n<p>Malicious actors can take advantage of the PEP process, so we recommend creating additional responsibilities for the Community Multi-Sig Signers, this will give the signers the power to veto certain decisions if they aren\u2019t suitable for the community.</p>\n</blockquote>\n</aside>\n<p>By opening the possibility to manipulate the treasury in a such short timeframe, this is where malicious actor could be interested.</p>\n<p>Moreover, giving the ownership rights to the community will be done in due time, but this requires some serious technical skills in case something happens. In the meantime, the Core Multisig is handling this part.</p>\n<p>In the current framework, only the Core Msig signers (the Core team) can submit PEP on the forum to basically explain what happened, the actions taken and discuss about the next steps</p>\n<aside class=\"quote no-group\" data-username=\"Kene_StableLab\" data-post=\"1\" data-topic=\"376\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/kene_stablelab/48/255_2.png\" class=\"avatar\"> Kene_StableLab:</div>\n<blockquote>\n<p>At least three Community Multi-Sig Signers must leave a comment showing their approval or disapproval of a PEP on the forum post. It will need to be a unanimous approval for a vote to move forward to Snapshot.</p>\n</blockquote>\n</aside>\n<p>While this is not too relevant at the moment because only the signers handling the admin rights should matter on this one (currently the Core Msig), I really like the idea for when we\u2019ll transfer the ownership to the Community Msig</p>\n<aside class=\"quote no-group\" data-username=\"Kene_StableLab\" data-post=\"1\" data-topic=\"376\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/kene_stablelab/48/255_2.png\" class=\"avatar\"> Kene_StableLab:</div>\n<blockquote>\n<p>In practice, if someone introduced an emergency vote to claim the treasury for themselves and passed the vote, the Community Multi-Sig Signers could veto this before it moved to Snapshot.</p>\n</blockquote>\n</aside>\n<p>This can\u2019t happen because of the framework. If someones pushes a PEP about treasury on the forum it should be moved to PGM category.</p>\n<p>If the proposer decides to push on snapshot anyway (without forum consensus), he first need 5% of the circulating supply held or delegated, and even with it, the proposal would be invalid (lack of consensus, wrong framework category, wrong feedback &amp; voting periods) and an obvious risk for the protocol, so the snapshot vote would be voted against and/or deleted.</p>\n<aside class=\"quote no-group\" data-username=\"Kene_StableLab\" data-post=\"1\" data-topic=\"376\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/kene_stablelab/48/255_2.png\" class=\"avatar\"> Kene_StableLab:</div>\n<blockquote>\n<p>To indicate a PEP proposal, community members will have to insert \u201c[PEP]\u201d into the title of a proposal, i.e., \u201c[PEP] PIP-20: Remove liquidity from XYZ\u201d. This is to alert community members about the nature of the proposal. This will also introduce a new tag to the Paladin forum, \u201cPEP\u201d, to keep track of all fast-track proposals.</p>\n</blockquote>\n</aside>\n<p>This is an interesting example, because different from the OTC one. The only good reason to include \u201cwithdraw liquidity from x strategy\u201d in PEP would be in case of exploit, but in that case, the withdraw would be done instantly (risk for the protocol treasury) by community members since they control the treasury Msig, then Core or Community signers would submit the PEP on the forum to explain what happened.</p>\n<p>However, the vote would be mostly about \u201cpost mortem\u201d, because the reallocation to a new strategy can be discussed in PGM if the funds have been retrieved, especially since it would not be smart to rush a new strategy.</p>\n<p>For these reasons, I believe that we shouldn\u2019t amend to include treasury deals &amp; management in PEP.</p>",
+    "post_number": 5,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-01-30T09:01:03.600Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 1,
+    "incoming_link_count": 0,
+    "reads": 9,
+    "readers_count": 8,
+    "score": 6.8,
+    "yours": false,
+    "topic_id": 376,
+    "topic_slug": "pip-xx-amending-the-paladin-emergency-proposal-pep-process",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-xx-amending-the-paladin-emergency-proposal-pep-process/376/5",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1071,
+    "name": "Kene_StableLab",
+    "username": "Kene_StableLab",
+    "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+    "created_at": "2023-01-31T13:19:11.307Z",
+    "cooked": "<p>Thank you for the feedback <a class=\"mention\" href=\"/u/dydymoon\">@Dydymoon</a>, it is appreciated.</p>",
+    "post_number": 6,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-01-31T13:19:11.307Z",
+    "reply_count": 0,
+    "reply_to_post_number": 5,
+    "quote_count": 0,
+    "incoming_link_count": 1,
+    "reads": 6,
+    "readers_count": 5,
+    "score": 21.2,
+    "yours": false,
+    "topic_id": 376,
+    "topic_slug": "pip-xx-amending-the-paladin-emergency-proposal-pep-process",
+    "display_username": "Kene_StableLab",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 31,
+     "username": "Dydymoon",
+     "name": "",
+     "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 151,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-xx-amending-the-paladin-emergency-proposal-pep-process/376/6",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   1064,
+   1066,
+   1067,
+   1068,
+   1070,
+   1071
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1291
+  ],
+  [
+   5,
+   1284
+  ],
+  [
+   6,
+   1283
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [
+  {
+   "id": 7,
+   "name": "governance",
+   "slug": "governance"
+  }
+ ],
+ "tags_descriptions": {},
+ "fancy_title": "PIP-XX: Amending The Paladin Emergency Proposal (PEP) Process",
+ "id": 376,
+ "title": "PIP-XX: Amending The Paladin Emergency Proposal (PEP) Process",
+ "posts_count": 6,
+ "created_at": "2023-01-23T10:59:54.462Z",
+ "views": 535,
+ "reply_count": 2,
+ "like_count": 2,
+ "last_posted_at": "2023-01-31T13:19:11.307Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "pip-xx-amending-the-paladin-emergency-proposal-pep-process",
+ "category_id": 22,
+ "word_count": 2242,
+ "deleted_at": null,
+ "user_id": 151,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/0d38b8d888a59cf1f9cbe95a786ec68ee0e9cfc0_2_1024x537.jpeg",
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_376",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 6,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 3,
+ "show_read_indicator": false,
+ "thumbnails": [
+  {
+   "max_width": null,
+   "max_height": null,
+   "width": 1200,
+   "height": 630,
+   "url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/0d38b8d888a59cf1f9cbe95a786ec68ee0e9cfc0.jpeg"
+  },
+  {
+   "max_width": 1024,
+   "max_height": 1024,
+   "width": 1024,
+   "height": 537,
+   "url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/0d38b8d888a59cf1f9cbe95a786ec68ee0e9cfc0_2_1024x537.jpeg"
+  }
+ ],
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PIP-8 : Paladin Governance Framework update (Formerly PGP-24)",
+   "id": 325,
+   "title": "PIP-8 : Paladin Governance Framework update (Formerly PGP-24)",
+   "slug": "pip-8-paladin-governance-framework-update-formerly-pgp-24",
+   "posts_count": 18,
+   "reply_count": 13,
+   "highest_post_number": 18,
+   "image_url": null,
+   "created_at": "2022-11-28T17:43:15.381Z",
+   "last_posted_at": "2022-12-26T11:46:10.644Z",
+   "bumped": true,
+   "bumped_at": "2022-12-26T11:46:10.644Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 33,
+   "views": 1562,
+   "category_id": 26,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 4,
+      "username": "Tomo",
+      "name": "Tomo",
+      "avatar_template": "/user_avatar/gov.paladin.vote/tomo/{size}/211_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 151,
+      "username": "Kene_StableLab",
+      "name": "Kene_StableLab",
+      "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 152,
+      "username": "StephaneSG",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/stephanesg/{size}/213_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-23: Switch governance to an Optimistic Council",
+   "id": 554,
+   "title": "PIP-23: Switch governance to an Optimistic Council",
+   "slug": "pip-23-switch-governance-to-an-optimistic-council",
+   "posts_count": 6,
+   "reply_count": 2,
+   "highest_post_number": 6,
+   "image_url": null,
+   "created_at": "2024-05-02T09:53:22.854Z",
+   "last_posted_at": "2024-05-19T13:32:30.959Z",
+   "bumped": true,
+   "bumped_at": "2024-05-19T13:44:52.419Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [
+    {
+     "id": 7,
+     "name": "governance",
+     "slug": "governance"
+    }
+   ],
+   "tags_descriptions": {},
+   "like_count": 3,
+   "views": 529,
+   "category_id": 22,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Redesigning Paladin Governance",
+   "id": 548,
+   "title": "Redesigning Paladin Governance",
+   "slug": "redesigning-paladin-governance",
+   "posts_count": 23,
+   "reply_count": 11,
+   "highest_post_number": 23,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/59b76deef0dc6e657af7ea7d945f8898a4d9a40c.png",
+   "created_at": "2024-03-25T12:34:20.718Z",
+   "last_posted_at": "2024-05-26T14:35:25.812Z",
+   "bumped": true,
+   "bumped_at": "2024-05-26T14:35:25.812Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 18,
+   "views": 1171,
+   "category_id": 1,
+   "featured_link": null,
+   "op_like_count": 5,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 187,
+      "username": "alex_eth",
+      "name": "alex_eth",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alex_eth/{size}/323_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 28,
+      "username": "Salome",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/salome/{size}/44_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 210,
+      "username": "bobbay",
+      "name": "bobby",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/f04885/{size}.png",
+      "trust_level": 0
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-4 : Community Multisig Election (Formerly PGP-8)",
+   "id": 208,
+   "title": "PIP-4 : Community Multisig Election (Formerly PGP-8)",
+   "slug": "pip-4-community-multisig-election-formerly-pgp-8",
+   "posts_count": 29,
+   "reply_count": 9,
+   "highest_post_number": 30,
+   "image_url": null,
+   "created_at": "2022-04-11T14:25:21.203Z",
+   "last_posted_at": "2023-01-03T13:41:44.348Z",
+   "bumped": true,
+   "bumped_at": "2023-01-03T13:41:44.348Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 140,
+   "views": 1778,
+   "category_id": 26,
+   "featured_link": null,
+   "op_like_count": 10,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 28,
+      "username": "Salome",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/salome/{size}/44_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 111,
+      "username": "dwidoo",
+      "name": "",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/ed8c4c/{size}.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PIP-27: Paladin Council &amp; Elections for 2025",
+   "id": 588,
+   "title": "PIP-27: Paladin Council & Elections for 2025",
+   "slug": "pip-27-paladin-council-elections-for-2025",
+   "posts_count": 11,
+   "reply_count": 2,
+   "highest_post_number": 11,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/c4c05c9e07ddf5e84e77d12298c01648bf1696a3.png",
+   "created_at": "2024-12-09T16:55:12.010Z",
+   "last_posted_at": "2025-03-31T18:41:31.631Z",
+   "bumped": true,
+   "bumped_at": "2025-03-31T18:41:31.631Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [
+    {
+     "id": 7,
+     "name": "governance",
+     "slug": "governance"
+    }
+   ],
+   "tags_descriptions": {},
+   "like_count": 10,
+   "views": 360,
+   "category_id": 22,
+   "featured_link": null,
+   "op_like_count": 1,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 133,
+      "username": "Beguin1",
+      "name": "Beguin",
+      "avatar_template": "/user_avatar/gov.paladin.vote/beguin1/{size}/179_2.png",
+      "trust_level": 3
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 3,
+      "username": "Kogaroshi",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/85f322/{size}.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 219,
+      "username": "YJN21",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/yjn21/{size}/459_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 221,
+      "username": "Deepcryptodive",
+      "name": null,
+      "avatar_template": "/user_avatar/gov.paladin.vote/deepcryptodive/{size}/461_2.png",
+      "trust_level": 1
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 151,
+    "username": "Kene_StableLab",
+    "name": "Kene_StableLab",
+    "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+    "post_count": 4,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 1,
+    "username": "Figue",
+    "name": "Romain",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "admin": true,
+    "trust_level": 4
+   },
+   {
+    "id": 31,
+    "username": "Dydymoon",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   }
+  ],
+  "created_by": {
+   "id": 151,
+   "username": "Kene_StableLab",
+   "name": "Kene_StableLab",
+   "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png"
+  },
+  "last_poster": {
+   "id": 151,
+   "username": "Kene_StableLab",
+   "name": "Kene_StableLab",
+   "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png"
+  },
+  "links": [
+   {
+    "url": "https://gov.paladin.vote/t/pip-8-paladin-governance-framework-update-formerly-pgp-24/325",
+    "title": "PIP-8 : Paladin Governance Framework update (Formerly PGP-24)",
+    "internal": true,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 151,
+    "domain": "gov.paladin.vote",
+    "root_domain": "paladin.vote"
+   }
+  ]
+ },
+ "bookmarks": []
+}

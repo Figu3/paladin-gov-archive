@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-12 : Activate a maintenance fee on Paladin delegation address — Paladin Governance</title>
+<meta name="description" content="TL;DR : We propose to activate a 2% fee on paladin’s delegation address and bring modifications to the current reward distribution parameters. Context : The gauge voting delegation">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pip-approved/26/">PIP - Approved</a>
+      <span class="code mono">PIP-12</span>
+    </div>
+    <h1>PIP-12 : Activate a maintenance fee on Paladin delegation address</h1>
+    <p class="tmeta mono">
+      22 May 2023 &middot;
+      7 posts &middot;
+      777 views &middot;
+      3 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/168eaaaf5e-179_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Beguin1</span><span class="realname">Beguin</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-05-22T12:20:57.755Z">22 May 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>TL;DR :</p>
+<p>We propose to activate a 2% fee on paladin’s delegation address and bring modifications to the current reward distribution parameters.</p>
+<p>Context :</p>
+<p>The gauge voting delegation is a service offered by Paladin to voting escrow and vote locked token holders, it bring several advantages such as :</p>
+<ul>
+<li>Set and Forget voting APR management</li>
+<li>Cross marketplaces access</li>
+<li>Reward consolidation and distribution in a single stable ($USDC)</li>
+<li>Performance reports</li>
+</ul>
+<p>However, those benefits come with a consistent set of costs :</p>
+<ul>
+<li>Claiming fees</li>
+<li>Swap fees</li>
+<li>Transfer fees</li>
+</ul>
+<p>As well as continuous market intelligence needs that naturally implies operational costs for Paladin.</p>
+<p>In order to sustain a healthy competitive environment for Paladin and to strengthen its position as a market maker of the Governance wars, it is necessary that the project offset the cost of its services.</p>
+<p>On the other hand, It is crucial that Paladin process and management stick to the ethos of DeFi markets ; as it was asked several times by community members, this proposal along with the upcoming launch of Quest V2, is part of the transition toward fully on-chain and automated Paladin services.</p>
+<p>Thus, after almost one year of free access to Paladin delegation, that helped to onboard a solid delegators base and strengthen the project’s network effect, we are advising the following changes in the reward distribution parameters,</p>
+<p><strong>Rational :</strong></p>
+<p>By mutualizing the costs and stakes of participants to the governance wars, the gauge voting delegation feature has shown a great efficiency compared to individual retail holders management,</p>
+<p>Because ethereum gas prices spiked and Paladin delegated power scaled impressively over the past five rounds, the average cost for delegation reached an all time high of 543.81$ / round and totaled 2719.05$.</p>
+<p>Track costs at : <a href="https://etherscan.io/txs?a=0x68378fCB3A27D5613aFCfddB590d35a6e751972C&amp;amp;p=2" class="inline-onebox">Ethereum Transactions Information | Etherscan</a></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/876096e23f-49b8cd5eb0f2f5034d6f5f8d767c64ac2f967973.png" data-download-href="../../../assets/02bb3a121d-awaN7xZdC7iYvCucVzippFxNWXp.png" title="Capture d’écran 2023-05-22 à 14.13.30"><img src="../../../assets/390642753c-49b8cd5eb0f2f5034d6f5f8d767c64ac2f967973_2_690x390.png" alt="Capture d’écran 2023-05-22 à 14.13.30" data-base62-sha1="awaN7xZdC7iYvCucVzippFxNWXp" width="690" height="390" srcset="../../../assets/390642753c-49b8cd5eb0f2f5034d6f5f8d767c64ac2f967973_2_690x390.png, ../../../assets/876096e23f-49b8cd5eb0f2f5034d6f5f8d767c64ac2f967973.png 1.5x, ../../../assets/876096e23f-49b8cd5eb0f2f5034d6f5f8d767c64ac2f967973.png 2x" data-dominant-color="FAFAFB"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Capture d’écran 2023-05-22 à 14.13.30</span><span class="informations">1022×578 106 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>The average amount of rewards captured by Paladin delegation is 35k$ /round, thus those operational costs can be interpreted as over 1.5% extra APR that is being paid by Paladin treasury, without taking in account other internal resources allocated to this service.</p>
+<p>In order to sustain the activity and keep offering the most convenient delegation solution for holders, activating a <strong>2% fee</strong> should offset costs for Paladin and allow the delegation management to stay focused on direct performance.</p>
+<p><strong>Important Note :</strong></p>
+<p>As part of Paladin’s efforts toward transparency and immutability mentioned earlier in this proposal, as well as with the objective of reducing barriers to entry for retail market participants and further increasing capital efficiency on every governance market accessible through Warden Quest, an <strong>Auto-compounder</strong> is currently being built to replace the current delegation system.</p>
+<p>Thanks to this new system, the maintenance fee will become dynamic to cover only gas costs which we expect will bring more voters to the platform as the fee ratio for users will mechanically reduce as the delegation scales.</p>
+<p><strong>Means :</strong></p>
+<p>In the meantime before the auto-compounder release, allow Paladin Treasury to apply a <strong>2% maintenance fee</strong> on gauge delegation claimed rewards</p>
+<p><strong>Technical needs :</strong></p>
+<p>None, fee will be taken manually before rewards are sent to the distributor, everything will be recorded on-chain.</p>
+<p><strong>Vote Options:</strong></p>
+<div class="poll" data-poll-status="open" data-poll-max="1" data-poll-min="1" data-poll-results="always" data-poll-charttype="bar" data-poll-type="multiple" data-poll-name="poll">
+<div class="poll-container"><ul>
+<li data-poll-option-id="3b5de5b5de94fcfa815a43238ade643e">For</li>
+<li data-poll-option-id="90f00905354f08ec064f0eb09f9c6f65">Against</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-06-09T14:02:40.954Z">09 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Making the whole vote incentive stack autonomous is a must if we want to  keep scaling Quest.<br>
+There are two solutions:</p>
+<ul>
+<li>Either stoping to disitrbute in one token;</li>
+<li>Or enabling a dynamic fee;</li>
+</ul>
+<p>The former is acceptable only once we have a good auto-compounder built on top of Quest. Which is why the latter seems like the pragmatic choice currently</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-06-10T07:55:49.004Z">10 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Agree on the automation need, but can you elaborate on the dynamic fee ?</p>
+<p>Something I’d really like to see on Quest, and which might become possible by taking fees would be to have several delegations addresses. The main one would be USDC or ETH, but another one could be PAL for exemple, meaning that those who want to accumulate could even if they vote for other gauges as the rewards would be sold for PAL.</p>
+<p>Later on, could also be interesting to create one for the AAVE token if the Safety Module upgrade is implemented.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-06-10T09:17:25.058Z">10 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>The dynamic fee means we only substract to the total amount collected the gas costs for swapping. Which means the bigger the delegation address, the smaller the costs (currently estimated at 0.75% for vlAURA).</p>
+<p>Having multiple choice of reward token would be counter-productive as it would raise significantly the maintenance costs. It’s important to highlight that anyone could build it and we would glagly let them manage it.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-06-14T08:09:15.840Z">14 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>If no other comments arise, we’ll push the vote tomorrow</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-06-15T12:19:00.793Z">15 Jun 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Proposal is now live: <a href="https://signal.paladin.vote/#/proposal/0x83b04dbbbf3dea8d68167bc6e3640b3eeaee40f7ed48e20578aa1cdb045746b1" class="inline-onebox">Snapshot</a></p>
+<p>Small additional info, if the fee was activated this round, it would have cost ~0.78% to users to get it all in USDC, which is 5-10x udner industry standards!</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-06-16T11:04:25.702Z">16 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum PIP-12: 780 967 votes</p>
+<p><img src="../../../assets/089fc9acf0-14cce8810708c23e5c521caf41af174866ccb8e4.png" alt="image" data-base62-sha1="2Y0yV6AEuAsmtnKotOCjiwncJJW" width="550" height="214"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,3 904 837,47
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,390 484
+PGM,15,00%,585 726
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-33-allocating-pal-to-incentivize-delegates/427/"><span class="pn-l">Previous</span>PGM-33 : Allocating PAL to incentivize delegates</a><a class="pn next" href="../../../t/pgm-34-appoint-delegates-to-better-represent-our-dapps-in-their-respective-ecosystem/438/"><span class="pn-l">Next</span>PGM-34: Appoint delegates to better represent our dapps in their respective ecosystem</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

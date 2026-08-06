@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-32: Restructuring Paladin - Transitioning Veda into a Service Provider — Paladin Governance</title>
+<meta name="description" content="Summary This proposal seeks to formalize a Service Provider Agreement between Trevee (formerly Rings) and Veda , outlining the scope of services, performance expectations, and comp">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/paladin-improvement-protocol-pip/22/">Paladin Improvement Protocol (PIP)</a>
+      <span class="code mono">PIP-32</span>
+    </div>
+    <h1>PIP-32: Restructuring Paladin - Transitioning Veda into a Service Provider</h1>
+    <p class="tmeta mono">
+      05 June 2025 &middot;
+      12 posts &middot;
+      221 views &middot;
+      5 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/422bc49388-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Veda.Tech.Ltd</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2025-06-05T14:43:47.165Z">05 Jun 2025</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><h3><a name="p-2191-summary-1" class="anchor" href="#p-2191-summary-1"></a>Summary</h3>
+<p><em>This proposal seeks to formalize a Service Provider Agreement between <strong>Trevee (formerly Rings)</strong> and <strong>Veda</strong>, outlining the scope of services, performance expectations, and compensation structure.</em></p>
+<p>Veda has been instrumental in building core Trevee infrastructure, including the Strategist Terminal, as well as the core smart contracts hosting deposits, called the Boring Vault. This agreement ensures long-term maintenance and scaling support as the ecosystem grows.</p>
+<h3><a name="p-2191-veda-scope-of-services-2" class="anchor" href="#p-2191-veda-scope-of-services-2"></a>Veda Scope of Services</h3>
+<ul>
+<li><strong>Integrate additional blockchains or protocols</strong> on request (within reason), and cover the cost of smart contract audits.</li>
+<li><strong>Operate and maintain performance APIs</strong>, including but not limited to:
+<ul>
+<li>Vault strategy returns API</li>
+<li>Position lifecycle status</li>
+<li>Withdraw processing tracker</li>
+</ul>
+</li>
+<li><strong>Maintain the Strategist Terminal:</strong>
+<ul>
+<li>Implement bug fixes and feature upgrades</li>
+<li>Provide onboarding support for curators and strategists</li>
+</ul>
+</li>
+<li><strong>Provide progress updates</strong> on a biweekly basis and notify Trevee contributors of any expected delays</li>
+<li><strong>Troubleshoot technical issues</strong>, including:
+<ul>
+<li>API downtime</li>
+<li>Strategy mispricing</li>
+<li>Withdrawal queue failures or lags</li>
+</ul>
+</li>
+</ul>
+<p><em>Note: SLAs around withdrawal queue reliability will be established, with flexibility to revise as soon as Trevee supports internal processing.</em></p>
+<h3><a name="p-2191-responsibilities-of-trevee-3" class="anchor" href="#p-2191-responsibilities-of-trevee-3"></a>Responsibilities of Trevee</h3>
+<p>Trevee will:</p>
+<ul>
+<li>Provide Veda with timely notice of upcoming feature needs or feedback.</li>
+<li>Promptly review and respond to deliverables and milestone submissions.</li>
+<li>Pay invoices in accordance with the terms below.</li>
+</ul>
+<h3><a name="p-2191-fee-structure-4" class="anchor" href="#p-2191-fee-structure-4"></a>Fee Structure</h3>
+<p>In consideration for relinquishing its existing 10% harvesting fee, Veda will be compensated as follows:</p>
+<ul>
+<li><strong>Trevee Token Supply</strong>: 6% of the TREVEE supply, allocated to Veda with a 2-year vesting, with 10% available at TGE.</li>
+<li><strong>Service Provider Fee</strong>: Scaled by TVL managed by Trevee protocols, per the table below:</li>
+</ul>
+<div class="md-table">
+<table>
+<thead>
+<tr>
+<th>Incremental TVL</th>
+<th>Basis Point Fee</th>
+<th>Cumulative Fee</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0–100M</td>
+<td>5bps</td>
+<td>$50,000</td>
+</tr>
+<tr>
+<td>$100–500M</td>
+<td>4bps</td>
+<td>$210,000</td>
+</tr>
+<tr>
+<td>$500M+</td>
+<td>3bps</td>
+<td>$360,000</td>
+</tr>
+</tbody>
+</table>
+</div><ul>
+<li>Veda will invoice monthly; Trevee will remit payment within 30 days of invoice receipt.</li>
+<li>Overdue payments will incur 1% monthly interest.</li>
+</ul>
+<h3><a name="p-2191-rationale-5" class="anchor" href="#p-2191-rationale-5"></a>Rationale</h3>
+<p>This agreement ensures:</p>
+<ul>
+<li>Long-term support and evolution of Trevee’s critical front- and back-end systems.</li>
+<li>A transparent and scalable compensation model that aligns incentives.</li>
+<li>Fair and equitable inclusion of ecosystem forks in shared infrastructure costs.</li>
+<li>A path to SLA-backed performance improvements across withdrawals and API reliability.</li>
+</ul>
+<h3><a name="p-2191-next-steps-6" class="anchor" href="#p-2191-next-steps-6"></a>Next Steps</h3>
+<p>If approved:</p>
+<ul>
+<li>Trevee and Veda will sign the finalized Service Provider Agreement within 7 days.</li>
+<li>Token allocation and vesting schedules will be codified in a smart contract.</li>
+<li>First monthly invoice and milestone reporting will begin in the following cycle.</li>
+</ul>
+<hr>
+<h3><a name="p-2191-vote-7" class="anchor" href="#p-2191-vote-7"></a>Vote</h3>
+<p>For — Approve the Veda Service Provider Agreement</p>
+<p>Against — Do not engage Veda as a service provider</p>
+<p>Abstain — No opinion</p></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2025-06-06T18:38:28.441Z">06 Jun 2025</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I couldn’t be happier to see this proposal go live! Working with the Veda team has been a privilege and we need their expertise to make Rings / Trevee Earn the defining savings app on-chain.<br>
+As with Tholgar, Veda has been a key reason of Rings’ success. To give a bit more context on this proposal and the Tholgar grant it is important for DAO members that this is a way for us to expand our expertise, and workforce while decentralising. The other option would be to create large entity like Uniswap Labs, which creates a different set of problems.</p>
+<p>You will notice that this grant is the largest we’ve ever given. This is because Veda is relinquishing their right to harvest fees, currently amounting to 10% of every weekly harvest. This has represented close to 200,000$ since launch and approximately 500,000$ yearly at current rate. This is set to significantly increase once we go multi chain. Acquiring this revenue flow now will enable Paladin / Trevee to increase our revenue by a large margin.</p>
+<p>I am in full favour of seeing this happen, and highly recommend our delegates and community members to consider how Rings would fare with them.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/b46f2ea06d-464_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">frieez_e</span><span class="realname">Frieeze</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2025-06-10T11:12:23.448Z">10 Jun 2025</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>gm,</p>
+<p>Can you share more data from the revenues generated by Rings ? Like historical evolution, fees per USD/ETH, expected evolutions of TVL, …</p>
+<aside class="quote no-group" data-username="Veda.Tech.Ltd" data-post="1" data-topic="626">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/65717f8752-60.png" class="avatar"> Veda.Tech.Ltd:</div>
+<blockquote>
+<ul>
+<li><strong>Service Provider Fee</strong>: Scaled by TVL managed by Trevee protocols, per the table below:</li>
+</ul>
+<div class="md-table">
+<table>
+<thead>
+<tr>
+<th>Incremental TVL</th>
+<th>Basis Point Fee</th>
+<th>Cumulative Fee</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0–100M</td>
+<td>5bps</td>
+<td>$50,000</td>
+</tr>
+<tr>
+<td>$100–500M</td>
+<td>4bps</td>
+<td>$210,000</td>
+</tr>
+<tr>
+<td>$500M+</td>
+<td>3bps</td>
+<td>$360,000</td>
+</tr>
+</tbody>
+</table>
+</div><ul>
+<li>Veda will invoice monthly; Trevee will remit payment within 30 days of invoice receipt.</li>
+<li>Overdue payments will incur 1% monthly interest.</li>
+</ul>
+</blockquote>
+</aside>
+<p>Is is not explicitly said, but I assume the invoice will be <code>tvl * bps fee / 12</code>, right ?<br>
+Also when is the TVL calculated ? on the last day of each month ?</p>
+<aside class="quote no-group" data-username="Veda.Tech.Ltd" data-post="1" data-topic="626">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/65717f8752-60.png" class="avatar"> Veda.Tech.Ltd:</div>
+<blockquote>
+<p><strong>Trevee Token Supply</strong>: 6% of the TREVEE supply, allocated to Veda with a 2-year vesting, with 10% available at TGE.</p>
+</blockquote>
+</aside>
+<p>As discussed in <a href="../../../t/pgm-66-grant-tholgar-team-for-rings-development/610/">PGM-66</a> 10% liquid at TGE while every other holder is locked or slashed, unfair for long term holders and is a major threat to the token price action. Can you share what you’re planning on doing with the allocated tokens ?</p>
+<p>There also multiple mentions of bringing Rings un other chains, is there already new chains targeted ? If so which ones ?</p>
+<p>As this is the largest grant ever asked to the DAO I want to be sure we have all the informations to take this decision and that no point is left to interpretation.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2025-06-10T11:59:27.493Z">10 Jun 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>The evolution of fees distributed can be tracked on <a href="https://defillama.com/protocol/fees/rings">DeFiLlama</a>.<br>
+You can see two harvests weekly, on Wednesday it’s the collateral, on Thursday it’s the stakes.</p>
+<p>Since March 3rd 2025<br>
+In total Veda has collected around: 105,000$ in fees<br>
+Through Quest, Trevee has collected: 22,000$ in fees<br>
+Through its gauge Paladin has collected: 59,724$ and 16.34ETH</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/bf2bd0314c-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">fausti</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2025-06-10T14:20:44.440Z">10 Jun 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>DefiLlama shows 1.17m in fees. How much fees went to RINGS?</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2025-06-10T14:28:41.933Z">10 Jun 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>All of it, these are the fees that were sent to Rings. It was then entirely distributed to veUSD / veETH contracts. The Veda fees are collected before being deposited in the distributor.</p>
+<aside class="quote no-group" data-username="frieez_e" data-post="3" data-topic="626">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/a108a10ada-464_2.png" class="avatar"> frieez_e:</div>
+<blockquote>
+<p>Also when is the TVL calculated ? on the last day of each month ?</p>
+</blockquote>
+</aside>
+<p>It will be a monthly average</p>
+<aside class="quote no-group" data-username="frieez_e" data-post="3" data-topic="626">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/a108a10ada-464_2.png" class="avatar"> frieez_e:</div>
+<blockquote>
+<p>As discussed in <a href="../../../t/pgm-66-grant-tholgar-team-for-rings-development/610/">PGM-66</a> 10% liquid at TGE while every other holder is locked or slashed, unfair for long term holders and is a major threat to the token price action. Can you share what you’re planning on doing with the allocated tokens ?</p>
+</blockquote>
+</aside>
+<p>Veda has stated they will stake, so it won’t be liquid day one, it will be staked for the first 3 months</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/bf2bd0314c-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">fausti</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2025-06-10T15:11:39.198Z">10 Jun 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>So the total revenue to rings was 59724$ and 16.34 eth?</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2025-06-10T15:50:16.851Z">10 Jun 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Rings has earned Paladin (at current ETH price) a total of 126,487$ over the last 3 months.<br>
+The Veda deal roughly doubles this.</p>
+<p>The Tholgar deal also adds additional auto-voter and liquid locker revenue.</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/bf2bd0314c-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">fausti</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2025-06-10T16:36:20.451Z">10 Jun 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Isnt a little crazy that Veda is making almost the same as Paladin and wants 6% of the supply? Also with the new deal their fee doubles no?</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2025-06-10T19:09:52.409Z">10 Jun 2025</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>It’s the opposite, their fees are 10x lower, and in exchange they would get tokens. Basically we’re offering to buy their fees out in exchange of tokens.</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c1e9b657e3-461_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Deepcryptodive</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2025-06-12T15:35:59.636Z">12 Jun 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Revenue will increase, but my primary concern is that Veda could immediately sell the 0.6% of TREVEE tokens that will be unlocked at TGE. This can put significant downward pressure on the price. In past cases, we’ve seen substantial price drops following TGE when faced with this level of token float. Having a <strong>one-year cliff</strong> for all tokens would better align incentives, imo!</p>
+<p>(Written from the perspective of both a PAL token holder and Veda seed investor)</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2025-06-12T16:17:13.811Z">12 Jun 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>The tokens will be distributed as staked, and the unstake function will only be active once vesting for all migrators end. So, no, Veda will not have a special access to liquidity</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pip-31-restructuring-paladin-winding-down-warlord/622/"><span class="pn-l">Previous</span>PIP-31: Restructuring Paladin - Winding down Warlord</a><a class="pn next" href="../../../t/pgm-67-mithras-grant-2025-2027/631/"><span class="pn-l">Next</span>PGM-67: Mithras Grant 2025-2027</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

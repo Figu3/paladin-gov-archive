@@ -1,0 +1,1376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redesigning Paladin Governance — Paladin Governance</title>
+<meta name="description" content="TL-DR: Move governance to an optimistic council governance structure Dear community, Paladin has now practiced decentralized governance for over two years, and executed ~90 proposa">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/uncategorized/1/">Uncategorized</a>
+      
+    </div>
+    <h1>Redesigning Paladin Governance</h1>
+    <p class="tmeta mono">
+      25 March 2024 &middot;
+      23 posts &middot;
+      1171 views &middot;
+      8 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2024-03-25T12:34:20.817Z">25 Mar 2024</time>
+      <span class="likes" title="5 likes">&hearts; 5</span>
+    </div>
+  </div>
+  <div class="cooked"><p><em>TL-DR: Move governance to an optimistic council governance structure</em></p>
+<p>Dear community,</p>
+<p>Paladin has now practiced decentralized governance for over two years, and executed ~90 proposals that have enabled us to evolve from a product with no future into a still small but sustainable ecosystem. There is a ton to learn from these past two years of very granular governance, both from successes and failures.</p>
+<p><strong>Rationale:</strong><br>
+The current system has proved to be relatively successful at allocating resources and validating broad strategic plans. It is however, a large failure when topics become too granular or technical.</p>
+<p>Here are a few examples:</p>
+<ul>
+<li>
+<p>When discussing treasury management few give their opinion, and even fewer are actually knowledgeable enough to take correct decisions;</p>
+</li>
+<li>
+<p>When designing new products publicly, once again, only a very small subset is knowledgeable, motivated, incentivized to do so. Tokenomics 2.0 were a stark example of this;</p>
+</li>
+<li>
+<p>It is far easier to create interference than meaningfully contribute (this is a general problem of public actions);</p>
+</li>
+<li>
+<p>Current DAO frameworks are terrible at making clear of the scope of contributors;</p>
+</li>
+</ul>
+<p>In multiple instances, I’ve had numerous community members confide to me privately they felt out of their depth and would rather not participate. I think it’s time for a change.</p>
+<p>The current governance process (writing a proposal, the discussions, and the 5-7 days of the vote) implies that Paladin simply cannot react quickly to opportunities without bypassing governance. This is a problem regarding treasury management (ie: we’re potentially losing a window to painlessly unwind our loan with Mimo) and other ephemeral opportunities. At current rate we have close to 2 proposals per week, which is way too high for anyone that isn’t full time on Paladin governance.</p>
+<p>In terms of operations, the 9 signers have to coordinate regularly to manage the ever-growing tasks needed to operate Paladin (manage PoL, claim rewards, swap to ETH/stables, vote with strategic assets, distribute PAL incentives to active stakeholders, etc…). This creates new organizational risks that cannot be durably fixed with simple signer rotations.</p>
+<p>Additionally, the current structure is not optimized for efficiency:</p>
+<ul>
+<li>It is increasingly hard to operate in acceptable windows in terms of gas costs;</li>
+<li>With an average of a proposal every 7 days, voters simply give up;</li>
+<li>There is no framework for most contributor work;</li>
+<li>We mostly fail to attract specialized contributors when they are needed;</li>
+<li>There are no transparency frameworks, which results in contributors struggling to communicate their actions properly and creates a growing frustration among active community members, who rightfully feel sidelined;</li>
+<li>We lack systems to truly empower skilled and motivated newcomers to stick with Paladin and share their brilliance.</li>
+</ul>
+<p>We have entered a new cycle and it is up to us to be better, faster, and smarter than the rest of the market, to cement ourselves as a top protocol.</p>
+<p><strong>Proposed new system:</strong><br>
+We currently have 3 active actors that intersect:</p>
+<ul>
+<li>Delegates &amp; active community members;</li>
+<li>MS Signers;</li>
+<li>The DevCo;</li>
+</ul>
+<p>The goal is to empower all four, improving the efficiency of our organization without reducing accountability. After several months of research I would like to propose we switch to a council system, reliant on optimistic governance to maintain stakeholder sovereignty and accountability.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/dddc2c097d-59b76deef0dc6e657af7ea7d945f8898a4d9a40c.png" data-download-href="../../../assets/990287b4fe-cNFupSYbbXztwXVSuhyLy2YTXqc.png" title=""><img src="../../../assets/ff69643491-59b76deef0dc6e657af7ea7d945f8898a4d9a40c_2_624x344.png" alt="" data-base62-sha1="cNFupSYbbXztwXVSuhyLy2YTXqc" width="624" height="344" role="presentation" srcset="../../../assets/ff69643491-59b76deef0dc6e657af7ea7d945f8898a4d9a40c_2_624x344.png, ../../../assets/dddc2c097d-59b76deef0dc6e657af7ea7d945f8898a4d9a40c.png 1.5x, ../../../assets/dddc2c097d-59b76deef0dc6e657af7ea7d945f8898a4d9a40c.png 2x" data-dominant-color="F3E6D4"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">825×454 36.4 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>This means that instead of the upcoming signer rotation, we would hold a whole new election for Council Members elected for a 6-month term (max of 3 consecutive terms). Councillors are expected to be elected for an agenda. They will either be simple signers with executive power, or tasked with specific jobs (non-exhaustive list, keen to debate):</p>
+<ul>
+<li>Liquidity Manager (Incentive deposits and liquidity distribution);</li>
+<li>Ops Coordinator (Making sure DAO proposals are executing and organising the signing sessions);</li>
+<li>Ambassador (representing Paladin on DAOs it builds on top of);</li>
+</ul>
+<p>Specialized Councillors will be whitelisted to solo execute specific recurring transactions like swaps and votes via Zodiac. For the sake of efficiency and diversity it would be optimal to reduce the threshold to 7 councillors with a 4/7 threshold in order to increase signing speed. We believe this new system can have a reduced number of signers as votes will be executed via oSnap with a timelock, marking another step towards becoming an immutable organization. Ideally we will also have one of our two multisig under this timelock and the other under the management of the Councillors, this would prevent the risk of an evil signer cabal.</p>
+<p>In such a structure, the hPAL holders are akin to a legislative body that directs the entire organization by electing representatives each cycle and greenlight roadmaps from the several service providers they fund. This would significantly reduce the number of votes the holders are expected to intervene in (3-5 per year) and highly raise the quality of such votes. They remain entirely sovereign, but delegate daily management and budget needs to the Council and its treasury.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/6d7e690217-8d9a43cfaf42e84069167062e8a2d26923cea914.png" data-download-href="../../../assets/83b288c857-kcFPJarZtklEd4yfqWieJLkaIS0.png" title=""><img src="../../../assets/fab0c83405-8d9a43cfaf42e84069167062e8a2d26923cea914_2_624x335.png" alt="" data-base62-sha1="kcFPJarZtklEd4yfqWieJLkaIS0" width="624" height="335" role="presentation" srcset="../../../assets/fab0c83405-8d9a43cfaf42e84069167062e8a2d26923cea914_2_624x335.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/8d9a43cfaf42e84069167062e8a2d26923cea914_2_936x502.png 1.5x, ../../../assets/6d7e690217-8d9a43cfaf42e84069167062e8a2d26923cea914.png 2x" data-dominant-color="F1F1F1"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1067×572 27.6 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Like the <a href="https://governance.synthetix.io/councils">Synthetix Spartan Council</a>, Councillors publicly vote on daily issues and are held accountable for these decisions. This is facilitated by their obligation to write a monthly transparency report (<a href="https://docs.google.com/document/d/1GGvYW6ryUsj9bpepQu19Kba6I7fjDdPI6quRdiuCdk8/edit?usp=sharing">template of such report here</a>), subject to validation of Delegates and individual stakeholders.</p>
+<p>In such a system, delegates are effectively expected to become a counter-power akin to the judiciary branch in a traditional democracy. Unlike normal stakeholders, delegates are paid and expected to make the Council accountable for its action, by grilling councillors and their monthly reports, and, if deemed unfit, launching Inquiries through optimistic invalidation of their monthly reports. For this reason, it will not be possible to accumulate a councillor seat and a paid delegate position.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/84e28371cc-98a518ac28b03a2a7d1cb48f810a08d9697ec929.png" data-download-href="../../../assets/f7d312a8ec-lMmi9LOuSdvUkFb6sukcfa6fz97.png" title=""><img src="../../../assets/c786ed3de5-98a518ac28b03a2a7d1cb48f810a08d9697ec929_2_624x325.png" alt="" data-base62-sha1="lMmi9LOuSdvUkFb6sukcfa6fz97" width="624" height="325" role="presentation" srcset="../../../assets/c786ed3de5-98a518ac28b03a2a7d1cb48f810a08d9697ec929_2_624x325.png, ../../../assets/84e28371cc-98a518ac28b03a2a7d1cb48f810a08d9697ec929.png 1.5x, ../../../assets/84e28371cc-98a518ac28b03a2a7d1cb48f810a08d9697ec929.png 2x" data-dominant-color="F3ECE2"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">927×483 31 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Similarly, we need to build frameworks to avoid having service providers create their own framework of payment. Proposal creation, if valuable, should be rewarded, same for ops, BD or development. Additionally we will have to Revamp the rewards for seating Councillors. A sitting councillor will earn 1000$ in PAL (and hopefully in stables instead starting in a few months), while a specialized council will earn 1500$ in PAL. Delegate pay will remain as it was decided in PGM 46.</p>
+<p>Implementation Logic: :</p>
+<ol>
+<li>Integrate both Zodiac and oSnap into the Paladin multisigs;</li>
+<li>Vote a Genesis Council instead of doing a signer rotation - the process will be exactly the same (<a href="../../../t/pip-9-signer-rotation/358/#post-6">example here</a>);</li>
+<li>Amend rewards for the new roles;</li>
+</ol>
+<p>Poll:</p>
+<div class="poll" data-poll-status="open" data-poll-public="true" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><ul>
+<li data-poll-option-id="3b5de5b5de94fcfa815a43238ade643e">For</li>
+<li data-poll-option-id="90f00905354f08ec064f0eb09f9c6f65">Against</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/eb86f07659-235_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xtekgrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2024-03-25T16:25:21.980Z">25 Mar 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hello,</p>
+<p>This seems like a good proposals to have a more efficiency governance.</p>
+<p>I just wants to have some information regarding a few points that aren’t clear for me:</p>
+<ul>
+<li>How will we know then needs for specialized or generalized councilors (for example right now should we have special ones with which tasks and how many ?)</li>
+<li>What would be the tasks of the Ambassador ?</li>
+<li>What happens if a delegate apply to become a councilor ? (Does he needs to forfeit his status for the duration of the term ?)</li>
+</ul></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/1569f201ee-325_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xmemorygrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2024-03-26T00:04:04.283Z">26 Mar 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hello,</p>
+<p>This proposal of restructuring the governance is very interesting and in my opinion,  great way to align the interests of everyone.</p>
+<p>I only have a question regarding a specific role : are the BD positions part of the council or are they under the DevCo ?</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2024-03-26T11:38:23.702Z">26 Mar 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="0xtekgrinder" data-post="2" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/893e43c203-235_2.png" class="avatar"> 0xtekgrinder:</div>
+<blockquote>
+<ul>
+<li>How will we know then needs for specialized or generalized councilors (for example right now should we have special ones with which tasks and how many ?)</li>
+</ul>
+</blockquote>
+</aside>
+<p>That’s kind of the unanswered question, I guess it depends on needs? Rn we need PoL and incentive management, external representation and internal organisation, maybe there are more needed? The Ambassador would vote with CVX + AURA in Warlord, and maybe the Aave ? Still unsure on this part.</p>
+<aside class="quote no-group" data-username="0xtekgrinder" data-post="2" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/893e43c203-235_2.png" class="avatar"> 0xtekgrinder:</div>
+<blockquote>
+<ul>
+<li>What happens if a delegate apply to become a councilor ? (Does he needs to forfeit his status for the duration of the term ?)</li>
+</ul>
+</blockquote>
+</aside>
+<p>If a delegate becomes coucillor, I don’t think we should ask him to stop being active or doing his role, as delegation user base is hard to grow, but he cannot claim delegate rewards during that period.</p>
+<aside class="quote no-group" data-username="0xmemorygrinder" data-post="3" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/86a4900a02-325_2.png" class="avatar"> 0xmemorygrinder:</div>
+<blockquote>
+<p>I only have a question regarding a specific role : are the BD positions part of the council or are they under the DevCo ?</p>
+</blockquote>
+</aside>
+<p>Imo that’s something that should be discussed in another topic, but for full disclosure, I have no idea yet.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/dd64b8b04e-335_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Bozo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2024-03-26T22:11:04.164Z">26 Mar 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>This is facilitated by their obligation to write a monthly transparency report (<a href="https://docs.google.com/document/d/1GGvYW6ryUsj9bpepQu19Kba6I7fjDdPI6quRdiuCdk8/edit?usp=sharing" rel="noopener nofollow ugc">template of such report here </a>), subject to validation of Delegates and individual stakeholders.</p>
+</blockquote>
+</aside>
+<p>Does this mean a monthly vote by delegates on the work of each councillor? Or will a vote only be triggered if there is debate about the work done?</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2024-03-26T22:13:22.451Z">26 Mar 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Its optimistic gov, so unless a certain threshold is reached (let’s say 10% of hPAL) nothing happens, if threshold is reached, then a thread is creating justifying the issue</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/ea925da77f-323_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">alex_eth</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2024-03-29T16:00:00.631Z">29 Mar 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks <span class="mention" title="figue">@Figue</span> for this well written proposal,</p>
+<p>I agree with the vision that if we want to have an efficient DAO we don’t want to have votes on everything. Traditional organization have a hierarchy and some specific departments and that’s for a reason. We want to have the most knowledgeable people on the topic to make decisions. If everybody is voting on everything we could easily fall into the risk of the tyranny of the majority or in voter apathy.</p>
+<p>I really like the tripartite set-up proposed that allows for more efficiency while keeping checks and balances and trying not to give too much power to one group of people.</p>
+<p><strong>- Executive layer - Council:</strong>  If I understand it well we will now have this setup:<br>
+One Safe msig 4/7 for recurring txs where the councillors will have the full power.<br>
+A second Safe  with an oSnap module that will be used 3 or 5 times a year linked to the Paladin snapshot space for long term startegic direction.</p>
+<p>I would be happy to help on this if needed, I also must admit that I am biased as I am working at Kleros and we have a similar product to oSnap called Kleros SafeSnap but that is fully customizable. This could be use to make sure that any proposals and txs are compliant with <a href="../../../t/pip-2-paladin-constitution-draft-formerly-pcm-0/53/">Paladin Constitution</a> or protecting the DAO from Governance attacks. We have some specific ressources like Dev and Policy Writer that we could leverage if the DAO wants to explore this.</p>
+<p><strong>-Legislative layer - hpal holders:</strong> I like the fact that this group is similar to the shareholders in a traditional company, they are voting strategic orientations and budgets 3 to 5 times a year. My understanding is if they don’t want to follow governance, they still can delegate their hpal power to Delegates right ?</p>
+<p><strong>- Judiciary layer - Delegates:</strong> Making the Council accountable by reading the monthly reports and asking questions is a good point. However, what are they concrete ways of action if they disagree with the behaviour of the Council ? You mentionned that if they manage to reach a specific threshold they could create a Forum thread that could lead to a Snapshot vote. However, I think we can go even further by implementing something like <a href="https://www.hatsprotocol.xyz/" rel="noopener nofollow ugc">Hats Protocol</a>. Each Councillor, could have a specific role that allow them to be a signer of the operational msig, however if the Delegate challenge the behavior of one specific councillor they could push a Snapshot vote that remove this role and defacto prevent him to be a msig signer anymore. This would allow to have true accountability and real on-chain governance power for Delegates.</p>
+<p>Eager to have your viewpoint on this and to explore this new governance setup</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2024-03-29T17:23:36.088Z">29 Mar 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="alex_eth" data-post="7" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/0ab31c66a9-323_2.png" class="avatar"> alex_eth:</div>
+<blockquote>
+<p>I would be happy to help on this if needed, I also must admit that I am biased as I am working at Kleros and we have a similar product to oSnap called Kleros SafeSnap but that is fully customizable. This could be use to make sure that any proposals and txs are compliant with <a href="../../../t/pip-2-paladin-constitution-draft-formerly-pcm-0/53/">Paladin Constitution</a> or protecting the DAO from Governance attacks. We have some specific ressources like Dev and Policy Writer that we could leverage if the DAO wants to explore this.</p>
+</blockquote>
+</aside>
+<p>I think we’ll just need to double check if both implementations technically work for us. Other than that, np to put it up for vote.</p>
+<aside class="quote no-group" data-username="alex_eth" data-post="7" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/0ab31c66a9-323_2.png" class="avatar"> alex_eth:</div>
+<blockquote>
+<p>they still can delegate their hpal power to Delegates right ?</p>
+</blockquote>
+</aside>
+<p>Yes but they won’t vote on these choices, delegates will. Delegates are basically paid super voters here.</p>
+<aside class="quote no-group" data-username="alex_eth" data-post="7" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/0ab31c66a9-323_2.png" class="avatar"> alex_eth:</div>
+<blockquote>
+<p>However, what are they concrete ways of action if they disagree with the behaviour of the Council ? You mentionned that if they manage to reach a specific threshold they could create a Forum thread that could lead to a Snapshot vote.</p>
+</blockquote>
+</aside>
+<p>We call these Inquisitions</p>
+<aside class="quote no-group" data-username="alex_eth" data-post="7" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/0ab31c66a9-323_2.png" class="avatar"> alex_eth:</div>
+<blockquote>
+<p>Each Councillor, could have a specific role that allow them to be a signer of the operational msig, however if the Delegate challenge the behavior of one specific councillor they could push a Snapshot vote that remove this role and defacto prevent him to be a msig signer anymore. This would allow to have true accountability and real on-chain governance power for Delegates.</p>
+</blockquote>
+</aside>
+<p>It’s kind of where we were going with Zodiac / Gnosis Guild and the concept of Specialized Delegates (there would be 3 of them rn).</p>
+<p>For the Treasury we’d likely put all the PAL in a smart contract with a Timelock, not a Safe. It was highlighted the DeFi strategies and harvests would be quite complex if we also put them in at Genesis, but this is the final goal.</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/ea925da77f-323_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">alex_eth</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2024-03-29T19:08:24.057Z">29 Mar 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for your answers !</p>
+<aside class="quote no-group" data-username="Figue" data-post="8" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I think we’ll just need to double check if both implementations technically work for us. Other than that, np to put it up for vote.</p>
+</blockquote>
+</aside>
+<p>Ok great would be happy to follow up on this if this proposal is sucessfully passed. Technically it souldn’t be an issue:  <a href="https://snapshot.org/#/shutterdao0x36.eth/proposal/0xeb96472b123874877828999c3113edd254b32d033acb88ce5fc63f28b5c69510" rel="noopener nofollow ugc">here</a> you can see on Shutter DAO  both choices were considered.</p>
+<aside class="quote no-group" data-username="Figue" data-post="8" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>It’s kind of where we were going with Zodiac / Gnosis Guild and the concept of Specialized Delegates (there would be 3 of them rn).</p>
+</blockquote>
+</aside>
+<p>Not sure to understand what is this notion of “specialized delegates” and why it would be limited to 3 ? Or you were meaning “Specialized Councillors”  right and it is the Liquidity managers / OpsCoordinator / Ambassador? In my view there shouldn’t be any specific cap on the number of Delegates.</p>
+<p>I really like the concept of having these “Inquisitions” and this tripartite model, this is getting popular among DAOs with mature governance frameworks and that’s a good thing to see Paladin following this path. Some examples:  <a href="https://mirror.xyz/mangrove%F0%9F%8C%B3.eth/-eGbYZ1lyuUDjg8cacNgTdP2X3xjduGxFCHdo66fM2w" class="inline-onebox" rel="noopener nofollow ugc">Rethinking Legitimacy in DAOs — MangroveDAO</a> or <a href="https://github.com/pokt-network/governance/blob/master/constitution/The%20Lean%20Governance%20Thesis.pdf" rel="noopener nofollow ugc">The Lean Governance Thesis - Pokt Network</a></p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/e886f3a5ce-44_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Salome</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2024-03-31T13:00:17.932Z">31 Mar 2024</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thank for this post <span class="mention" title="figue">@Figue</span>! I’m supportive of a significant overhaul of Paladin’s governance model to enhance agility, especially given the current market cycle where swift action is paramount. Traditional governance structures in most DAOs have proven to be inefficient, characterized by low voter participation and decision-making dominated by small groups, among other well-documented issues. As such, I strongly believe that minimizing governance wherever possible is an experiment that should be pursued. In fact, I hold the somewhat unconventional view that DAOs might eventually evolve towards governance-free models or even embrace Algorithmic Governance. Our team (HundredX) is currently delving into this topic and compiling our findings into a research paper.</p>
+<p>One crucial action I urge the council to take is the establishment of clear frameworks for “external” contributions from community members, should they occur. This would not only address the challenge of attracting specialized contributors, foster a more inclusive environment where diverse voices can contribute meaningfully, but also promote DAO partnerships. Prioritizing frameworks for BD and other value-adding activities, including proposal submissions and approvals, is imperative.</p>
+<p>On a related note, I’m a fan of Kleros and am curious to see the possibility of integrating its mechanisms into Paladins governance framework. If feasible, implementing an additional layer of compliance aligned with Paladin’s Constitution would safeguard the DAO against sybil attacks, offering an invaluable enhancement to the protocols security . I eagerly await further details on this potential integration <span class="mention" title="alex_eth">@alex_eth</span>.</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2024-04-03T14:33:15.776Z">03 Apr 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Hello, thanks for drafting this proposal !</p>
+<p>This topic include many points, some of which I agree &amp; other where I disagree here, so will share my feedback below:</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Paladin has now practiced decentralized governance for over two years, and executed ~90 proposals</p>
+</blockquote>
+</aside>
+<p>To date, the Paladin DAO voted on XX proposals:</p>
+<ul>
+<li>51 PGM over 58, including 2 replaced &amp; 5 canceled or denied.</li>
+<li>22 PIP over 27, including 5 pending vote</li>
+<li>2 PIR over 2</li>
+<li>1 PEP</li>
+</ul>
+<p>That’s a total of 76 proposals voted over 88 proposals, the full breakdown can be found here (<a href="https://docs.google.com/spreadsheets/d/1J6m_LDgqSvTsdssFZbHL-f01B1PHLroCIGK7msSYW3k/edit?usp=sharing" rel="noopener nofollow ugc">updated often</a>)</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>The current system has proved to be relatively successful at allocating resources and validating broad strategic plans. It is however, a large failure when topics become too granular or technical.</p>
+</blockquote>
+</aside>
+<p>While I agree that not all possible topics were included in the initial governance framework (which seems impossible), we always have the ability to include some to make it more complete, so I disagree when you say it has proved to be a large failure.</p>
+<p>As a reminder, the current governance framework can be recap as follow:</p>
+<ul>
+<li>PIR Category: Integration Request so anything related to whitelists, gauges approval for external projects, and any partnership / cross communication related topics</li>
+</ul>
+<p>Short voting period and low quorum as each category has specific parameters depending on level of importance for the protocol &amp; the DAO (3 days voting - 10% quorum for PIR)</p>
+<ul>
+<li>
+<p>PGM Category: Governance Management so basically anything related to treasury such as strategies, incentives, allocations, expenses etc (5 days voting - 15% quorum for PGM)</p>
+</li>
+<li>
+<p>PIP Category: Improvement Protocol: Concerns anything critical about the DAO/Protocol so signers decisions, gov framework update, sc migration, new product etc (7 days voting - 20% Quorum)</p>
+</li>
+<li>
+<p>PEP Category: Emergency Protocol: Enables to recap emergency actions taken by the committee &amp; discuss action plan (1 day voting - 5% quorum)</p>
+</li>
+</ul>
+<p>I believe it’s needed to have different levels based on importance and hope the framework is easy enough to apply, but note that a recap is available in the <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" rel="noopener nofollow ugc">2nd tab of this doc</a> posted on each proposal.</p>
+<p>I do agree that sub frameworks such as for grants &amp; service providers were never really defined, but it can just be proposed as a new PGM.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>The current governance process (writing a proposal, the discussions, and the 5-7 days of the vote) implies that Paladin simply cannot react quickly to opportunities without bypassing governance.</p>
+</blockquote>
+</aside>
+<p>It depends on which actions, as explained above some topics allow us to react quickly, but treasury topics should always be discussed imo, especially as opinions between stakeholders are often different in Paladin, which is not a bad thing.</p>
+<p>Yet it happened a few times that you bypassed the governance anyway, for example when switching from USDC to crvUSD for vlCVX delegation rewards (saw users wondering about it in discord), or when partnerships are announced under Paladin without being discussed first.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>This is a problem regarding treasury management (ie: we’re potentially losing a window to painlessly unwind our loan with Mimo) and other ephemeral opportunities.</p>
+</blockquote>
+</aside>
+<p>If I’m not mistaken the loan has been unwinded before this proposal was written, so I guess you forgot to update this before posting ?</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>At current rate we have close to 2 proposals per week, which is way too high for anyone that isn’t full time on Paladin governance.</p>
+</blockquote>
+</aside>
+<p>8 proposals were voted over Q3, which makes an average of 2 proposals every two weeks which is twice less than what you said.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Additionally, the current structure is not optimized for efficiency:</p>
+<ul>
+<li>
+<p>It is increasingly hard to operate in acceptable windows in terms of gas costs;</p>
+</li>
+<li>
+<p>With an average of a proposal every 7 days, voters simply give up;</p>
+</li>
+<li>
+<p>There is no framework for most contributor work;</p>
+</li>
+<li>
+<p>We mostly fail to attract specialized contributors when they are needed;</p>
+</li>
+<li>
+<p>There are no transparency frameworks, which results in contributors struggling to communicate their actions properly and creates a growing frustration among active community members, who rightfully feel sidelined;</p>
+</li>
+</ul>
+</blockquote>
+</aside>
+<ul>
+<li>
+<p>Not sure how your proposal enables timing of low gas costs ?</p>
+</li>
+<li>
+<p>1 proposal every 14 days based on Q1 2024*</p>
+</li>
+<li>
+<p>We do need a grant framework but this isn’t a reason to change everything</p>
+</li>
+<li>
+<p>Not sure how I should take this, but imo the reason for failing to attract other skilled contributors is the lack of recognition &amp; compensation for anything made in the DAO.</p>
+</li>
+<li>
+<p>Wdym by transparency framework ?</p>
+</li>
+</ul>
+<p>If you mean something like Coordinate enabling contributors to self report their actions, there were a few attempts of setting this up but simply not enough interest from the community.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>In multiple instances, I’ve had numerous community members confide to me privately they felt out of their depth and would rather not participate. I think it’s time for a change.</p>
+</blockquote>
+</aside>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>We lack systems to truly empower skilled and motivated newcomers to stick with Paladin and share their brilliance.</p>
+</blockquote>
+</aside>
+<ul>
+<li>On that note it’s very surprising as people could have expressed it on the forum, but something that could be worked on would be an onboarding process to get more people involved, what do you think ?</li>
+</ul>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>The goal is to empower all four, improving the efficiency of our organization without reducing accountability.</p>
+</blockquote>
+</aside>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>This means that instead of the upcoming signer rotation, we would hold a whole new election for Council Members elected for a 6-month term (max of 3 consecutive terms).</p>
+</blockquote>
+</aside>
+<p>The signers framework was approved recently, so I am struggling to understand the rationale behind this. We know finding available &amp; knowledgeable signers is hard and agreed that all good ones should remain if they accept, so this should not be changed imo.</p>
+<p>Moreover, this is not the first time that the core team is posting another proposal on a topic already discussed/voted on but proposed by someone else to simply change everything (Happened in the past with a PGM which was just ignored &amp; replaced by PGM-31 written by the core team) and concerned that councils will only increase this.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>In such a structure, the hPAL holders are akin to a legislative body that directs the entire organization by electing representatives each cycle and greenlight roadmaps from the several service providers they fund. This would significantly reduce the number of votes the holders are expected to intervene in (3-5 per year) and highly raise the quality of such votes.</p>
+</blockquote>
+</aside>
+<p>The above points lead me to think that approving this proposal will lead to centralizing decisions made by a small group of people rather than improving decentralization.</p>
+<p>I’m strongly against this drastic reduction, but I do agree that councils could have defined scope where they can act freely, in which case it needs to be detailed in this proposal. .</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Like the <a href="https://governance.synthetix.io/councils" rel="noopener nofollow ugc">Synthetix Spartan Council</a>, Councillors publicly vote on daily issues and are held accountable for these decisions. This is facilitated by their obligation to write a monthly transparency report (<a href="https://docs.google.com/document/d/1GGvYW6ryUsj9bpepQu19Kba6I7fjDdPI6quRdiuCdk8/edit?usp=sharing" rel="noopener nofollow ugc">template of such report here </a>), subject to validation of Delegates and individual stakeholders.</p>
+</blockquote>
+</aside>
+<p>What do you mean by “are held accountable” ?</p>
+<p>Writing a monthly report doesn’t change the fact that they will be responsible in case they take a bad decision, which might already be too late to react. The responsibility of taking such decisions shouldn’t be on a few people only, especially if no concrete action can be taken in case of an issue.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>In such a system, delegates are effectively expected to become a counter-power akin to the judiciary branch in a traditional democracy. Unlike normal stakeholders, delegates are paid and expected to make the Council accountable for its action, by grilling councillors and their monthly reports, and, if deemed unfit, launching Inquiries through optimistic invalidation of their monthly reports.</p>
+</blockquote>
+</aside>
+<p>Also struggling to understand how this would improve efficiency considering it requires more work for the delegates (need to go through everything that happened over the month, might require to verify stuff on chain without always the good context etc), and most importantly it might just be too late to react.</p>
+<p>It also increases the task of signers / committee members which now have to write very detailed reports in addition to managing daily ops, which in the end doesn’t change much since the majority of ppl commenting on the forum are the delegates (&amp; the core team).</p>
+<p>Finally, it increases the friction for people to participate in governance by integrating solutions like oSNAP which, from my understanding, is great from a decentralized pov but requires technical skills to implement a payload &amp; funds available to bond, in addition to required voting power, to post a proposal.</p>
+<p>I believe implementing a solution like oSNAP would require a detailed explanation of its functionment &amp; changes it will make in the proposal creation process, as it will create a barrier at governance entry.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>For this reason, it will not be possible to accumulate a councillor seat and a paid delegate position.</p>
+</blockquote>
+</aside>
+<p>I disagree here as this goes against improving efficiency since it prevents 3 of the most active community members from continuing their contributions since we all are both delegates &amp; signers. (One of them actually announced to leave Paladin right after this proposal was posted btw).</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Similarly, we need to build frameworks to avoid having service providers create their own framework of payment. Proposal creation, if valuable, should be rewarded, same for ops, BD or development.</p>
+</blockquote>
+</aside>
+<p>Agree on this part, we need a clear compensation framework for contributors.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Additionally we will have to Revamp the rewards for seating Councillors. A sitting councillor will earn 1000$ in PAL (and hopefully in stables instead starting in a few months), while a specialized council will earn 1500$ in PAL. Delegate pay will remain as it was decided in PGM 46.</p>
+</blockquote>
+</aside>
+<p>Fully agree on increasing signers compensation, this should have been done a long time ago imo.</p>
+<p>However it doesn’t make sense to ask delegates for more work but for the same compensation, in addition to preventing them from being part of the committees, limiting their contributions.</p>
+<p>TL;DR:</p>
+<p>I support:</p>
+<ul>
+<li>To improve gov framrwork by creating a compensation framework,</li>
+<li>To create an onboarding process for newcomers,</li>
+<li>To consider oSNAP/SafeSnap implementation if a detailed explanation is shared and if not too complex for the majority,</li>
+<li>To define clear scope &amp; budget for each council proposed, enabling to reduce yearly vote amount when possible</li>
+<li>To increase signers compensation</li>
+<li>To have “lead positions” in the council (specialized) and simple signers</li>
+</ul>
+<p>I don’t support:</p>
+<ul>
+<li>To completely change the governance framework</li>
+<li>To drastically reduce voting opportunities</li>
+<li>To create a entry barrier for people that want to make proposals</li>
+<li>To prevent delegates from contributing to the councils</li>
+<li>To request more work from delegates but for same compensation</li>
+<li>To bypass the rotation framework approved to do a fresh election</li>
+</ul>
+<p>Not a fan of reducing multisig thresholds to 4/7 as I believe it works well with the current setup when we have active signers, but no strong opinion about it.</p>
+<p>I would have voted “Rework Proposal” but the option isn’t available so I’ll vote against it if this proposal is submitted in its current form.</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2024-04-06T14:55:21.253Z">06 Apr 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Moved the topic to a research discussion, and will summarize into a proposal at it looks like the private feedback we got as well as current details are insufficient in order to push a vote.</p>
+<aside class="quote no-group" data-username="Salome" data-post="10" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/97ab5c6c00-44_2.png" class="avatar"> Salome:</div>
+<blockquote>
+<p>Prioritizing frameworks for BD and other value-adding activities, including proposal submissions and approvals, is imperative.</p>
+</blockquote>
+</aside>
+<p>This is lacking in the current setup. In general the hard part about these is they are easily gameable.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>the framework is easy enough to apply</p>
+</blockquote>
+</aside>
+<p>It is not, that is the whole problem, added to the lack of contribution framework, this makes particapating at Paladin close to impossible for newcomers.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>It depends on which actions, as explained above some topics allow us to react quickly, but treasury topics should always be discussed imo, especially as opinions between stakeholders are often different in Paladin, which is not a bad thing.</p>
+</blockquote>
+</aside>
+<p>Most people discussing it are riddled with conflicts of interests or not skilled enough to participate, treasury mangement should not be a beauty contest,</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Yet it happened a few times that you bypassed the governance anyway, for example when switching from USDC to crvUSD for vlCVX delegation rewards</p>
+</blockquote>
+</aside>
+<p>Third time I remind you that delegation is not a Paladin product, it is strictly operated by our company. Curious to see what partnerships you are refering to…</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Not sure how your proposal enables timing of low gas costs ?</li>
+</ul>
+</blockquote>
+</aside>
+<p>Giving swap or vote privileges with Gnosis Guild to one/ two / three councilors would enable them to push the transactions in a much more targeted fashion</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Not sure how I should take this, but imo the reason for failing to attract other skilled contributors is the lack of recognition &amp; compensation for anything made in the DAO.</li>
+</ul>
+</blockquote>
+</aside>
+<p>I’m not sure how saying 2 or 3 skilled contributor is insufficient is an insult to you…</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Wdym by transparency framework ?</li>
+</ul>
+</blockquote>
+</aside>
+<p><a href="https://docs.google.com/document/d/1GGvYW6ryUsj9bpepQu19Kba6I7fjDdPI6quRdiuCdk8/edit?usp=sharing" class="inline-onebox">Transparency Template - Google Docs</a> as posted in the proposal, nothing to do with Coordinape</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Moreover, this is not the first time that the core team is posting another proposal on a topic already discussed/voted on but proposed by someone else to simply change everything</p>
+</blockquote>
+</aside>
+<p>We wrote the signing restructuring and realised it didn’t fix the problems highlighted, how is that abusive? We’re trying to empower signers into something more because the current setup is clearly insufficient.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>I’m strongly against this drastic reduction, but I do agree that councils could have defined scope where they can act freely, in which case it needs to be detailed in this proposal. .</p>
+</blockquote>
+</aside>
+<p>Working on a more accurate draft, but the whole idea is that councilors manage less assets than current signers but with much more immediate authority. In exchange they get paid more for carrying more liability. This means they have less damaging power but more effective means, while being removable by DAO. Accountability here is meant by the fact that a councillor can lose his sit if he does not do his job well, he can also face legal consequences for his shortcomings if it comes to this.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>The responsibility of taking such decisions shouldn’t be on a few people only, especially if no concrete action can be taken in case of an issue</p>
+</blockquote>
+</aside>
+<p>It very much should as otherwise no one really takes the responsibility, this has happened on every single wrong decision taken here.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Also struggling to understand how this would improve efficiency considering it requires more work for the delegates</p>
+</blockquote>
+</aside>
+<p>It is not more work since you don’t have to read as many proposals. You keep saying such system will be to late in reacting to mistakes but I would love examples as the council would not have the authority to do large actions without direct and explicit DAO validation.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>It also increases the task of signers / committee members which now have to write very detailed reports in addition to managing daily ops</p>
+</blockquote>
+</aside>
+<p>It’s not like we do more than 30 tx a month, and not all signers have to justify the one, just its creator. We’re talking about swapping fees and voting in gauges.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Finally, it increases the friction for people to participate in governance by integrating solutions like oSNAP which, from my understanding, is great from a decentralized pov but requires technical skills to implement a payload &amp; funds available to bond, in addition to required voting power, to post a proposal.</p>
+</blockquote>
+</aside>
+<p>We are open to any other solution but I will personally push with all my might to make at least partial decentralisation to happen in the next 3 months, Regulatory environment is tightening and we need to accelerate in effective decentralisation and automation.</p>
+<p>[quote=“Dydymoon, post:11, topic:548”]<br>
+I believe implementing a solution like oSNAP would require a detailed explanation of its functionment &amp; changes it will make in the proposal creation process, as it will create a barrier at governance entry.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>I disagree here as this goes against improving efficiency since it prevents 3 of the most active community members from continuing their contributions since we all are both delegates &amp; signers. (One of them actually announced to leave Paladin right after this proposal was posted btw).</p>
+</blockquote>
+</aside>
+<p>Nom they can do both, just not be paid for both. If you can’t admit that mandate accumulation is nefarious for an organisation, then I’m not sure what will convince you, it should be pretty obvious.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Fully agree on increasing signers compensation</p>
+</blockquote>
+</aside>
+<p>This is not for signers, it’s for councillors, we pay more because we expect more.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="11" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Not a fan of reducing multisig thresholds to 4/7</p>
+</blockquote>
+</aside>
+<p>Much less assets will be in this multi sig.</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/a7cfa1fb05-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">bobbay</span><span class="realname">bobby</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2024-04-08T10:51:16.886Z">08 Apr 2024</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey, Bobbay from UMA here. Glad to see this come to fruition. I already provided my feedback before it was posted on the forums. I want to leave a comment on oSnap since I’ve seen a couple of questions pop up and also highlight our features that have made it the leading optimistic governance tool used by DAOs like Arbitrum, Gitcoin and others.</p>
+<blockquote>
+<p>Finally, it increases the friction for people to participate in governance by integrating solutions like oSNAP which, from my understanding, is great from a decentralized pov but requires technical skills to implement a payload &amp; funds available to bond, in addition to required voting power, to post a proposal.</p>
+</blockquote>
+<ul>
+<li><strong>Technical skills to implement a payload</strong>
+<ul>
+<li>The transaction builder has pre-built templates such as sending funds and transferring collectibles which do not require any technical skills</li>
+<li>A more complex TX will require creating a custom payload. More importantly, this payload will eventually have to be created, whether by the SAFE signers (in the current process) or by someone else who proposes the proposal (using oSnap). The SAFE signers can also do this to assist the proposer, if needed.</li>
+</ul>
+</li>
+<li><strong>Funds available to bond</strong>
+<ul>
+<li>UMA has bots that validate valid oSnap-enabled Snapshot proposals and propose them to the optimistic oracle covering the gas cost and proposer bond. This is unique to oSnap.</li>
+<li>The bot has no special permissions so anyone can dispute the proposal, if necessary. After the optimistic oracle has validated the oSnap proposal, we also cover the transaction execution.</li>
+<li>This service makes governance decisions that go through oSnap automated and free for the DAO.</li>
+</ul>
+</li>
+<li><strong>Voting power to post a proposal</strong>
+<ul>
+<li>This has to do with snapshot settings and less with oSnap.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Monitoring and Security:</strong></p>
+<p>We have heard from many DAOs that constantly monitoring governance modules to catch malicious or bad proposals is difficult. Therefore, we have focused resources on combining an automated and manual verification process for each Snapshot proposal to alleviate the burden from integrating DAOs:</p>
+<ul>
+<li>Automated verification consists of a monitoring bot developed and run by UMA and third parties. This bot monitors for invalid proposals and automatically disputes them. Correct disputers are financially rewarded from the proposer’s bond, so there are also third-party verifiers that run bot instances.<a href="https://docs.uma.xyz/developers/osnap/monitoring-bot-setup" rel="noopener nofollow ugc"> Here</a> is detailed documentation that makes the bot setup process straightforward.</li>
+<li>For manual verification, UMA sponsors a verification program that pays UMA community members to verify all optimistic oracle assertions. When any transactions are proposed through oSnap, a Discord ticket is created and a trained verifier from the UMA community completes a multi-step verification process that focuses on areas such as the transaction payload matching the intent of the proposal, ensuring transactions do not include interactions with malicious contracts, etc.</li>
+</ul>
+<p><strong>Continuous development and improvement:</strong></p>
+<p>UMA is focused on adding new features and improvements to oSnap. We recently launched a Safe app that improves the deployment UX, made improvements to the transaction builder, and <strong>Tenderly simulations</strong> to simulate transactions before included in a proposal and make it easy for voters to simulate before voting. Some of these features, such as Tenderly simulations, are not available to Reality users.</p>
+<h3><a name="p-1911-osnap-workflow-1" class="anchor" href="#p-1911-osnap-workflow-1"></a>oSnap Workflow</h3>
+<p>oSnap is a module that is added to a Safe with rules on how to evaluate a Snapshot proposal. oSnap Safe app lets you add oSnap to your Snapshot space and Safe in a few minutes with no developer time required. A video demonstration of the oSnap Safe App can be viewed <a href="https://docs.uma.xyz/developers/osnap/osnap-quick-start" rel="noopener nofollow ugc">here</a>.</p>
+<p>Once enabled, Snapshot proposals related to the distribution of funds from the Paladin Safe can include transaction data with the proposal (details below). After a successful Snapshot vote, the transaction is proposed in Safe (put onchain) and verified by UMA’s optimistic oracle before being executed by the Safe.</p>
+<p>The updated Snapshot flow for proposals would be:</p>
+<ul>
+<li>An oSnap enabled Snapshot proposal is created. This process is the same as a normal Snapshot proposal with the addition of transaction data that will be verified and executed if the proposal passes. The Snapshot transaction builder is specifically designed to make it easy to create and verify transaction data for token transfers.</li>
+<li>hPal holders vote on the proposal like any other Paladin Snapshot proposal</li>
+<li>If hPal holders approve the proposal by vote, any address can post a bond (2 WETH) for a challenge period (1 to 3 days) and propose to execute the transactions onchain. UMA has implemented a bot that validates proposals (vote passed, meets min voting period/quorum) and posts the bond for DAOs along with covering gas costs for execution (there are no fees to use oSnap).</li>
+<li>If no dispute arises about the proposal’s accuracy during the challenge period, the transactions can then be executed.</li>
+<li>In case of a dispute, the proposal is not executed. UMA token holders vote to resolve the dispute, with the correct party rewarded from the opposing party’s bond. This bonding and dispute mechanism punishes incorrect proposers and disputers and incentivizes honest disputes. Any proposal that was incorrectly disputed can be re-proposed to the oracle for execution without requiring revoting. It is important to note, the dispute resolution decided by UMA token holder votes are not deciding if the transactions can be executed or not, only the bond allocation between the proposer and dispute.</li>
+</ul>
+<p>If anyone has any further questions on oSnap, feel free to @ me here</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2024-04-23T14:53:49.869Z">23 Apr 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Hello <span class="mention" title="bobbay">@bobbay</span> , thanks a lot for the detailed feedback !</p>
+<p>There are a few points I discovered in your answer &amp; other I might have misunderstood so got a few more questions:</p>
+<aside class="quote no-group" data-username="bobbay" data-post="13" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/eb837af5cd-48.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p><strong>Technical skills to implement a payload</strong></p>
+<ul>
+<li>
+<p>The transaction builder has pre-built templates such as sending funds and transferring collectibles which do not require any technical skills</p>
+</li>
+<li>
+<p>A more complex TX will require creating a custom payload. More importantly, this payload will eventually have to be created, whether by the SAFE signers (in the current process) or by someone else who proposes the proposal (using oSnap)</p>
+</li>
+</ul>
+</blockquote>
+</aside>
+<p>Yes that’s what I had in mind, the issue is that in practice it’s quite rare to have a proposal executed for simple actions like transfers of tokens or collectibles. Moreover with the creation of councils, these will probably be included in their scope so not requiring a proposal.</p>
+<p>There are some for sure (even though we have some payments approved but delayed in time), but most of the proposals include more complex transactions such as providing/removing liquidity, bridging, assets swapping etc, which are also time sensitive.</p>
+<aside class="quote no-group" data-username="bobbay" data-post="13" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/eb837af5cd-48.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>The SAFE signers can also do this to assist the proposer, if needed.</p>
+</blockquote>
+</aside>
+<p>Good to know thanks wasn’t aware of this, it indeed reduce the entry barrier.</p>
+<aside class="quote no-group" data-username="bobbay" data-post="13" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/eb837af5cd-48.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p><strong>Funds available to bond</strong></p>
+<ul>
+<li>
+<p>UMA has bots that validate valid oSnap-enabled Snapshot proposals and propose them to the optimistic oracle covering the gas cost and proposer bond. This is unique to oSnap.</p>
+</li>
+<li>
+<p>The bot has no special permissions so anyone can dispute the proposal, if necessary. After the optimistic oracle has validated the oSnap proposal, we also cover the transaction execution.</p>
+</li>
+<li>
+<p>This service makes governance decisions that go through oSnap automated and free for the DAO.</p>
+</li>
+</ul>
+</blockquote>
+</aside>
+<p>Not sure I understand this part. Sounds like the UMA bots are covering the entire cost, which makes sense for the gas cost since it’s executing the transaction, but how is it covering the proposer bond as it’s needed to push an oSNAP enabled proposal, which are the only ones tracked by the bot ? Do you mean it’s refunded to the proposer ?</p>
+<p>Also, if bots are monitoring everything, is it common in practice that individual disputers (external to UMA communities) dispute proposals ?</p>
+<aside class="quote no-group" data-username="bobbay" data-post="13" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/eb837af5cd-48.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p><strong>Voting power to post a proposal</strong></p>
+<ul>
+<li>This has to do with snapshot settings and less with oSnap.</li>
+</ul>
+</blockquote>
+</aside>
+<p>Of course, I meant that implementing oSNAP or another tool would add additional restrictions on top of the current one being an amount of hPAL held or delegated.</p>
+<aside class="quote no-group" data-username="bobbay" data-post="13" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/eb837af5cd-48.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>Automated verification consists of a monitoring bot developed and run by UMA and third parties. This bot monitors for invalid proposals and automatically disputes them. Correct disputers are financially rewarded from the proposer’s bond, so there are also third-party verifiers that run bot instances.</p>
+</blockquote>
+</aside>
+<p>Just to make sure I got this right, it means that if bots runned by UMA are disputing first, they will earn proposer the proposer bonds if they are correct right ?</p>
+<aside class="quote no-group" data-username="bobbay" data-post="13" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/eb837af5cd-48.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>For manual verification, UMA sponsors a verification program that pays UMA community members to verify all optimistic oracle assertions. When any transactions are proposed through oSnap, a Discord ticket is created and a trained verifier from the UMA community completes a multi-step verification process that focuses on areas such as the transaction payload matching the intent of the proposal, ensuring transactions do not include interactions with malicious contracts, etc</p>
+</blockquote>
+</aside>
+<p>Good to know thanks ! Does it happen before/after/at the same time as automated verification, or is it either one verification method or the other ?</p>
+<aside class="quote no-group" data-username="bobbay" data-post="13" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/eb837af5cd-48.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>Some of these features, such as Tenderly simulations, are not available to Reality users.</p>
+</blockquote>
+</aside>
+<p>Wdym by Reality users ?</p>
+<aside class="quote no-group" data-username="bobbay" data-post="13" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/eb837af5cd-48.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>If hPal holders approve the proposal by vote, any address can post a bond (2 WETH) for a challenge period (1 to 3 days) and propose to execute the transactions onchain. UMA has implemented a bot that validates proposals (vote passed, meets min voting period/quorum) and posts the bond for DAOs along with covering gas costs for execution (there are no fees to use oSnap).</p>
+</blockquote>
+</aside>
+<p>A few questions here:</p>
+<ul>
+<li>Is there a reason for the 2 WETH bond ? Assuming it’s the same amount as the proposer bond, seems a massive amount that not everyone might have or want to risk for a proposal</li>
+<li>How is defined the duration of the challenge period if variable ? Assuming if the max is 3 days, then anyone can dispute in the following 72h after the proposal was accepted, but how can it be 1 day ? Does the challenge period end when one or several disputes happen and if at least 24h passed since approval ?</li>
+<li>Does UMA have a solution to handle dynamic quorums ?</li>
+</ul>
+<p>Asking because Paladin governance framework has several proposal categories with specific parameters depending on importance level, however since Snapshot doesn’t handle dynamic quorums, the only solutions are either to update settings manually before each proposal, or calculate the right quorum when each vote starts &amp; post it on the forum (which is what I’m doing atm, but hard to track it with oSNAP as the quorum on snapshot is always wrong). Voting duration are also different but this is easier to track</p>
+<p>Also, worth mentioning that if the challenge max duration is 3 days, it has to be taken into account when submitting proposals, which already have a discussion &amp; voting period before execution.</p>
+<p>However, it’s really interesting. There seems to be several improvements on oSNAP since last time I checked, I will play around with it on a test space &amp; might come back with more questions.</p></div>
+</li><li class="post" id="post-15">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-15">#15</a>
+      <time datetime="2024-04-23T15:31:07.086Z">23 Apr 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="14" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/e09b4a0922-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Does UMA have a solution to handle dynamic quorums ?</li>
+</ul>
+</blockquote>
+</aside>
+<p>Dynamic quorums are now on Snapshot: <a href="https://github.com/snapshot-labs/snapshot/blob/95a87b58805a508a7b6f1f3b6ef9b3483bc6c5d2/src/composables/useQuorum.ts#L52-L104" class="inline-onebox">snapshot/src/composables/useQuorum.ts at 95a87b58805a508a7b6f1f3b6ef9b3483bc6c5d2 · snapshot-labs/snapshot · GitHub</a><br>
+We are working on its implementation</p></div>
+</li><li class="post" id="post-16">
+  <div class="post-head">
+    <img class="av" src="../../../assets/a7cfa1fb05-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">bobbay</span><span class="realname">bobby</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-16">#16</a>
+      <time datetime="2024-04-25T07:38:22.408Z">25 Apr 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey <span class="mention" title="dydymoon">@Dydymoon</span>, thanks for the questions, I have answered them piece by piece below. Let me know if you have any further qs</p>
+<blockquote>
+<p><strong>Yes that’s what I had in mind, the issue is that in practice it’s quite rare to have a proposal executed for simple actions like transfers of tokens or collectibles. Moreover with the creation of councils, these will probably be included in their scope so not requiring a proposal.</strong></p>
+<p><strong>There are some for sure (even though we have some payments approved but delayed in time), but most of the proposals include more complex transactions such as providing/removing liquidity, bridging, assets swapping etc, which are also time sensitive.</strong></p>
+</blockquote>
+<p>For building complex transactions, the Snapshot transaction builder includes an option for contract interactions where you input the contract address and it imports the ABI and provides the required arguments. It also allows you to import transactions created in the Safe transaction builder and simulate transactions using Tenderly before the proposal is published. We have had several DAOs give us feedback that non-technical members of the team have had positive experiences creating and verifying complex transactions.</p>
+<p>In terms of time-sensitive transactions, waiting for the challenge period to be completed is a requirement for transactions that use oSnap. For this reason, several integrations have alternative execution methods (multisig signers) if transactions can not wait for a Snapshot vote and challenge period.</p>
+<blockquote>
+<p><strong>Not sure I understand this part. Sounds like the UMA bots are covering the entire cost, which makes sense for the gas cost since it’s executing the transaction, but how is it covering the proposer bond as it’s needed to push an oSNAP enabled proposal, which are the only ones tracked by the bot ? Do you mean it’s refunded to the proposer ?</strong></p>
+<p><strong>Also, if bots are monitoring everything, is it common in practice that individual disputers (external to UMA communities) dispute proposals ?</strong></p>
+</blockquote>
+<p>After the Snapshot voting period is completed, for transactions to be proposed it requires anyone to post a bond (2 WETH) for the length of the challenge period. Assuming the proposal is valid, the bond is held until after the challenge period when the transactions are executed the bond is returned to the proposer.</p>
+<p>Therefore, the bot does not have any special permissions. The bot is verifying the Snapshot proposal is valid and posting the bond for the transactions to be executed so that the team/community does not have to. For your questions on external disputes, oSnap proposals are proposed to the same oracle contract that other UMA integrations (Polymarket, Across, insurance integrations, etc) so there are many external validators and it is common to also have external disputes.</p>
+<blockquote>
+<p>Just to make sure I got this right, it means that if bots runned by UMA are disputing first, they will earn proposer the proposer bonds if they are correct right ?</p>
+</blockquote>
+<p>Yes, the first individual that disputes an invalid proposal will receive the proposer bond. That being said, challenge periods for oSnap are conservative (1-3 days) and the bot polls every 5 minutes so we do provide a window to encourage third-party disputes before the UMA bot disputes.</p>
+<blockquote>
+<p><strong>Good to know thanks ! Does it happen before/after/at the same time as automated verification, or is it either one verification method or the other ?</strong></p>
+</blockquote>
+<p>The verification process happens in two stages:</p>
+<ol>
+<li>When a Snapshot proposal is created verifiers ensure the transactions aren’t malicious, transactions meet the intent of the proposal, etc.</li>
+<li>Once the voting period is over and transactions are proposed, verifiers ensure the transactions proposed match what was approved by the Snapshot vote, the vote results meet the minimum quorum/voting period, the majority is in favor, etc.</li>
+</ol>
+<p>While there is overlap between the bot and manual verifiers, this is intentional to ensure accuracy.</p>
+<blockquote>
+<p><strong>Wdym by Reality users ?</strong></p>
+</blockquote>
+<p>DAOs that have enabled Reality.eth which is an alternative onchain execution method that utilizes the SafeSnap plugin in Snapshot.</p>
+<blockquote>
+<p><strong>Is there a reason for the 2 WETH bond ? Assuming it’s the same amount as the proposer bond, seems a massive amount that not everyone might have or want to risk for a proposal</strong></p>
+</blockquote>
+<p>While other UMA integrations use a smaller bond amount, we feel 2 WETH is an appropriate amount for oSnap to prevent malicious transactions proposed on DAO treasuries where some have over $100 million of assets in their Safe. This is also part of the reason UMA posts the 2 WETH bond on behalf of DAOs. We want DAOs to have the security of a higher bond value while also alleviating the burden of teams/communities required to risk funds when a governance decision is approved.</p>
+<blockquote>
+<p><strong>How is defined the duration of the challenge period if variable ? Assuming if the max is 3 days, then anyone can dispute in the following 72h after the proposal was accepted, but how can it be 1 day ? Does the challenge period end when one or several disputes happen and if at least 24h passed since approval ?</strong></p>
+</blockquote>
+<p>While we recommend using a value between 1 and 3 days, the challenge period is a configured value on the oSnap module contract that can be customized. The challenge period starts when the transactions are proposed.So the typical timeline is:</p>
+<ul>
+<li>Snapshot proposal created</li>
+<li>Snapshot voting period ends</li>
+<li>If the Snapshot proposal is valid, transactions are proposed which starts the challenge period</li>
+<li>During the challenge period, anyone can dispute an inaccurate or malicious proposal</li>
+<li>If nobody disputes during the challenge period, the transactions can be executed. If someone does dispute, the proposed transactions are deleted and the transactions can be proposed again. It is important to note that if someone disputes a valid proposal, the Snapshot proposal does not need to be voted on again and you do not have to wait for UMA voters to resolve the dispute before transactions can be proposed again. This is intentional to make it costly for attempts to delay transactions from being executed.</li>
+</ul>
+<blockquote>
+<p><strong>Does UMA have a solution to handle dynamic quorums ?</strong></p>
+</blockquote>
+<p>Thanks Figue for pointing out the dynamic quorums. Let me follow up on how this feature could be configured with oSnap.</p></div>
+</li><li class="post" id="post-17">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-17">#17</a>
+      <time datetime="2024-05-13T18:32:40.194Z">13 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Hello ser, thanks for the detailed feedback &amp; sorry for the late reply</p>
+<aside class="quote no-group" data-username="bobbay" data-post="16" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/ba27ad6c76-60.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>For building complex transactions, the Snapshot transaction builder includes an option for contract interactions where you input the contract address and it imports the ABI and provides the required arguments. It also allows you to import transactions created in the Safe transaction builder and simulate transactions using Tenderly before the proposal is published.</p>
+</blockquote>
+</aside>
+<p>Just checked on the goerli implementation that I have but can’t see where to import the ABI from the contract address, since you need to copy / past the ABI, maybe that’s just on testnet ? Didn’t checked on Safe tx builder yet</p>
+<p>Will try to migrate from old to new oSNAP Plugin to see if I can find what your described.</p>
+<p>Anyway it confirms my understanding that this implementation requires technical skills to create transactions outside of transfers. Also, as most of the DAO transactions are time sensitive, it doesn’t really fix issues in our case.</p>
+<aside class="quote no-group" data-username="bobbay" data-post="16" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/ba27ad6c76-60.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>After the Snapshot voting period is completed, for transactions to be proposed it requires anyone to post a bond (2 WETH) for the length of the challenge period. Assuming the proposal is valid, the bond is held until after the challenge period when the transactions are executed the bond is returned to the proposer.</p>
+<p>Therefore, the bot does not have any special permissions. The bot is verifying the Snapshot proposal is valid and posting the bond for the transactions to be executed so that the team/community does not have to</p>
+</blockquote>
+</aside>
+<p>Still not sure I understood this part, isn’t the proposer bond supposed to be deposited when creating the proposal ? Or maybe you meant the challenge bond if any, in which case makes sense that it happen after voting period</p>
+<p>Also if UMA is always depositing the WETH instead of the DAOs, there are no deposits/refunds by the proposer in practice right ?</p>
+<aside class="quote no-group" data-username="bobbay" data-post="16" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/ba27ad6c76-60.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>While there is overlap between the bot and manual verifiers, this is intentional to ensure accuracy.</p>
+</blockquote>
+</aside>
+<p>You said verifiers in both of your points, was the 1st one bots &amp; 2nd one manual ones ?</p>
+<aside class="quote no-group" data-username="bobbay" data-post="16" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/ba27ad6c76-60.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>While other UMA integrations use a smaller bond amount, we feel 2 WETH is an appropriate amount for oSnap to prevent malicious transactions proposed on DAO treasuries where some have over $100 million of assets in their Safe. This is also part of the reason UMA posts the 2 WETH bond on behalf of DAOs. We want DAOs to have the security of a higher bond value while also alleviating the burden of teams/communities required to risk funds when a governance decision is approved.</p>
+</blockquote>
+</aside>
+<p>Got it, make sense thanks ! However, since UMA bonds on behalf of the DAO, how do you ensure that you’re depositing bonds for correct transactions only ?</p>
+<p>Is the deposit on behalf of the DAO automatic or we need to ping new for each proposal to analyze the ABI implemented before adding 2 WETH ?</p>
+<aside class="quote no-group" data-username="bobbay" data-post="16" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/ba27ad6c76-60.png" class="avatar"> bobbay:</div>
+<blockquote>
+<p>While we recommend using a value between 1 and 3 days, the challenge period is a configured value on the oSnap module contract that can be customized.</p>
+</blockquote>
+</aside>
+<p>Ok ok, undersood.</p>
+<p>Thanks again for the detailed feedback, might come back with others questions when testing</p></div>
+</li><li class="post" id="post-18">
+  <div class="post-head">
+    <img class="av" src="../../../assets/a7cfa1fb05-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">bobbay</span><span class="realname">bobby</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-18">#18</a>
+      <time datetime="2024-05-15T12:46:41.762Z">15 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><blockquote>
+<p>Q: Just checked on the goerli implementation that I have but can’t see where to import the ABI from the contract address, since you need to copy / past the ABI, maybe that’s just on testnet ? Didn’t checked on Safe tx builder yet<br>
+Will try to migrate from old to new oSNAP Plugin to see if I can find what your described.<br>
+Anyway it confirms my understanding that this implementation requires technical skills to create transactions outside of transfers. Also, as most of the DAO transactions are time sensitive, it doesn’t really fix issues in our case.</p>
+</blockquote>
+<p>A: The ABI is automatically imported based on the network and oSnap module being used by the Snapshot space. Can you try again using a contract on the same network as the Safe/oSnap module and updating it to the oSnap plugin? We have had many non-transfer transactions that are created by members of DAOs that are not technical.</p>
+<blockquote>
+<p>Q: Still not sure I understood this part, isn’t the proposer bond supposed to be deposited when creating the proposal ? Or maybe you meant the challenge bond if any, in which case makes sense that it happen after voting period<br>
+Also if UMA is always depositing the WETH instead of the DAOs, there are no deposits/refunds by the proposer in practice right ?</p>
+</blockquote>
+<p>A: The proposer bond isn’t deposited until after the Snapshot voting period is completed and the results are final. If the Snapshot proposal meets the criteria of a valid proposal (majority in favor, greater than min voting period/quorum) the proposer proposes the transactions onchain by calling proposeTransactions on the oSnap module. At this point, the bond is posted which starts the challenge period.I am not sure what you mean by deposits/refunds. After the challenge period is completed and the transactions are executed, the bond is returned to the proposer. There are no costs associated with proposing valid transactions (outside of gas which UMA pays and does not require any refunds).</p>
+<blockquote>
+<p>Q: <strong>You said verifiers in both of your points, was the 1st one bots &amp; 2nd one manual ones ?</strong></p>
+</blockquote>
+<p>A: Both of the points are completed by human verifiers. This point is just acknowledging that some of the actions human verifiers are performing are also completed by the bot.</p>
+<blockquote>
+<p>Q: Got it, make sense thanks ! However, since UMA bonds on behalf of the DAO, how do you ensure that you’re depositing bonds for correct transactions only ?<br>
+Is the deposit on behalf of the DAO automatic or we need to ping new for each proposal to analyze the ABI implemented before adding 2 WETH ?</p>
+</blockquote>
+<p>A: Transactions are only proposed by the UMA bot if they meet strict parameters. The bot uses the unique IFPS identifier of the Snapshot proposal to check the transactions included in a Snapshot proposal match the transactions proposed, ensure the proposal is valid (majority in favor, meets min quorum/voting period), the transactions have not already been executed, etc. If transactions do not meet all the checks, they are disputed. Here is the bot code if you are interested in checking: <a href="https://github.com/UMAprotocol/protocol/blob/master/packages/monitor-v2/src/monitor-og/README.mdThe" rel="noopener nofollow ugc">https://github.com/UMAprotocol/protocol/blob/master/packages/monitor-v2/src/monitor-og/README.mdThe</a> posting of the bond after a Snapshot voting period is completed is automated and the wallet used by the bot is funded with &gt; 2 WETH so there is no action required by the DAO or community. The execution of the transactions after successfully going through the challenge period and disputing invalid transactions is also automated.</p></div>
+</li><li class="post" id="post-19">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-19">#19</a>
+      <time datetime="2024-05-19T18:19:40.985Z">19 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><span class="mention" title="dydymoon">@Dydymoon</span> we usually close topics when pushed to vote. Since it seems you have a lot more to say, feel free to re-post it here, on the research post.</p>
+<p>The goal of this proposal is to solve key issues with the DAO. We cannot afford to wait 10 days between each messages to push a hotfix, but it can always be overwritten with a new PIP, so nothing too permanent.</p></div>
+</li><li class="post" id="post-20">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-20">#20</a>
+      <time datetime="2024-05-20T08:19:08.169Z">20 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Wtf did you really deleted my message &amp; closed the topic so I can’t repost, despite the vote still being live ? This is going too far.</p>
+<aside class="quote no-group" data-username="Figue" data-post="19" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>we usually close topics when pushed to vote.</p>
+</blockquote>
+</aside>
+<p>No that’s not true. This was never discussed nor voted, you just took the arbitrary decision to delete &amp; close the topic to censor my post. That’s a clear example of power abuse tbh.</p>
+<p>Absolutely unacceptable to have an admin altering the governance forum at his own will.</p>
+<aside class="quote no-group" data-username="Figue" data-post="19" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Since it seems you have a lot more to say, feel free to re-post it here, on the research post.</p>
+</blockquote>
+</aside>
+<p>Spent my Sunday morning answering to you in detail to justify my rework vote, so repost it yourself since you saved it, I lost enough time on this.</p>
+<aside class="quote no-group" data-username="Figue" data-post="19" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>The goal of this proposal is to solve key issues with the DAO. We cannot afford to wait 10 days between each messages to push a hotfix, but it can always be overwritten with a new PIP, so nothing too permanent.</p>
+</blockquote>
+</aside>
+<p>Considering you voted ~5 min after my vote to make sure it passes anyway, I doubt you’d support any PIP going against your plans.</p>
+<p>Btw your proposal is also bypassing the governance framework because:</p>
+<ul>
+<li>Proposals shouldn’t be pushed to vote without at least trying to find a consensus</li>
+<li>Topics about funding (i.e budget for councilors) must be proposed on a PGM</li>
+</ul>
+<p>So please, at least try to pretend you’re care about governance/community feedback and:</p>
+<ul>
+<li>Repost my comment even if you don’t like it</li>
+<li>Let the community discuss on such important topics without censoring</li>
+<li>Once done, repost your snapshot following the governance framework</li>
+</ul>
+<p>Thank you.</p></div>
+</li><li class="post" id="post-21">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-21">#21</a>
+      <time datetime="2024-05-20T08:42:13.551Z">20 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="20" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Wtf did you really deleted my message &amp; closed the topic so I can’t repost, despite the vote still being live ? This is going too far.</p>
+</blockquote>
+</aside>
+<p>Once again, you are distorting the truth, we always stopped discussions on forums during a vote, this is a custom. If you feel we should add it into forum rules then sure, we can add them via a vote.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="20" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Spent my Sunday morning answering to you in detail to justify my rework vote, so repost it yourself since you saved it, I lost enough time on this.</p>
+</blockquote>
+</aside>
+<p>Glad to see you behave openly as you do privately.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="20" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Considering you voted ~5 min after my vote to make sure it passes anyway, I doubt you’d support any PIP going against your plans.</p>
+<p>Btw your proposal is also bypassing the governance framework because:</p>
+<ul>
+<li>Proposals shouldn’t be pushed to vote without at least trying to find a consensus</li>
+<li>Topics about funding (i.e budget for councilors) must be proposed on a PGM</li>
+</ul>
+<p>So please, at least try to pretend you’re care about governance/community feedback and:</p>
+<ul>
+<li>Repost my comment even if you don’t like it</li>
+<li>Let the community discuss on such important topics without censoring</li>
+<li>Once done, repost your snapshot following the governance framework</li>
+</ul>
+<p>Thank you.</p>
+</blockquote>
+</aside>
+<p>Delusional 101 bubble popping:</p>
+<ul>
+<li>We need to have new signers for efficient ops (smaller MS will help too)</li>
+<li>We need to accelerate on decentralisation (you have offered 0 solution on this front)</li>
+</ul>
+<p>Contrarily to your belief, there is consensus:<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/1b2112fe5a-21d6c9d6271c563d8ee348f63a1dfe67d8e32328.png" data-download-href="../../../assets/b7c7731d41-4PlWbYR5L4JbxNSRyM77uAEIIbK.png" title="image"><img src="../../../assets/78a16f0a34-21d6c9d6271c563d8ee348f63a1dfe67d8e32328_2_690x330.png" alt="image" data-base62-sha1="4PlWbYR5L4JbxNSRyM77uAEIIbK" width="690" height="330" srcset="../../../assets/78a16f0a34-21d6c9d6271c563d8ee348f63a1dfe67d8e32328_2_690x330.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/21d6c9d6271c563d8ee348f63a1dfe67d8e32328_2_1035x495.png 1.5x, ../../../assets/1b2112fe5a-21d6c9d6271c563d8ee348f63a1dfe67d8e32328.png 2x" data-dominant-color="17191A"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image</span><span class="informations">1186×568 51 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>And if you feel we should pass a PGM for councilor funding, then sure, we will also do it. All in good time.</p>
+<p>Few last words on the topic:</p>
+<ol>
+<li>I am not your dog, if you can;t copy paste the comment in the appropriate thread then it doesn;t deserve to be posted.</li>
+<li>You are not the community.</li>
+<li>We are fully respecting the framework you are just trying to find excuses to push back a proposal, this is basic organisation disruption.</li>
+</ol></div>
+</li><li class="post" id="post-22">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-22">#22</a>
+      <time datetime="2024-05-26T14:03:06.909Z">26 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="21" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Once again, you are distorting the truth, we always stopped discussions on forums during a vote, this is a custom</p>
+</blockquote>
+</aside>
+<p>Once again you’re accusing me of something you’re doing here.</p>
+<p>Moreover, this kind of impulsive answer is not only going against the code of conduct you mentioned above, but it’s also showing you don’t actually verify before posting something.</p>
+<p>Most of the forum posts topics are still open (as they should):</p>
+<p>PIPs:</p>
+<ul>
+<li>23 Voted - 20 Open - 3 Closed (Including 2 Controversial ones)</li>
+<li>4 Pending - 4 Open</li>
+<li>1 Denied or Canceled - 1 Open</li>
+<li>1 Bypassed - 1 Closed</li>
+</ul>
+<p>PGMs:</p>
+<ul>
+<li>52 Voted - 48 Open - 4 Closed (Including 2 Controversial ones)</li>
+<li>3 Pending - 3 Open</li>
+<li>3 Denied or Canceled - 2 Open / 1 Deleted</li>
+<li>1 Bypassed - 1 Closed</li>
+</ul>
+<p>PIRs:</p>
+<ul>
+<li>2 Voted - 1 Open - 1 Closed</li>
+<li>1 Pending - 1 Open</li>
+</ul>
+<p>PEPs:</p>
+<ul>
+<li>1 Voted - 1 Open</li>
+</ul>
+<p>That’s a weird definition of “always”. In fact you mainly closed the most controversial ones. Anyway thanks for demonstrating how unreliable your words can be sometimes.</p>
+<p>The full detail is available <a href="https://docs.google.com/spreadsheets/d/1J6m_LDgqSvTsdssFZbHL-f01B1PHLroCIGK7msSYW3k/edit?usp=sharing" rel="noopener nofollow ugc">here</a> for anyone interested in verifying, forum admins can abuse their power to censor but luckily they shouldn’t be able to alterate dates even if trying to close it all now.</p>
+<aside class="quote no-group" data-username="Figue" data-post="21" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>If you feel we should add it into forum rules then sure, we can add them via a vote.</p>
+</blockquote>
+</aside>
+<p>No I don’t think this should be added in the rules, I only request you to stop censoring &amp; altering the governance forum please.</p>
+<p>Community members should have the ability to access/comment previous proposals if needed, makes no sense to close it <strong>and even less to delete a comment going against your proposal during the vote.</strong></p>
+<aside class="quote no-group" data-username="Figue" data-post="21" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Glad to see you behave openly as you do privately.</p>
+</blockquote>
+</aside>
+<p>What ? Are you upset I didn’t answer your msg justifying the censor by “I had to moderate the forum, here’s your reply, post it back elsewhere unrelated if you want” ?</p>
+<p>Wondering what you expected me to say/react tbh</p>
+<aside class="quote no-group" data-username="Figue" data-post="21" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Contrarily to your belief, there is consensus:</p>
+</blockquote>
+</aside>
+<p>So let’s recap:</p>
+<ul>
+<li>
+<p>You posted a PIP about redesigning governance, which received feedback to be updated so you turned the initial PIP into a “research post”, this one. (the poll you took as a screenshot is the one from the research post, not PIP-23)</p>
+</li>
+<li>
+<p>You reposted another proposal (PIP-23), which received less participation on the poll, as well as other feedback to update the proposal.</p>
+</li>
+<li>
+<p>Among the 8 votes on the PIP-23 poll are team members (4/6 votes for) while other votes were 1 rework &amp; 1 abstain from two delegates. I don’t call this a consensus sorry.</p>
+</li>
+</ul>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/16f3c8abab-c9c7750b14c41118b5a45c353b70f1a1fd351206.png" data-download-href="../../../assets/87a45df0ae-sN1j0JakTxwCFKnK3uXVcJHAeGO.png" title="" rel="noopener nofollow ugc"><img src="../../../assets/603631364d-c9c7750b14c41118b5a45c353b70f1a1fd351206_2_396x213.png" alt="" data-base62-sha1="sN1j0JakTxwCFKnK3uXVcJHAeGO" width="396" height="213" role="presentation" srcset="../../../assets/603631364d-c9c7750b14c41118b5a45c353b70f1a1fd351206_2_396x213.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/c9c7750b14c41118b5a45c353b70f1a1fd351206_2_594x319.png 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/c9c7750b14c41118b5a45c353b70f1a1fd351206_2_792x426.png 2x" data-dominant-color="191919"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1030×554 30.7 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<ul>
+<li>
+<p>You answered aggressively to my first feedback asking more details, so I spent my morning to write an answer justifying my revote work</p>
+</li>
+<li>
+<p>You deleted my 2nd comment &amp; sent it in my dm (instead of directly reposting it elsewhere if you really wanted to), closed the post so I couldn’t repost &amp; voted 5 min after me to make sure it would be approved.</p>
+</li>
+<li>
+<p>Now you’re using the poll of another proposal to try justifying PIP-23 approval</p>
+</li>
+</ul>
+<p>&amp; you’re the one accusing me of distorting the truth, insane.</p>
+<p>The poll is quite reflective of the actual snapshot vote btw (67% of voters approving on poll are team members / 88% of the voting power approving PIP-23 are also team members)</p>
+<aside class="quote no-group" data-username="Figue" data-post="21" data-topic="548">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Few last words on the topic:</p>
+<ol>
+<li>
+<p>I am not your dog, if you can;t copy paste the comment in the appropriate thread then it doesn;t deserve to be posted.</p>
+</li>
+<li>
+<p>You are not the community.</p>
+</li>
+<li>
+<p>We are fully respecting the framework you are just trying to find excuses to push back a proposal, this is basic organisation disruption.</p>
+</li>
+</ol>
+</blockquote>
+</aside>
+<ol>
+<li>“I’m not your dog” is what you’d have got as an answer if I replied to your dm.</li>
+</ol>
+<ul>
+<li>
+<p>If you really didn’t wanted to censor me, you would have at least reposted it directly so that people/delegates who didn’t voted yet can see my feedback &amp; justification.</p>
+</li>
+<li>
+<p>It would have been faster for you to just copy/paste on the forum directly rather than copy &amp; go to discord to send it in dm, especially as I have less available time lately so chances that I miss it before the end of the vote were high &amp; you knew it.</p>
+</li>
+<li>
+<p>Finally I posted my reply in the appropriate thread as it was a feedback for the PIP-23, you just decided otherwise.</p>
+</li>
+</ul>
+<ol start="2">
+<li>
+<p>I’m one of the most active &amp; valuable contributors even if you don’t like it, but if you continue to behave like this, I’ll stop at some point indeed (which seems to be your goal)</p>
+</li>
+<li>
+<p>What you did on the last vote is extremely serious (details above) so I’m not trying to disrupt anything, just trying to do my delegate role correctly.</p>
+</li>
+</ol>
+<p>You have no excuses here &amp; should be ashamed of your actions.</p></div>
+</li><li class="post" id="post-23">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-23">#23</a>
+      <time datetime="2024-05-26T14:35:25.812Z">26 May 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>We’ve totally lost track with the actual discussion on governance redesign, which is the only thing that should matter in this thread. If you have a problem with other things, please open another thread.</p>
+<p>Elections are up here if anyone wants to apply: <a href="#" data-dead-link="1">https://gov.paladin.vote/t/pip-xx-councilor-election-s1-2024/</a></p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-51-mithras-labs-q2-24-budget-request/547/"><span class="pn-l">Previous</span>PGM-51: Mithras Labs Q2-24 Budget Request</a><a class="pn next" href="../../../t/pgm-52-treasury-management-12/552/"><span class="pn-l">Next</span>PGM-52 Treasury Management #12</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-65 Migrate Base liquidity to Sonic — Paladin Governance</title>
+<meta name="description" content="TL;DR Migrate PAL-wETH liquidity from Base pool on Aerodrome toward Sonic pool on Shadow Context The deployment of PAL token on Base and the creation of a pool on Aerodrome followe">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/paladin-governance-management-pgm/21/">Paladin Governance Management (PGM)</a>
+      <span class="code mono">PGM-65</span>
+    </div>
+    <h1>PGM-65 Migrate Base liquidity to Sonic</h1>
+    <p class="tmeta mono">
+      14 March 2025 &middot;
+      2 posts &middot;
+      67 views &middot;
+      2 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/168eaaaf5e-179_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Beguin1</span><span class="realname">Beguin</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2025-03-14T06:54:17.303Z">14 Mar 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><strong>TL;DR</strong><br>
+Migrate PAL-wETH liquidity from Base pool on Aerodrome toward Sonic pool on Shadow</p>
+<p><strong>Context</strong><br>
+The deployment of PAL token on Base and the creation of a pool on Aerodrome followed the launch of Quest on Base and aimed at facilitating low gas fee trading of PAL on-chain to bootstrap volume. There are currently 130 PAL holders on Base, the Aerodrome pool is biggest holder, the top wallet is 60,000 PAL, and total supply is 541,300 PAL</p>
+<p>The deployment of PAL token on Sonic followed the release of Rings, a new stable wrapper protocol built in collaboration with Veda. Thanks to the traction of Rings reaching over 100M$ TVL in a few weeks, the deployment of PAL token on Sonic did skyrocket the token trading volume to ATH, and the number of holders is currently 435 for about 3.3M PAL supply.</p>
+<p><strong>Rationale</strong><br>
+In comparison PAL on Sonic is 6.5x more used than on Base, moreover the current yield for PAL pools on Shadow reaches over 3000% APR while the APR on base is down to zero due to Aerodrome volume based restrictions.</p>
+<p>Moving PAL-wETH liquidity from Aerodrome to increase the depth of PAL-scUSD and PAL-S pools is extremely beneficial for the protocol owned liquidity strategy and to facilitate enhanced trading experience on shadow with larger liquidity range supporting buy side.</p>
+<p><strong>Actions</strong></p>
+<p>PAL Base contract: 0x224114c444e3c3d936532fe08351648700570909</p>
+<p>PAL Sonic contract: 0xE4A4353CD8F008f1a70f1a564535990479E8ceb7</p>
+<p>Aerodrome Pool PAL-wETH: 0x14Ca4c0da68d1693D47A0b613235B3916ADF408D</p>
+<p>Shadow Pool scUSD-PAL: 0xf5129AC94EA471CD044615442739117EbDf1c465</p>
+<p>Shadow Pool PAL-S: 0x1B69DD8FE85dCb26B9D6c9929d364D4035fB0b81</p>
+<p>Migrate liquidity from Aertodrome Pool and split it between Shadow Pools at the discretion of the council liquidity managers.</p>
+<div class="poll" data-poll-charttype="bar" data-poll-max="1" data-poll-min="1" data-poll-name="poll" data-poll-public="true" data-poll-results="always" data-poll-status="open" data-poll-type="multiple">
+<div class="poll-container">
+<ul>
+<li data-poll-option-id="f7775a819dc532838af9e41d066b44fa">Let’s do it</li>
+<li data-poll-option-id="42a895a5b4693df04a46d34a94d259ae">Don’t do it</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2025-03-19T21:35:41.704Z">19 Mar 2025</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><a href="https://snapshot.box/#/s:pgm.palvote.eth/proposal/0x714383481209b99c01f8d4f031097254282c7c692ab3f635a6cc6651524dc23a" class="onebox" target="_blank" rel="noopener">https://snapshot.box/#/s:pgm.palvote.eth/proposal/0x714383481209b99c01f8d4f031097254282c7c692ab3f635a6cc6651524dc23a</a></p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-64-extend-vespectra-lock/592/"><span class="pn-l">Previous</span>PGM-64: Extend veSPECTRA lock</a><a class="pn next" href="../../../t/reshaping-the-future-of-paladin/600/"><span class="pn-l">Next</span>Reshaping the future of Paladin</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

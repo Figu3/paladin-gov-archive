@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-0 : Liquidity Mining (Formerly PURe-1) — Paladin Governance</title>
+<meta name="description" content="TL DR : Should Paladin DAO distribute 1,000,000 PALs to depositors and borrowers during a 3 month long liquidity mining campaign to become an efficient vote lending protocol ? and ">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-approved/28/">PGM - Approved</a>
+      <span class="code mono">PGM-0</span>
+    </div>
+    <h1>PGM-0 : Liquidity Mining (Formerly PURe-1)</h1>
+    <p class="tmeta mono">
+      07 December 2021 &middot;
+      14 posts &middot;
+      1659 views &middot;
+      8 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2021-12-07T12:38:52.258Z">07 Dec 2021</time>
+      <span class="likes" title="6 likes">&hearts; 6</span>
+    </div>
+  </div>
+  <div class="cooked"><p><em>TL DR : Should Paladin DAO distribute 1,000,000 PALs to depositors and borrowers during a 3 month long liquidity mining campaign to become an efficient vote lending protocol ?<br>
+and Confirming Core team allocation</em></p>
+<h1><a name="p-166-pure-1-1" class="anchor" href="#p-166-pure-1-1"></a>PURe 1</h1>
+<p>Hello everyone,</p>
+<p>Paladin Lending, our first dApp has been live for 2 months. This has allowed us to battle test our architecture with the custody of over 10M$ of governance token under the contract’s care on average.</p>
+<p>While we’ve been hard at work on preparing Paladin for new token integrations, we believe it would be interesting to bootstrap our protocol for “large scale” use with the pre-existing pool beforehand. Without organic APY, the Paladin pools are irrelevant and do not present themselves as competitive. The goal of this proposal is to enable a fix to the bleeding TVL and to bootstrap the network effects of the protocol as well as confirm the team allocation.</p>
+<h2><a name="p-166-how-do-we-bootstrap-paladin-2" class="anchor" href="#p-166-how-do-we-bootstrap-paladin-2"></a>How do we bootstrap Paladin ?</h2>
+<p>This looks like a chicken and egg problem : Paladin needs TVL to attract large loans, but only large loans will attract more deposits. Fortunately, we can bootstrap this positive cycle by distributing PAL tokens. A little over 2% of the supply has been airdropped to voters. Which means the protocol is still not decentralized enough, especially as it hasn’t rewarded depositors as much yet.</p>
+<p>We propose to distribute 1,000,000 PAL tokens (2% total supply) to depositors and borrowers on Paladin Lending during a 3 month-long liquidity mining campaign.</p>
+<h2><a name="p-166-future-of-incentivization-3" class="anchor" href="#p-166-future-of-incentivization-3"></a>Future of incentivization</h2>
+<p>Paladin becomes valuable when it can offer to borrowers the opportunity to create proposals on the onboarded governance. Hence, we would like to offer yields that will continuously attract more deposits until at least the proposal threshold is reached. All data will be trackable through a custom dashboard available soon, as well as a community enabled Dune page (bounty in progress)</p>
+<h2><a name="p-166-goals-4" class="anchor" href="#p-166-goals-4"></a>Goals</h2>
+<p>Any proposal brought by the core team and needing financial intervention from the DAO will be accompanied by a set of KPI to measure its success and build from it for the next proposals. We highly advise all future proposers to do the same.</p>
+<p>We’ve run some simulations to optimize the distribution between the different pools and have a competitive APY (note that there are almost no 2%+ yield strategies for these governance tokens).</p>
+<p>The threshold goals are the following :</p>
+<ul>
+<li>Aave : 80,000 AAVE ($14,56M on 12/04)</li>
+<li>Uniswap : 2,500,000 UNI ($42.5M on 12/04)</li>
+<li>Compound : 100,000 COMP ($22.3M on 12/04)</li>
+<li>Idle : 130,000 IDLE ($353k on 12/04)</li>
+</ul>
+<h2><a name="p-166-how-would-it-be-structured-5" class="anchor" href="#p-166-how-would-it-be-structured-5"></a>How would it be structured ?</h2>
+<p>Distribution for deposits, with a campaign of 750,000 PALs over 3 months, is planned as follow :</p>
+<ul>
+<li>Uniswap : 3333,33 PAL/day</li>
+<li>Compound : 1333,33 PAL/day</li>
+<li>Aave : 833,33 PAL/day</li>
+<li>StkAAve : 2500 PAL/day</li>
+<li>Idle : 333,33 PAL/day</li>
+</ul>
+<p>As there is no market price for PAL tokens, we can only display the token per day distributed, but for reference, our Seed Round was done at 0.6$/PAL. This would value Paladin under 1,000,000$ at current distributed supply.</p>
+<p>It would also be possible for the DAO to vote on a token market value to display a market APY (should be presented as another proposal).</p>
+<p>The goal of Paladin is to offer useful loans during Governance Votes. With that idea, the reward system for the Borrow side is designed in the following way:<br>
+Each pool will have a ratio decided (govToken:PAL ratio), and all the Borrows will receive a reward in PAL based on the amount of fees used by the Loan and the decided ratio.<br>
+Ratios are planned as follow :</p>
+<ul>
+<li>Uniswap : 1 UNI : 0.75 PAL</li>
+<li>Compound : 1 COMP : 10 PAL</li>
+<li>Aave : 1 AAVE : 10 PAL</li>
+<li>StkAAve : 1 stkAAVE : 10 PAL</li>
+<li>Idle : 1 IDLE : 0.125 PAL</li>
+</ul>
+<p>A 1st amount of 250k $PAL will be set for the Borrow Rewards. Depending on the success of this campaign, a new decision will be made to either keep distributing rewards for Borrows, or the campaign will be stopped.</p>
+<h2><a name="p-166-other-advantages-6" class="anchor" href="#p-166-other-advantages-6"></a>Other advantages</h2>
+<p>By distributing more tokens via liquidity mining we also enable more users to enter the DAO and reward in a more significant fashion those who have been long term depositors.</p>
+<p>High yields will also act as a large-scale marketing campaign to give more visibility to Paladin.</p>
+<h2><a name="p-166-team-allocation-7" class="anchor" href="#p-166-team-allocation-7"></a>Team allocation</h2>
+<p>As some of you might have noticed on chain, the team currently has no allocation unlocked, or even vested. We proposed a 15% supply cap in the TGE blog post and would like to submit it to be allocated to the team and future team members with a 3 year linear vesting to align us with the protocol and contract the core team to build the Paladin product suite until November 2024.</p>
+<p>Let us know what you think and how this proposal can be upgraded.</p>
+<p>Cheers</p>
+<div class="poll" data-poll-charttype="bar" data-poll-name="poll" data-poll-results="always" data-poll-status="open" data-poll-type="regular">
+<div class="poll-container">
+<ul>
+<li data-poll-option-id="277962ea3b8227e06ed3eb378fbdba0d">Yes</li>
+<li data-poll-option-id="720aa6324194f0ccd395b3cd0ed76f0e">No</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/316ee19c5d-62_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">CosmicCollusion</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2021-12-07T18:34:19.041Z">07 Dec 2021</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I’ve voted no as I’d prefer to see separate issues have separate votes and not introduce the precedent of tacking on riders. For me, ideally, the liquidity mining incentives and team allocation should be two separate votes.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/59c2c9f822-32_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">william</span><span class="realname">William X</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2021-12-07T21:58:15.057Z">07 Dec 2021</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>In principle, yes, but since both LM and the team allocation are uncontroversial, packaging them should be fine.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/a8065072bc-34_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">jakelynch</span><span class="realname">Jake Lynch</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2021-12-07T23:52:39.010Z">07 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>As we’ve seen with plenty of other protocols, unlike common law, it’s impossible to enforce ‘precedent’. It’s better that early on we adopt robust governance frameworks. In other words - we shouldn’t make rules if we can’t enforce them. If you do strongly believe this, however, it should be posted in a separate proposal and I would consider it. I think there’s a strong argument for either side and I’d be interested in seeing it publicly debated.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/07e625ae37-29_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">TokenBrice</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2021-12-08T10:43:10.488Z">08 Dec 2021</time>
+      <span class="likes" title="7 likes">&hearts; 7</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hello Pallies</p>
+<p>Going to play a bit of the process-nerd card here, but I voted no to this signaling vote on the basis that indeed this should be two separate proposals. To clarify: I mostly agree with the two proposals presented in one here and would support both of them if they were to be split.</p>
+<p>It can seem peculiar since those proposals are not controversial, but I think it’s better to be picky on the process early on to have it run smoothly. Having two separate proposals will facilitate the community feedback and the follow-up of these proposals.</p>
+<p>Now for the LM proposal itself, it seems quite balanced to me. I think we have an opportunity here, considering that PAL is non-transferable yet. I know of only a few tokens that did LM before enabling their transfers, only RBN. I think it’s a credible approach to attempt to distribute PAL as widely as possible. We need to be extra-careful to tighten the program so it’s not gamed though.</p>
+<p>Regarding the team vesting, it seems realistic and reasonable in my book, as the proposed allocation is in the low range of %age usually seen for team allocation. Kudos to the team for putting the interest of the protocol first!</p>
+<p>If I may be picky one more time, we could consider a performance-based vesting/allocation model, where the team is paid in options that can be redeemed for PAL tokens based on the overall performance of the protocol. For instance, the team incentivization budget could be split into two parts: a first-half working as described in the proposal + a second part that is not time-bound but objective-bound. We could also modulate the amount based on performance instead of the time window.</p>
+<p>Kinda throwing ideas around here, since <img src="../../../assets/8b5a3fe821-point_up.png" title=":point_up:" class="emoji" alt=":point_up:"> is quite the effort to implement.</p>
+<p>Recap just in case:</p>
+<ul>
+<li>I’d support the two proposals if split: PURe1 - Liquidity Mining &amp; PURe2 - Team Allocation</li>
+<li>Overall I think the proposals are in line with the best long-term interest of the protocol</li>
+<li>I think the team allocation model could be further refined to go beyond simple vesting if that’s something the community deems relevant.</li>
+</ul></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2021-12-08T12:10:18.803Z">08 Dec 2021</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey everyone !</p>
+<p>We understand how merging both Proposals can ba seen as a bad process that could set a bad example for future Governance initiatives. It is our mistake.</p>
+<p>I propose we split that into 2 real Proposal, and do a vote on Snapshot for each Proposal. That will give us :</p>
+<ul>
+<li>PURe 1 - Liquidity Mining</li>
+<li>PGP 1 - Team Allocation</li>
+</ul>
+<p>(PGP stands for Paladin Governance Proposal. To understand the difference, refer to the doc : <a href="https://doc.paladin.vote/governance/voting" class="inline-onebox">Voting - Docs</a>)</p>
+<p>If we agree on the split, I’ll update the original post to reflect it.</p>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div>
+<div class="poll-container">
+<div class="poll-title">Split the Proposal</div>
+<ul>
+<li data-poll-option-id="277962ea3b8227e06ed3eb378fbdba0d">Yes</li>
+<li data-poll-option-id="720aa6324194f0ccd395b3cd0ed76f0e">No</li>
+</ul>
+</div>
+<div class="poll-info">
+<p>
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</p>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/a8065072bc-34_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">jakelynch</span><span class="realname">Jake Lynch</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2021-12-08T13:45:24.311Z">08 Dec 2021</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Voting yes on this, but as I mentioned above: I would encourage those who feel very strongly about this matter to propose it formally as a standard, rather than rely on the community to respect soft-policy like precedent, history and social contracts going forward. <span class="mention" title="tokenbrice">@TokenBrice</span> and <span class="mention" title="cosmiccollusion">@CosmicCollusion</span> thoughts?</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/07e625ae37-29_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">TokenBrice</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2021-12-08T14:41:36.430Z">08 Dec 2021</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p>100% in agreement with you there <span class="mention" title="jakelynch">@jakelynch</span> it’s alright for it to happen through a soft community consensus like today (and kudos to <span class="mention" title="kogaroshi">@Kogaroshi</span> for his reactiveness BTW) but in the long run it definitely needs to be formalized.</p>
+<p>We ran <a href="https://gov.paraswap.network/t/paraswap-improvement-proposal-framework/17/6" rel="noopener nofollow ugc">into the same exact situation with ParaSwap DAO</a> and we went with a formula that I think is quite agile:</p>
+<ol>
+<li>Core community members/scribes gather and establish a tentative minimal improvement proposal framework</li>
+<li>It’s “enforced” on the basis of good faith; to live test it with real proposals.</li>
+<li>Eventually; when the framework is mature enough the scribes can submit it as a proposal itself for the community’s review. Once voted the framework is voted in, proposals must abide by it to be considered valid and enforceable. Further adjustments to the framework are to be done the same way.</li>
+</ol></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2021-12-08T15:48:42.852Z">08 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Ok, so the plan seems to be the following :</p>
+<ol>
+<li>Keep going on PURe-1</li>
+<li>Post PGP-1 as a proposal dedicated to approve the team allocation</li>
+<li>Create a proposal framework for the future PGPs, PURes and PCMs<br>
+(more info here on the difference : <a href="https://doc.paladin.vote/governance/voting" class="inline-onebox">Voting - Docs</a>)</li>
+</ol>
+<p>NB1 : PURe-1 Needs to be pushed “quickly” to avoid TVL overbleed<br>
+NB2 : Does PGP-1 need a dedicated post or simply separating the vote is enough ? Seems to be a general agreement in our current allocation framework proposal</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/43d7d6730d-119_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Will</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2021-12-08T16:35:18.123Z">08 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I have also voted no on this proposal.</p>
+<p>I agree with <span class="mention" title="cosmiccollusion">@CosmicCollusion</span> and <span class="mention" title="tokenbrice">@TokenBrice</span> that these are two separate proposals and we need to be granular early.</p>
+<p>I like the direction of the liquidity mining campaign and obviously the team deserves a token allocation but there are details that we should discuss.</p>
+<p><strong>Liquidity Mining:</strong></p>
+<p>We have two separate goals with the liquidity mining section of this proposal: bootstrap TVL and more fairly distribute PAL tokens. Both should be thought about separately. Originally I felt that 2% over 3 months was too much and not in the best interest of the protocol in the long run. However, after rereading the proposal a few times I understand this is an experiment of sorts (an expensive one) but we can iteratively adjust strategies next time. I like that more weight is given to depositors. With that said this is not the best approach to more fairly distribute PAL tokens. We want to distribute PAL tokens but we also want to be strategic in the sense that we are rewarding and developing contributing DAO / community members who will stick around to build with us in the long term. As I’ve seen before - short term yield farmers will likely leave the community as soon as 3 months down the road when rewards stop. A governance mining campaign makes more sense to distribute tokens to the community and we should implement it sooner rather than later to continue rewarding and developing quality DAO / community members.</p>
+<p><strong>Team Allocation:</strong></p>
+<p>The team can more effectively leverage capital to benefit Paladin at this point than the DAO can. It will be a while before the DAO has proper systems in place to flexibly deploy capital to meet the needs of the protocol. The DAO will have around 67% of the supply which is plenty. As <span class="mention" title="tokenbrice">@TokenBrice</span> mentioned this team allocation is low. We should move percent of the supply from the DAO Treasury to the team allocation which can be used by the team for many things including continuing to attract and hire top tier talent to build Paladin which benefits all of us in the long term. We all want the best builders to continue joining Paladin and more tokens in the team treasury directly helps with that.</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/316ee19c5d-62_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">CosmicCollusion</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2021-12-08T17:16:44.849Z">08 Dec 2021</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>My thoughts are very similar to TokenBrice’s here as they laid them out re process. I have no major qualms with the individual issues and they seem very reasonable. Maybe the word precedence isn’t exactly fitting for this case…more like habit then. I can look into writing a proposal for formalizing each issue having separate votes, but I’m unsure if I’ll have enough spare time in the immediate future (before Christmas).</p>
+<p>The performance based options is also something I’d be interested in seeing fleshed out.</p>
+<p>On the note of farming non-transferable tokens. A more recent example might be Saddle, and their SDL token. Unfortunately the introduction of farming SDL there has done little to bolster their TVL. Without knowing exactly how much they’re earning, it may be hard to attract the capital to boost TVL. Seems to me you’d be appealing to a much more niche, principals based farmer than the usual mercenary capital. Having the seed round price displayed as a rough reference could help though, so I’d be in favor of having it displayed…though clearly asterisked.</p>
+<p>Longer-term, once there’s an established price for PAL, I would be <em>very</em> interested in seeing some sort of OHM-like bonding mechanism for the DAO to permanently buy governance tokens and depositing them into the pools.</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2021-12-08T17:52:47.647Z">08 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thank you everyone for your feedback, we will now move Team Allocation discussion on a different post that I will link here.</p>
+<p>We agree that liquidity mining might attract farmers but please do take into account that Paladin Lending cannot function properly without deep pools (ennough to loan proposal threshold). 1,000,000 PAL might seem a large amount but it is quite cheap to bootstrap a protocol (same amount that the airdrop) and it will enable a large number of users who are interesting in Paladin to join us.</p>
+<p>On borrow side, I don’t think this should be a separate proposal, the ideal is that borrowers get a “cashback” depending on the fees they provide. This could be reduced by limiting the PALs allocated per month (150k first month, then 75k the second and third). Please also do remember that borrowers are activists, which are very valuable DAO members.</p>
+<p>On its efficiency, what we can do is create KPI (TVL, number of loans, APY generated) and modify the LM output via governance depending on results, during the campaign.<br>
+I think the question of displaying PAL mining without a % value is indeed a thorn, and using Seed Valuation (dating back from June, before having a live protocol, any TVL…) is going to result in having us pay a very hefty amount for the campaign.<br>
+A solution might be to have the community arbitrarily decide on a token valuation. I know Ribbon Finance did this, but couldn’t find their methodology (anyone ?).</p>
+<p>To avoid them dumping, the core team is actively preparing tokenomics which will be subject to a future PURe (Q1-2022).</p>
+<p>For liquidity problems once transferability is enabled, we are in contact with Olympus, and are building a plan for a Tokemak reactor.</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2021-12-10T00:57:16.290Z">10 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>For the sake of transparency, here are some information that seem important to add, since we mentioned they should appear in a Proposal framework :</p>
+<ul>
+<li>
+<p>Since we have 92% approval on the proposal and got no more feedback on the community call, we will wait 36 more hours, and put up PURe 1 to vote on snapshot for 4 days</p>
+</li>
+<li>
+<p>Deposit APY will be displayed in a PAL/week fashion</p>
+</li>
+<li>
+<p>Develoment of the underlying code (Comptroller + is done, with peer reviews), we are finishing the interface over the weekend</p>
+</li>
+<li>
+<p>Having a campaign beginning in December allows retail to get a head start in farming since institutional are often less active during this period of the year</p>
+</li>
+</ul></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9cde60a399-82_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">monet-supply</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2021-12-19T05:57:10.486Z">19 Dec 2021</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="1" data-topic="72">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>It would also be possible for the DAO to vote on a token market value to display a market APY (should be presented as another proposal).</p>
+</blockquote>
+</aside>
+<aside class="quote no-group" data-username="Figue" data-post="13" data-topic="72">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Deposit APY will be displayed in a PAL/week fashion</p>
+</blockquote>
+</aside>
+<p>Maybe one other option to consider - let the user simulate the APY at certain PAL/USD prices. For example you could show x,xxx PAL/week by default, and offer a text box where users can input theoretical PAL price to see normalized APYs. Being able to show APY in the UI could help this LM program have more impact.</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pip-2-paladin-constitution-draft-formerly-pcm-0/53/"><span class="pn-l">Previous</span>PIP-2 : Paladin Constitution Draft (Formerly PCM-0)</a><a class="pn next" href="../../../t/pgm-1-team-allocation-formerly-pgp-1/100/"><span class="pn-l">Next</span>PGM-1 : Team Allocation (Formerly PGP-1)</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

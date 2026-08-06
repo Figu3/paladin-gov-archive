@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-XX: Multisig signers rotation #3 — Paladin Governance</title>
+<meta name="description" content="Summary Analyze last signing period &amp;amp; rotate inactive signers according to the new rules. Context Last rotation was made in September 2023 but having signers available during s">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/paladin-improvement-protocol-pip/22/">Paladin Improvement Protocol (PIP)</a>
+      <span class="code mono">PIP-XX</span>
+    </div>
+    <h1>PIP-XX: Multisig signers rotation #3</h1>
+    <p class="tmeta mono">
+      21 February 2024 &middot;
+      14 posts &middot;
+      863 views &middot;
+      10 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2024-02-21T03:38:48.867Z">21 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><h1><a name="p-1816-summary-1" class="anchor" href="#p-1816-summary-1"></a>Summary</h1>
+<p>Analyze last signing period &amp; rotate inactive signers according to the new rules.</p>
+<h1><a name="p-1816-context-2" class="anchor" href="#p-1816-context-2"></a>Context</h1>
+<p>Last rotation was made in September 2023 but having signers available during swaps sessions was quite complex during the last period.</p>
+<h1><a name="p-1816-rationale-3" class="anchor" href="#p-1816-rationale-3"></a>Rationale</h1>
+<p>This proposal aims to analyze the signers performance last period &amp; propose a signers rotation according to the new framework approved in <a href="https://snapshot.org/#/palvote.eth/proposal/0x99d99947ab472ca7643d7099c7e27d064714b5bdb0316323ead36bbe3b49e952" rel="noopener nofollow ugc">PIP-22</a>.</p>
+<ul>
+<li>Transactions since last rotation</li>
+</ul>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/1f0cb513d8-f8c2b1235f51b82709b433b641f8515662805820.png" data-download-href="../../../assets/70baa89997-zuDxn06VHVfwYjk0a23RUw47ndm.png" title="" rel="noopener nofollow ugc"><img src="../../../assets/1f0cb513d8-f8c2b1235f51b82709b433b641f8515662805820.png" alt="" data-base62-sha1="zuDxn06VHVfwYjk0a23RUw47ndm" width="650" height="97" role="presentation" data-dominant-color="EDEDED"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1034×155 6.66 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>252 transactions were analyzed across all multisigs using OnChainDen stats.</p>
+<ul>
+<li>Breakdown of signers by performance</li>
+</ul>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/cffd8b16b9-2c69e66acc93b0ce06b03a0744b4f3a0eba180d2.png" data-download-href="../../../assets/b395e75eb2-6kTTI0WTg2kphsd3n22O2r4PvmW.png" title="" rel="noopener nofollow ugc"><img src="../../../assets/cffd8b16b9-2c69e66acc93b0ce06b03a0744b4f3a0eba180d2.png" alt="" data-base62-sha1="6kTTI0WTg2kphsd3n22O2r4PvmW" width="690" height="94" role="presentation" data-dominant-color="F0F0F0"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1458×200 11.8 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<h2><a name="p-1816-according-to-pip-22-4" class="anchor" href="#p-1816-according-to-pip-22-4"></a>According to PIP-22:</h2>
+<ul>
+<li>
+<p>Top 5 (<span class="mention" title="figue">@Figue</span> , <span class="mention" title="julienperma">@julienperma</span> , <span class="mention" title="0xtekgrinder">@0xtekgrinder</span> , <span class="mention" title="kogaroshi">@Kogaroshi</span> &amp; myself) are auto-renewed if they agree.</p>
+</li>
+<li>
+<p>Middle 2 (<span class="mention" title="starny">@Starny</span> &amp; <span class="mention" title="kene_stablelab">@Kene_StableLab</span> ) are above 45% so must re-candidate for the next period if they want to but may be replaced by new candidates if any.</p>
+</li>
+<li>
+<p>Bottom 2 (<span class="mention" title="albe">@Albe</span> &amp; <span class="mention" title="stephanesg">@StephaneSG</span> ) participation rates are below 45% so they must leave their place for at least one period.</p>
+</li>
+</ul>
+<p>The above will be updated if there are 1 or 2 resignation requests in the Top 5.</p>
+<p><strong>Not confirming auto-renewal agreement or re-candidating would be considered as a resignation request.</strong></p>
+<h1><a name="p-1816-candidates-5" class="anchor" href="#p-1816-candidates-5"></a>Candidates</h1>
+<p>Both signers ranked middle 2 + any new community member interested in joining the treasury committee must also be a candidate in this post’s comments.</p>
+<p>If it’s your first time proposing yourself as a signer, please add a small self-pitch on why you’d be a great committee member (check examples in <a href="../../../t/pip-9-signer-rotation/358/">PIP-9</a> comments).</p>
+<p>This proposal aims to execute the next rotation early March 2024, and the one after should be early September 2024.</p>
+<h1><a name="p-1816-means-6" class="anchor" href="#p-1816-means-6"></a>Means</h1>
+<p>None</p>
+<h1><a name="p-1816-technical-implementation-7" class="anchor" href="#p-1816-technical-implementation-7"></a>Technical Implementation</h1>
+<p>Update signers on all DAO multisigs according to this vote result.</p>
+<h1><a name="p-1816-voting-options-8" class="anchor" href="#p-1816-voting-options-8"></a>Voting Options</h1>
+<p><em>This section will be updated with the candidates list</em></p></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2024-02-21T03:41:12.340Z">21 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I agree to be auto-renewed as a signer for the next period.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/eb86f07659-235_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xtekgrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2024-02-21T10:22:04.160Z">21 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I agree too to be auto-renewed as a signer</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2024-02-21T11:53:36.422Z">21 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thank you everyone for finding a rotation format that makes sense.</p>
+<p>I also agree to be auto-renewed as a signer for the next period</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c2ad469a1b-376_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">PaterBogdanoff</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2024-02-21T18:18:30.895Z">21 Feb 2024</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hello fellow Governooors,</p>
+<p>I believe Paladin has massive potential and would like to play an active part in realizing that potential by joining as a signer.</p>
+<p>In early December I read up on Bunni V2 and through Bunni got to Paladin, started reading through the forums, got myself up to date, became a community member and eventually posted some comments here on the forum.</p>
+<p>Too many protocols call themselves DAO’s but too few actually are, I feared the same about Paladin. But what awaited was the opposite. Specifically for its size I don’t think there is a protocol comparable to Paladin in the direct involvement of the community / the DAO and there are no Black Boxes where there don’t need to be. Data, Numbers and Ideas are shared publicly.</p>
+<p>I believe this openness is something that should be more prevalent in DeFi, and would therefore like to throw in my lot. As someone who is chronically online, available, and again interested in all things Paladin I believe I would be a good fit to getting those transactions on their way securely and efficiently.</p>
+<p><em>My Multisig experience comes from some of my own wallets and I am properly equipped with necessary hardware.</em></p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/1569f201ee-325_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xmemorygrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2024-02-21T18:58:06.183Z">21 Feb 2024</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hello everyone,</p>
+<p>I have been involved in the Paladin ecosystem since I have started to build Tholgar with <span class="mention" title="0xtekgrinder">@0xtekgrinder</span>. I now would like to contribute even more to the DAO by keeping it decentralized.</p>
+<p>Thank you for your consideration.</p>
+<p>Note: I have a ledger to securely sign transaction</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2024-02-23T21:14:08.691Z">23 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I agree to be auto-renewed</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/7908bfe733-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">julienperma</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2024-02-25T19:34:01.079Z">25 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I agree too to be auto-renewed as a signer</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2024-02-25T19:57:39.029Z">25 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks to the top 5 for confirming their auto-renewal.</p>
+<p>It means there are 4 signers to elect. However only 2 candidates atm, so if you know someone that would be interested in joining the committee, feel free to share this post.</p>
+<p><span class="mention" title="paterbogdanoff">@PaterBogdanoff</span> <span class="mention" title="0xmemorygrinder">@0xmemorygrinder</span> great to see you guys applying. Could you share your timezone as well as periods where you’re usually the most available in the week please ? Forgot to add it in the post sorry</p>
+<aside class="quote no-group" data-username="PaterBogdanoff" data-post="5" data-topic="540">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/e7b7ef4624-376_2.png" class="avatar"> PaterBogdanoff:</div>
+<blockquote>
+<p>Too many protocols call themselves DAO’s but too few actually are, I feared the same about Paladin. But what awaited was the opposite. Specifically for its size I don’t think there is a protocol comparable to Paladin in the direct involvement of the community / the DAO and there are no Black Boxes where there don’t need to be. Data, Numbers and Ideas are shared publicly. I believe this openness is something that should be more prevalent in DeFi, and would therefore like to throw in my lot.</p>
+</blockquote>
+</aside>
+<p>Thanks ser, fully agree. It means a lot to see new members noticing efforts on that front <img src="../../../assets/82fd2b05e9-fire.png" title=":fire:" class="emoji" alt=":fire:" loading="lazy" width="20" height="20"></p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/dd64b8b04e-335_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Bozo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2024-02-25T21:55:54.829Z">25 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I didn’t think there would be room for other candidates, but since that’s the case, I’m also putting forward my candidacy.<br>
+I’ve been involved in Paladin’s governance for 4 months now as a delegate with a 100% participation rate in votes.<br>
+I’m relatively available; I live in the UTC+1 time zone and can sign every evening.<br>
+I have a decent knowledge of DeFi; I occasionally use Gnosis Safe, and I obviously have a hardware wallet.</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/1569f201ee-325_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xmemorygrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2024-02-25T23:13:39.678Z">25 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hello,</p>
+<p>Thanks for asking, I forgot to add it too.</p>
+<p>My current timezone is UTC-5 (same as <span class="mention" title="0xtekgrinder">@0xtekgrinder</span>) until august and then UTC+1.<br>
+I am available from 10am to 2am (16 hour span) everyday. In equivalent to UTC+1 timezone (which is where the most of the other signers are I suppose), this would be 4pm to 8am.</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2024-02-26T06:45:28.233Z">26 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I’m ok to re-candidate</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c2ad469a1b-376_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">PaterBogdanoff</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2024-02-26T15:24:45.024Z">26 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey, sure. My timezone is UTC+1, and I am available every day from around 9am to 10pm</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/e5e6f5b300-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Aavikkosoturi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2024-02-27T14:09:53.382Z">27 Feb 2024</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey guys!</p>
+<p>I am Aavikkosoturi! I’d like to apply as multisign signer.</p>
+<p>I’ve worked with Paladin/Figue for a while. I used to do some biz dev for Humpy (Largest Balancer whale) where we used Quests frequently when making OTC deals with other protocols.</p>
+<p>I’m quite familiar with the whole ecosystem and do like what Paladin has managed to achieve e.g., great PMF with War etc.,</p>
+<p>I havent been too active on discord but have had long convos on dm’s with Figue.</p>
+<p>Never been hacked / fallen for phishing attemps and have good understanding of OpSec.</p>
+<p>My timezone is UTC +2 and am basically available Mon-Sun (with some exceptions). Nevertheless very rarely should be +24 hour delay on signing.</p>
+<p>Super willing to answer any questions!</p></div>
+</li><li class="small-action"><span class="mono">Figue</span> closed.enabled &middot; 20 May 2024</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-49-prepare-for-the-mimo-loan-repayment/537/"><span class="pn-l">Previous</span>PGM-49: Prepare for the Mimo loan repayment</a><a class="pn next" href="../../../t/pgm-50-retroactive-grant-request/542/"><span class="pn-l">Next</span>PGM-50: Retroactive Grant Request</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

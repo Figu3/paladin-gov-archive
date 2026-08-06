@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-49: Prepare for the Mimo loan repayment — Paladin Governance</title>
+<meta name="description" content="TL;DR : Decide on a strategy to repay the remaining debt. Context &amp;amp; Rationale: In March 2023 we refinanced a loan with Mimo Labs that inherited bad debt from a loan Angle made ">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/paladin-governance-management-pgm/21/">Paladin Governance Management (PGM)</a>
+      <span class="code mono">PGM-49</span>
+    </div>
+    <h1>PGM-49: Prepare for the Mimo loan repayment</h1>
+    <p class="tmeta mono">
+      09 February 2024 &middot;
+      9 posts &middot;
+      775 views &middot;
+      4 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2024-02-09T17:09:07.552Z">09 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><em>TL;DR : Decide on a strategy to repay the remaining debt.</em></p>
+<p><strong>Context &amp; Rationale:</strong><br>
+In March 2023 we refinanced a loan with Mimo Labs that inherited bad debt from a loan Angle made us in May 2022. This loan was progressively trimmed from 320,000$ to 180,000$, at which point we were asked to stop repaying until full maturity of the loan.</p>
+<p>The loan’s reimbursement is coming up on march 17th and I thought it could be relevant to open up a topic in order to round up the required funds.</p>
+<p>First of all, it is important to remind everyone that the loan was over collateralized by multiple assets, namely Curve PoL, yCRV and ETH (currently sitting at 2.7 HF). You can find the collateral at the following address: 0x8b08b1e10a8189b7c8840f0c3dd7687b2ba7468c.</p>
+<p>Currently the collateral without the PoL amounts to:</p>
+<ul>
+<li>12 ETH (worth 29,000$)</li>
+<li>5800 DAI (-5500 for the last 2 months of interests)</li>
+<li>17,500 CRV (worth ~8000$)</li>
+<li>232,215 yCRV (worth ~97,200$)</li>
+</ul>
+<p>= 136,000 $</p>
+<p>Observation 1: 80% of the non-PoL collateral is CRV denominated, so most of the repayying scenarios are highly dependent on CRV price action.</p>
+<p>Observation 2: Yearn had a liquidity incident in november that nuked the yCRV peg to 88%, it is unlikely this issue is fixed before our loan maturity.</p>
+<p>That means there are 44,000$ more of debt to repay. Depending on price volatility this might end up being more or less, which is why it would be wise to envision multiple scenarios:</p>
+<p><strong>Scenario 1: CRV keeps tumbling - very unlikely</strong></p>
+<p>CRV is offering 7% APR just in admin fees, with no sign of revenue going down, looking at the price action seems to indicate there is some kind of hard floor around 0.40$.</p>
+<p>In the case CRV ends up in these waters, we will have to liquidate all our CRV and find an extra 80,000$ outside of the collateral. I can either come from reducing PoL, liquidate WAR holdings or vlAURA holdings.</p>
+<p>My personal order of liquidation of assets is the following:</p>
+<ol>
+<li>WAR</li>
+<li>50k$ of PoL</li>
+<li>vlAURA</li>
+<li>Rest of PoL (extremely unlikely)</li>
+</ol>
+<p><strong>Scenario 2: Crab market - likely</strong><br>
+In this case we would need ~40,000$, in which case I would recommend to liquidate WAR holdings.</p>
+<p><strong>Scenario 3: Noticeable positive price action - unlikely</strong><br>
+Considering Curve is on the verge of releasing LlamaLend, we can expect CRV to start moving. In this case, here are the targets we should monitor:</p>
+<ul>
+<li>0.56$ (likely) → full repayment possible if yCRV repegs (very unlikely) or 18,000$ missing for full repayment;</li>
+<li>0.63$ (improbable) → full repayment with all collateral outside of PoL;</li>
+<li>0.75$ (unlikely) → full repayment with ycrv + crv;</li>
+<li>0.86$ (very unlikely) → full repayment of the loan with just yCRV;</li>
+</ul>
+<p>The idea is to open a discussion on the topic and craft a proposal by the end of the month in order to be set on our strategy.</p></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/dd64b8b04e-335_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Bozo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2024-02-18T19:31:45.824Z">18 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="1" data-topic="537">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>My personal order of liquidation of assets is the following:</p>
+<ol>
+<li>WAR</li>
+<li>50k$ of PoL</li>
+<li>vlAURA</li>
+<li>Rest of PoL (extremely unlikely)</li>
+</ol>
+</blockquote>
+</aside>
+<p>Hey, can you elaborate on the reasoning behind this choice ?</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2024-02-20T14:28:41.341Z">20 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>It’s from least strategic to most</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/eb86f07659-235_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xtekgrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2024-02-20T14:45:27.719Z">20 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I don’t really understand how PoL is less strategic than vlAURA ?</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2024-02-20T15:01:07.613Z">20 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>The vlAURA holds 200k of TVL so it makes sense to favor it to 50k tvl, no?</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2024-03-02T00:55:24.764Z">02 Mar 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="1" data-topic="537">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p><em>TL;DR : Decide on a strategy to repay the remaining debt.</em></p>
+</blockquote>
+</aside>
+<p>Hi folks, the market conditions have been extremely favorable to the full repayment of our loan. Pushing the proposal since we have the opportunity to close it with the non PoL assets in the collateral.</p>
+<p><a href="https://signal.paladin.vote/#/proposal/0x057dd73f621342bd32fd5c3dc3efb1c6643050797d75fc0a47c1d0ff185d64bf" class="onebox" target="_blank" rel="noopener">https://signal.paladin.vote/#/proposal/0x057dd73f621342bd32fd5c3dc3efb1c6643050797d75fc0a47c1d0ff185d64bf</a></p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2024-03-05T09:26:28.233Z">05 Mar 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Agree that using the yCRV position seems the best option. Moreover, considering CRV price action recently, we might only need the CRV to repay Mimo which would allow to use the ETH there for Mithras payment in March (atm the yCRV position + CRV sold in DAI represents 170K/190K owed), otherwise agree that better to use ETH rather than POL or strategic assets.</p>
+<p>In the event where CRV increases enough to cover the full debt before the end of the vote, I believe these should be sold asap by the collateral multisig &amp; explained in a PEP.</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2024-03-05T09:27:31.744Z">05 Mar 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum PGM-49: 797 065 votes</p>
+<p><img src="../../../assets/85e9e7c33c-ae0998bc54a8debe30fe00bbf8a3e51a62a7dec2.png" alt="image" data-base62-sha1="oPBDIc8m4A9uQYWYuNWkUUHVP0e" width="487" height="181"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,5 313 766,93
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,531 377
+PGM,15,00%,797 065
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2024-03-07T14:55:34.993Z">07 Mar 2024</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hello everyone, small update, the TWAP was execute in two waves <a href="https://etherscan.io/tx/0x747e1ac5166e8f6a684317033076bd250c1696873c238060c6e5c54289eb1a35">(1)</a> <a href="https://etherscan.io/tx/0x0edafd5f274354813eccc29e7251a81c983d73c73f61996ceaa55b5c4977c889">(2)</a> last evening and the yCRV was liquidated for 141,745 DAI. We expected slightly more, but the exit pool has been extrely thin since November, and considering how euphoric everything has been, we should consider ourselves lucky to have recouped this much.</p>
+<p>This means that we are currently missing 18,597$ which will be liquidated from the ETH held as collateral. The good news is the DAO should recover:</p>
+<ul>
+<li>All of its PoL</li>
+<li>~7 ETH</li>
+<li>800$ of CVX</li>
+</ul></div>
+</li><li class="small-action"><span class="mono">Figue</span> closed.enabled &middot; 20 May 2024</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-48-migrate-50-000-of-liquidity-to-a-blueprint-pal-lusd-pool/536/"><span class="pn-l">Previous</span>PGM-48: Migrate 50,000$ of liquidity to a Blueprint PAL-LUSD pool</a><a class="pn next" href="../../../t/pip-xx-multisig-signers-rotation-3/540/"><span class="pn-l">Next</span>PIP-XX: Multisig signers rotation #3</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

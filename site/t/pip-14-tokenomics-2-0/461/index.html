@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-14: Tokenomics 2.0 — Paladin Governance</title>
+<meta name="description" content="TL-DR: Develop a new system to transform hPAL as the liquidity booster of DeFi Context: Quest has successfully found PMF, averaging over 200,000$ of weekly volume and a historical ">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pip-approved/26/">PIP - Approved</a>
+      <span class="code mono">PIP-14</span>
+    </div>
+    <h1>PIP-14: Tokenomics 2.0</h1>
+    <p class="tmeta mono">
+      04 August 2023 &middot;
+      11 posts &middot;
+      1183 views &middot;
+      4 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-08-04T15:00:53.623Z">04 Aug 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p><em>TL-DR: Develop a new system to transform hPAL as the liquidity booster of DeFi</em></p>
+<p><strong>Context:</strong><br>
+Quest has successfully found PMF, averaging over 200,000$ of weekly volume and a historical 5M$ of campaigns processed, with a v2 is set to become the absolute best solution technically speaking. We believe intertwining Quest with tokenomics will enable us to become a market leader on voting incentives while driving significant interest in the PAL token.</p>
+<p>3 weeks ago, we presented a design to the community, and received substantial public and private feedback. We iterated the research post into a proposal in order to start developing it.</p>
+<p><strong>Proposed architecture summary:</strong><br>
+The Vote Flywheel (VF) is a system built to significantly boost the quality of use of Quest for aligned stakeholders, both on the creation side and on the voting side without changing the UX for current users.</p>
+<p>This is achieved by enabling hPAL holders (locked PAL) to control the allocation of PAL emissions to the Vote Flywheel, which will enhance the APR available for Quest voters without increasing the costs for Quest creators.</p>
+<p>VF is built on top of a gauge that allocates the emissions in various sub-systems. The Emission Allocator is where the DAO will deposit the program’s budget. Stakeholders will be able to choose in which sub-systems they want to allocate budget. Initially, we will only have one sub-system, Vote Flywheel. No additional sub-systems are planned for the short future, but any community member can come and offer a new opportunity. It can be summarized as followed:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/26cf4b7972-c3a18eb4c3a448f6640e86970c25a7c4c4b210e3.png" data-download-href="../../../assets/b39874a5e8-rUDf07UYX1c4WDLxCaXnAhyYY5t.png" title=""><img src="../../../assets/95d9bf8769-c3a18eb4c3a448f6640e86970c25a7c4c4b210e3_2_624x345.png" alt="" data-base62-sha1="rUDf07UYX1c4WDLxCaXnAhyYY5t" width="624" height="345" role="presentation" srcset="../../../assets/95d9bf8769-c3a18eb4c3a448f6640e86970c25a7c4c4b210e3_2_624x345.png, ../../../assets/26cf4b7972-c3a18eb4c3a448f6640e86970c25a7c4c4b210e3.png 1.5x, ../../../assets/26cf4b7972-c3a18eb4c3a448f6640e86970c25a7c4c4b210e3.png 2x" data-dominant-color="F4F4F4"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">915×507 20.3 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><strong>The Vote Flywheel</strong>:<br>
+The Vote Flywheel is the main part of the tokenomics, and the sub-system is likely to drive more and more emissions as new stakeholders join us.</p>
+<p>Stakeholders participating in this sub-system will benefit from hPAL Boost, usable in two instances:</p>
+<ul>
+<li>At the Quest creation level, you will benefit from a LOOT bonus on top of your rewards, pro-rata of your hPAL Share. It will be possible to delegate/lend your hPAL boost to other creators;</li>
+<li>At the Quest voting level, your hPAL will maximize the rewards you can earn (base + a modular amount of LOOT).</li>
+</ul>
+<p>LOOT is a PAL derivative we added into the system for two reasons:</p>
+<ul>
+<li>We believe this flywheel only works if we inject revenue sharing into it, and give it unlimited growth potential;</li>
+<li>We are exploring a vesting type system where you have to wait a few weeks to get the whole amount of rewards, but can instantly redeem and keep part of the already released PAL &amp; real yield;</li>
+</ul>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/ef95fe9773-45bd92761bba224ab14731119b3d37e141f76cf8.jpeg" data-download-href="../../../assets/2b252f4cd3-9WX6juahxQoqFcoaoXkvD5u7rlK.jpeg" title=""><img src="../../../assets/b43409792e-45bd92761bba224ab14731119b3d37e141f76cf8_2_624x417.jpeg" alt="" data-base62-sha1="9WX6juahxQoqFcoaoXkvD5u7rlK" width="624" height="417" role="presentation" srcset="../../../assets/b43409792e-45bd92761bba224ab14731119b3d37e141f76cf8_2_624x417.jpeg, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/45bd92761bba224ab14731119b3d37e141f76cf8_2_936x625.jpeg 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/45bd92761bba224ab14731119b3d37e141f76cf8_2_1248x834.jpeg 2x" data-dominant-color="141414"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1600×1070 191 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><strong>Means</strong>:</p>
+<ul>
+<li>3 months of development</li>
+</ul>
+<p><strong>Next steps:</strong></p>
+<ul>
+<li>Let governance decide on the actual system implementation (Vote Flywheel and LOOT);</li>
+<li>Second proposal on the total budget of the program, which is likely to be the largest DAO spending ever;</li>
+<li>Third proposal for LOOT to decide where the real-yield will come from (Warlord fees to begin with, most likely) as well as the parameters of our custom boost system;</li>
+<li>Finally, we will need to introduce a Quest whitelisting framework.</li>
+</ul>
+<p><strong>Voting options:</strong><br>
+For / Against / Abstain</p>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><ul>
+<li data-poll-option-id="3b5de5b5de94fcfa815a43238ade643e">For</li>
+<li data-poll-option-id="90f00905354f08ec064f0eb09f9c6f65">Against</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/eb86f07659-235_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xtekgrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-08-16T16:35:14.927Z">16 Aug 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Regarding the quest voting level, will it be for all quests or only created quests with PAL rewards and why actually make this ?</p>
+<p>On another topic, will it be possible to mint LOOT directly to be able to gain revenue sharing directly ?</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-08-18T17:12:15.394Z">18 Aug 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Hey!<br>
+Every Quest that us WL will be able to receive PAL emissions. We’ve yet to determine the exact framework for this, but an optimistic framework like the one Balancer is adopting could be well adapted.</p>
+<p>With what could LOOT be minted ? In the current envisioned configuration (we’ll open a specific proposal on the topic), LOOT would be minted by the DAO by depositing PAL and stables/eth in the Allocation Contract, and can only be otbained by using Quest to begin with</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/eb86f07659-235_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xtekgrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-08-18T18:39:34.904Z">18 Aug 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for the answer. So far I think it’s a great design for the future of Paladin</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-08-21T10:02:39.566Z">21 Aug 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>If no other comment arise, vote will be posted tomorrow</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-08-22T15:58:11.870Z">22 Aug 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="1" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p><em>TL-DR: Develop a new system to transform hPAL as the liquidity booster of DeFi</em></p>
+</blockquote>
+</aside>
+<p><a href="https://signal.paladin.vote/#/proposal/0xd3892941b10c149d32f8f68e123fa9864be6d34691d999aeb389eb10e071c491" class="onebox" target="_blank" rel="noopener">https://signal.paladin.vote/#/proposal/0xd3892941b10c149d32f8f68e123fa9864be6d34691d999aeb389eb10e071c491</a></p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/0cc467a282-107_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Amadeo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-08-24T13:30:52.910Z">24 Aug 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>The direction seems good I do would like to see more implementation details.</p>
+<p>I think it would be interesting similar to how Maker DAO is now implementing a veModle with an unstaking penalty. Maybe it would be interesting to explore that model as well?</p>
+<p>It is still pretty new but interesting to take a look and see what can be learned and improved?</p><aside class="onebox allowlistedgeneric" data-onebox-src="https://github.com/makerdao/dss-allocator">
+  <header class="source">
+      <img src="https://github.githubassets.com/favicons/favicon.svg" class="site-icon" width="32" height="32">
+
+      <a href="https://github.com/makerdao/dss-allocator" target="_blank" rel="noopener nofollow ugc">GitHub</a>
+  </header>
+
+  <article class="onebox-body">
+    <div class="aspect-image" style="--aspect-ratio:690/344;"><img src="../../../assets/cb4fe6d859-3ce9389339c8be7dca939844f8ec93c806090cad_2_690x345.png" class="thumbnail" data-dominant-color="EDF0EF" width="690" height="345"></div>
+
+<h3><a href="https://github.com/makerdao/dss-allocator" target="_blank" rel="noopener nofollow ugc">GitHub - makerdao/dss-allocator</a></h3>
+
+  <p>Contribute to makerdao/dss-allocator development by creating an account on GitHub.</p>
+
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2023-08-28T12:35:39.724Z">28 Aug 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="1" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p><strong>Proposed architecture summary:</strong></p>
+<p>The Vote Flywheel (VF) is a system built to significantly boost the quality of use of Quest for aligned stakeholders, both on the creation side and on the voting side without changing the UX for current users.</p>
+</blockquote>
+</aside>
+<p>Thanks for posting this proposal and sorry for my late feedback.</p>
+<p>I didn’t comment on this post before and that’s my bad, but shared some opinion about it on another post before (&amp; privately when trying to understand it) so I thought about this proposal quite a lot.</p>
+<p>I believe there are good ideas, but the current design is not optimal and can be dangerous for the DAO if things go wrong. First of all I think this proposal is quite important and shouldn’t have been posted in the summer, where it’s likely to get very little vote involvement from the community.</p>
+<p>The research topic was posted on July 13th, had little forum feedback, and demonstrated a problem being the total amount of emissions spent being too high with this new proposal + the treasury strategies budget.</p>
+<p>In the research post, the idea was to give a choice to hPAL lockers to either vote for external quests &amp; potentially get paid or vote for the treasury allocation which wouldn’t give any incentives, most likely leading to a drastically reduced treasury budget, which also reduces the revenues earned by farming.</p>
+<p>The problem was basically pushed back for later by splitting the topic &amp; proposing an extension of the Paladin Quests budget, which would last approximately the development time for the new tokenomics. It means that if approved, this treasury budget used for Paladin Quests will end when the new distribution would start, leaving two choices: Reduce Paladin Quest budget or increase the overall PAL spending. The non sustainability risk of the Paladin Quest budget is one of the reasons I’m not in favor of the current design.</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>This is achieved by enabling hPAL holders (locked PAL) to control the allocation of PAL emissions to the Vote Flywheel, which will enhance the APR available for Quest voters without increasing the costs for Quest creators.</p>
+</blockquote>
+</aside>
+<p>While I like the idea of having a gauge design controlled by hPAL lockers, there are many considerations to take into account:</p>
+<ul>
+<li><strong>Market health</strong></li>
+</ul>
+<p>We’re deep in the bear market, and this proposal is about distributing PAL (in the LOOT form) to any project Quest created on Warden. While this could indeed work if everyone has skin in the game, there is also a chance that this extra budget is just used to subsidize part of their bribe cost, which would increase the selling pressure and could kill the PAL price in a few weeks considering the current liquidity. Moreover, projects can avoid skin in the game with bribing hPAL lockers (will get to this point later).</p>
+<ul>
+<li><strong>Emissions value</strong></li>
+</ul>
+<p>The issue with launching emissions around current price means that the total $ value would be very low, meaning that additional emissions are not significant for big projects. This is also the case for other projects such as Bunni, for which the total weekly emission without discount is around 6k$, which has to be split by projects.</p>
+<p>For Paladin, assuming 50K PAL/week (similar to what’s currently emitted for Paladin Quests), and with the current price, it would create 4,45k$ worth of additional incentives weekly, which would be split by projects as well.</p>
+<p>Assuming it would be available for Quests on all layers, and considering the current Quest amount, the max PAL / projects remain low, which can also impact any bribe market for hPAL lockers.</p>
+<ul>
+<li><strong>Risks of misalignment with hPAL bribes</strong></li>
+</ul>
+<p>One of the reasons for this tokenomic proposal is to create utility and revenues for hPAL lockers but as explained above with a low emission, then the bribed amount will be lower if projects care about profitability. Additionally, since there isn’t any reference on bribes, hPAL lockers might have trouble knowing if interesting.</p>
+<p>Moreover with the current market conditions, hPAL lockers will be happy to earn real yield and might keep voting in favor of it even if projects not aligned sell their extra rewards to subsidize costs, because of the bribes earned. Projects could also avoid buy &amp; lock by bribing.</p>
+<ul>
+<li><strong>Details missing on gauge mechanism</strong></li>
+</ul>
+<p>The proposal mentions a gauge that allocates emissions for sub-systems, but I’m not sure if the functionalities are the same as other existing ones.</p>
+<ul>
+<li>Would hPAL lockers need to revote each week ?</li>
+<li>After which period can you switch a vote ?</li>
+<li>How can the implementation of a new sub-system be created ?</li>
+<li>Does it affect the max amount of emissions spent to EmissionAllocator ? (I guess)</li>
+<li>Could the EmissionManager handle two different types of emission (i.e gauges sub-system would probably require emissions/second or block, while a sub-system for grant budgets for example could distribute monthly) ?</li>
+</ul>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>We believe this flywheel only works if we inject revenue sharing into it, and give it unlimited growth potential;</p>
+</blockquote>
+</aside>
+<p>It would be more efficient for sure, but also quite complex with the current treasury state.</p>
+<p>Before considering distributing revenues to stakeholders, the focus should be about paying back the loans and building a stable treasury enabling it to pay third parties which are working/will work for the DAO.</p>
+<p>Considering this is highly unlikely to be achieved in the next 3 months - dev time of the tokenomics - not sure to follow, why push the proposal now especially if you believe it won’t work without ? (which is possible as it would then be fully dependant on PAL price &amp; emissions)</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>We are exploring a vesting type system where you have to wait a few weeks to get the whole amount of rewards, but can instantly redeem and keep part of the already released PAL &amp; real yield;</p>
+</blockquote>
+</aside>
+<p>Good idea ! It’s great to explore a vesting system as it can delay the selling pressure and reduce it with the penalty. However, same as the gauge system, it’s missing some information to vote for a design proposal, such as the vesting duration, the minimum redeemable, if there is a possibility to bypass the vesting by doing “claim &amp; max lock” or something similar etc</p>
+<p>TLDR: Not fully against the global idea but not in favor of the current design for the following reasons:</p>
+<ul>
+<li>Risks about Paladin Quests budget &amp; farming revenues sustainability</li>
+<li>Complexity to add real yield to LOOT before end of the year</li>
+<li>Potential misalignment of involved parties</li>
+<li>Several parameters to be discussed &amp; defined</li>
+</ul>
+<p>For all the reasons explained above, I voted “Rework Tokenomics”, trying to give more time for the community to jump in the discussion now that the holidays period will end. Some might come up with improvements of the overall design as well.</p>
+<p>I don’t have a full alternative to propose yet, which is why I initially waited before commenting to just say i’m against, and also waited to see if projects would be interested &amp; ask questions but since the proposal is already in vote and ending soon, I’m sharing some thoughts about this proposal and potential ideas that I’d like to explore:</p>
+<ul>
+<li>
+<p>Framework to onboard aligned projects as partners, creating guarantee for the DAO that projects are buying &amp; locking (for example; could include a portion of deal OTC with the DAO for a % of the amount acquired, if the remaining is already bought &amp; locked, which align projects &amp; reduce the DAO liabilities)</p>
+</li>
+<li>
+<p>Potential Safety Module contract similar to Aave SM Upgrade proposal with gauges on a wrapper to avoid dilution of the rewards created, and create an insurance for the protocol at the same time</p>
+</li>
+<li>
+<p>Modelisation of the strategic asset emission power capacity to reduce the Paladin Quest budget by voting on the gauges where the DAO holds POL by taking AIP-42 changes into account.</p>
+</li>
+</ul>
+<p>These are only early thoughts. Looking forward to continue this discussion and sorry again for my late answer</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2023-08-28T12:39:01.798Z">28 Aug 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum PIP-14: 803,777 votes</p>
+<p><img src="../../../assets/eae15265cd-ec55cbe834570b5388ef3be2a87ea0fd65c2c270.png" alt="image" data-base62-sha1="xIIv4Dbcm43XCJutZfnwUncDhao" width="487" height="184"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,4 018 882,95
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,401 888
+PGM,15,00%,602 832
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2023-08-28T13:17:20.625Z">28 Aug 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thank you for the thoughtful comment.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>First of all I think this proposal is quite important and shouldn’t have been posted in the summer, where it’s likely to get very little vote involvement from the community.</p>
+</blockquote>
+</aside>
+<p>I understand these are complex topics, but there is a very clear need for Paladin to push out tokenomics considering the duration needed in prod, and we’ve been publicly discussing this topic for the past 46 days. Dropping such message 24h before the end of the vote is sub-optimal to say the least. I do not believe a lot more stakeholders would’ve contributed if published at another time but remain entirely open to feedback even after the proposal passes, we can ammend if something better comes up.</p>
+<p>Something that must not be forgotten is, despite summer, we still need to pay the devs, pay up our debt, emit tokens according to our PoL strategy, and in general have PAL be tradable. So no, Paladin as a protocol does not go on holidays.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>In the research post, the idea was to give a choice to hPAL lockers to either vote for external quests &amp; potentially get paid or vote for the treasury allocation which wouldn’t give any incentives, most likely leading to a drastically reduced treasury budget, which also reduces the revenues earned by farming.</p>
+<p>The problem was basically pushed back for later by splitting the topic &amp; proposing an extension of the Paladin Quests budget, which would last approximately the development time for the new tokenomics. It means that if approved, this treasury budget used for Paladin Quests will end when the new distribution would start, leaving two choices: Reduce Paladin Quest budget or increase the overall PAL spending. The non sustainability risk of the Paladin Quest budget is one of the reasons I’m not in favor of the current design.</p>
+</blockquote>
+</aside>
+<p>No, the link between PoL farming and tokenomics was outright removed for this very reason. You are right in thinking that we likley have a max cap of PAL we can emit per week, but as mentioned, this is a different topic as this proposal is to decide on a system and not the emission amount. We could easily start with a system with low emissions and modify accordingly.</p>
+<p>What happens if we emit too much via both these programs? PAL dumps. Wait isn’t this exactly what is happening right now, just with emissions? There are 2 fixes to this, either stop emissions (and PoL strats) or create an actual utility for the token.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>While I like the idea of having a gauge design controlled by hPAL lockers</p>
+</blockquote>
+</aside>
+<p>The system described does not have gauges.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>We’re deep in the bear market</p>
+</blockquote>
+</aside>
+<p>Yes, we are, but who knows where we’ll be in 3 months, 6 months or more. The point is to develop a system. There is no fixed release date. Look at Yearn or Alchemix, everyone is timing their product launch.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>For Paladin, assuming 50K PAL/week (similar to what’s currently emitted for Paladin Quests), and with the current price, it would create 4,45k$ worth of additional incentives weekly, which would be split by projects as well.</p>
+</blockquote>
+</aside>
+<p>Just to be clear, Quest is currently doing 62,000$ of weekly volume. A 4.5k$ would boost by 7.2% the incentives, that seems like a very fair amount which should have the appropriate effect.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>which can also impact any bribe market for hPAL lockers.</p>
+</blockquote>
+</aside>
+<p>There was no mention of a bribe market in the proposal</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>One of the reasons for this tokenomic proposal is to create utility and revenues for hPAL lockers but as explained above with a low emission, then the bribed amount will be lower if projects care about profitability. Additionally, since there isn’t any reference on bribes, hPAL lockers might have trouble knowing if interesting.</p>
+</blockquote>
+</aside>
+<p>Are you discovering how bootstrapping a project works? Yes, you need a starting line, it will never be obvious from round one. This has been the case for absolutely every successful product in DeFi. Alpha doesn’t lay bare in front of your eyes.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Projects could also avoid buy &amp; lock by bribing.</p>
+</blockquote>
+</aside>
+<p>This is litterally the description of vote incentives… What you seem to misunderstand is THIS IS IRRELEVANT TO THE SYSTEM. Projects do not farm PAL, they only control its allocation in a quest. Only voters get the PAL, and if they make money in bribes + farm more PAL, what will they do? likely lock it. That’s called aligning users.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Would hPAL lockers need to revote each week ?</li>
+<li>After which period can you switch a vote ?</li>
+<li>How can the implementation of a new sub-system be created ?</li>
+<li>Does it affect the max amount of emissions spent to EmissionAllocator ? (I guess)</li>
+<li>Could the EmissionManager handle two different types of emission (i.e gauges sub-system would probably require emissions/second or block, while a sub-system for grant budgets for example could distribute monthly) ?</li>
+</ul>
+</blockquote>
+</aside>
+<p>hPAL voters can vote weekly but their vote is sticky (they don’t have to revote weekly), and I’ll let <span class="mention" title="kogaroshi">@Kogaroshi</span> confirm the cooldown per vote.<br>
+A new sub-sytem can be created by coding it in solidity and creating a proposal to integrate it into Paladin on the forums. In theory, we will decide on the max emissions in total, and sub-systems would share it depending on their weekly allocation. Emissions trickle per block, so if you want a monthly budget, it trickles over a month.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>It would be more efficient for sure, but also quite complex with the current treasury state.</p>
+<p>Before considering distributing revenues to stakeholders, the focus should be about paying back the loans and building a stable treasury enabling it to pay third parties which are working/will work for the DAO.</p>
+<p>Considering this is highly unlikely to be achieved in the next 3 months - dev time of the tokenomics - not sure to follow, why push the proposal now especially if you believe it won’t work without ? (which is possible as it would then be fully dependant on PAL price &amp; emissions)</p>
+</blockquote>
+</aside>
+<p>We estimate that the debt will be fully paid back by end of year, so, at most 1 month after tokenomics launch. I’m not sure it is clear that we are rushing the proposal, we are presenting it after careful research and a fair discussion period.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>it’s missing some information to vote for a design proposal, such as the vesting duration, the minimum redeemable, if there is a possibility to bypass the vesting by doing “claim &amp; max lock” or something similar etc</p>
+</blockquote>
+</aside>
+<p>Again, this was willingly split into a different upcoming proposal to focus on passing the actual system so we can start developing it…</p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Third proposal for LOOT to decide where the real-yield will come from (Warlord fees to begin with, most likely) as well as the parameters of our custom boost system;</p>
+</blockquote>
+</aside>
+<p>So, just to be sure I udnerstand correctly:</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Risks about Paladin Quests budget &amp; farming revenues sustainability</li>
+</ul>
+</blockquote>
+</aside>
+<p>To be determined in the emission amount proposal?</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Complexity to add real yield to LOOT before end of the year</li>
+</ul>
+</blockquote>
+</aside>
+<p>Was never written nor de we intend to push for this to happen before</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Potential misalignment of involved parties</li>
+</ul>
+</blockquote>
+</aside>
+<p>Which is an inherent problem to gauge systems without vesting or alignment emission systems</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Several parameters to be discussed &amp; defined</li>
+</ul>
+</blockquote>
+</aside>
+<p>The topic of the 2 next tokenomics proposal.</p>
+<p>So, just to be clear, you aren’t against the system, you’re just worried about the actual parameters? If so, you’re in luck, we have the next few months to agree on them!</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Potential Safety Module contract similar to Aave SM Upgrade proposal with gauges on a wrapper to avoid dilution of the rewards created, and create an insurance for the protocol at the same time</li>
+</ul>
+</blockquote>
+</aside>
+<p>Paladin does not need an insurance layer, there is close to nothing to exploit in Quest since all users retain ownership of their gov tokens and we only manage rewards on a weekly basis.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>Modelisation of the strategic asset emission power capacity to reduce the Paladin Quest budget by voting on the gauges where the DAO holds POL by taking AIP-42 changes into account.</li>
+</ul>
+</blockquote>
+</aside>
+<p>This has nothing to do with this proposal, but is very relevant for the next Strategic asset management proposal.</p>
+<p>Thank you for all these questions, I am glad to see we aren’t that far off in how this system could work.</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2023-08-29T14:15:30.263Z">29 Aug 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>We could easily start with a system with low emissions and modify accordingly.</p>
+</blockquote>
+</aside>
+<p>Do you have estimations about this ?</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>The system described does not have gauges.</p>
+</blockquote>
+</aside>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>VF is built on top of a gauge that allocates the emissions in various sub-systems.</p>
+</blockquote>
+</aside>
+<p>Ah ?</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>There was no mention of a bribe market in the proposal</p>
+</blockquote>
+</aside>
+<p>I never said it was mentioned, but it is implied that hPAL holders can receive bribes for their emission power.</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Projects do not farm PAL, they only control its allocation in a quest. Only voters get the PAL</p>
+</blockquote>
+</aside>
+<p>They do if they vote for their own Quests</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>and if they make money in bribes + farm more PAL, what will they do? likely lock it.</p>
+</blockquote>
+</aside>
+<p>Maybe, or they might sell it, you being very optimistic but can’t predict that.</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>We estimate that the debt will be fully paid back by end of year, so, at most 1 month after tokenomics launch</p>
+</blockquote>
+</aside>
+<p>Hard to predict that too, seems unrealistic to pay back the full loans in a few months.</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Again, this was willingly split into a different upcoming proposal to focus on passing the actual system so we can start developing it…</p>
+</blockquote>
+</aside>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p><strong>Next steps:</strong></p>
+<ul>
+<li>Let governance decide on the actual system implementation (Vote Flywheel and LOOT);</li>
+<li>Second proposal on the total budget of the program, which is likely to be the largest DAO spending ever;</li>
+<li>Third proposal for LOOT to decide where the real-yield will come from (Warlord fees to begin with, most likely) as well as the parameters of our custom boost system;</li>
+<li>Finally, we will need to introduce a Quest whitelisting framework.</li>
+</ul>
+</blockquote>
+</aside>
+<p>From my understanding, the vesting terms are part of the system and should be included in this proposal since it’s about LOOT redeemability and VF system, as the two next proposals mentioned are on differrent topics, unless you count that as boost system parameters. In which case, weird to vote a system not fully explained and understood.</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>To be determined in the emission amount proposal?</p>
+</blockquote>
+</aside>
+<p>Splitting the proposals doesn’t fix the issue, but looking forward to see the solutions proposed for this issue.</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Paladin does not need an insurance layer, there is close to nothing to exploit in Quest since all users retain ownership of their gov tokens and we only manage rewards on a weekly basis.</p>
+</blockquote>
+</aside>
+<p>Every protocol has risks and can use insurance. Moreover, Paladin has several protocols including some which take users deposits, so yes it can make sense.</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="461">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>This has nothing to do with this proposal, but is very relevant for the next Strategic asset management proposal.</p>
+</blockquote>
+</aside>
+<p>Seems you already posted the next treasury management proposal, which proposes to reduce the PAL liquidity if I understood it correctly. The tokenomics associated liquidity risks then could be increased. Concerned by these proposals tbh but thanks for the answers.</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-35-treasury-management-7/460/"><span class="pn-l">Previous</span>PGM-35 Treasury Management #7</a><a class="pn next" href="../../../t/pgm-36-treasury-management-8/463/"><span class="pn-l">Next</span>PGM-36: Treasury Management #8</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

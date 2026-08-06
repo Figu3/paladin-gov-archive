@@ -1,0 +1,81 @@
+{
+ "users": [
+  {
+   "id": 81,
+   "username": "Starny",
+   "name": "Starny",
+   "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+   "title": "",
+   "last_seen_at": "2026-01-13T11:06:24.910Z"
+  },
+  {
+   "id": 1,
+   "username": "Figue",
+   "name": "Romain",
+   "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+   "title": "",
+   "last_seen_at": "2025-10-27T13:44:57.123Z"
+  },
+  {
+   "id": 171,
+   "username": "Mithras_Labs",
+   "name": "Mithras",
+   "avatar_template": "/user_avatar/gov.paladin.vote/mithras_labs/{size}/469_2.png",
+   "title": null,
+   "last_seen_at": "2025-09-05T10:40:58.977Z"
+  },
+  {
+   "id": 3,
+   "username": "Kogaroshi",
+   "name": null,
+   "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/85f322/{size}.png",
+   "title": null,
+   "last_seen_at": "2025-01-28T09:56:10.187Z"
+  }
+ ],
+ "about": {
+  "stats": {
+   "topics_last_day": 0,
+   "topics_7_days": 0,
+   "topics_30_days": 0,
+   "topics_count": 178,
+   "posts_last_day": 0,
+   "posts_7_days": 0,
+   "posts_30_days": 0,
+   "posts_count": 2203,
+   "users_last_day": 0,
+   "users_7_days": 0,
+   "users_30_days": 0,
+   "users_count": 164,
+   "active_users_last_day": 0,
+   "active_users_7_days": 0,
+   "active_users_30_days": 1,
+   "likes_last_day": 0,
+   "likes_7_days": 0,
+   "likes_30_days": 0,
+   "likes_count": 2322,
+   "participating_users_last_day": 0,
+   "participating_users_7_days": 0,
+   "participating_users_30_days": 0
+  },
+  "description": "Protectors of the equilibrium in the decision-making process of the future of finance",
+  "extended_site_description": "",
+  "banner_image": null,
+  "site_creation_date": "2021-11-10T13:23:18.788Z",
+  "title": "Paladin DAO",
+  "locale": "en",
+  "version": "2026.8.0-latest.1",
+  "https": true,
+  "can_see_about_stats": true,
+  "contact_url": "paladin.vote",
+  "contact_email": "starny@paladin.vote",
+  "moderator_ids": [],
+  "admin_ids": [
+   81,
+   1,
+   171,
+   3
+  ],
+  "category_moderators": []
+ }
+}

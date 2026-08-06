@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-44: Treasury Management #11 — Paladin Governance</title>
+<meta name="description" content="Summary: Implement an ETH-PAL liquidity pool on Arbitrum, replacing the current OHM-PAL pool. Context: The introduction of PAL on Arbitrum One has garnered significant interest fro">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-approved/28/">PGM - Approved</a>
+      <span class="code mono">PGM-44</span>
+    </div>
+    <h1>PGM-44: Treasury Management #11</h1>
+    <p class="tmeta mono">
+      04 December 2023 &middot;
+      20 posts &middot;
+      1060 views &middot;
+      9 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/65674860c5-278_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Albe</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-12-04T15:02:52.941Z">04 Dec 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Summary: Implement an ETH-PAL liquidity pool on Arbitrum, replacing the current OHM-PAL pool.</p>
+<p>Context:<br>
+The introduction of PAL on Arbitrum One has garnered significant interest from liquidity providers and traders seeking more cost-effective access to PAL. This proposal addresses the challenges identified from the existing pool’s deployment.</p>
+<p>Rationale:<br>
+The Paladin DAO has successfully engaged in liquidity farming through the PAL/OHM pool, gaining considerable benefits. However, the pairing with OHM has encountered issues:</p>
+<ul>
+<li>Balancer struggles to efficiently route PAL without requiring users to purchase OHM first, likely due to the pair’s unique nature.</li>
+<li>Pairing PAL with stablecoins and ETH on mainnet, while maintaining a unique pairing on L2s, complicates arbitrage and further fragments liquidity.</li>
+</ul>
+<p>Despite these challenges, the pool has yielded valuable insights:</p>
+<ul>
+<li>The 80/20 balancer pool format is effective, demanding minimal non-PAL token commitment from the DAO, thereby facilitating POL deployment and minimizing impermanent loss for LPs.</li>
+<li>L2 Balancer gauges, especially those boosted by Aura Finance, have been highly profitable for the DAO and LPs, aided by consistent Arbitrum incentives.</li>
+</ul>
+<p>This is why I propose to replace the existing 80/20 PAL/OHM pool with a new 80/20 PAL/ETH pool, reallocating liquidity from the PAL/OHM pool. This involves withdrawing POL from the current pool, exchanging OHM for ETH, and then redepositing ETH and PAL into the new pool. The benefits include:</p>
+<ul>
+<li>Resolving routing issues.</li>
+<li>Reducing toxic flow (arbitrage) caused by liquidity fragmentation, as a PAL/ETH pool already exists on mainnet.</li>
+<li>Retaining the advantageous 80/20 pool format.</li>
+<li>Enhancing PAL’s market correlation.</li>
+<li>Increasing the pool’s appeal by eliminating the exotic pairing.</li>
+<li>Tapping into the liquidity of what is likely Arbitrum’s most liquid token.</li>
+</ul>
+<p>I think it is worth mentioning that I have nothing against the previous OHM pairing, however, it is not ideal to keep it if the routing problems persist.</p>
+<p>Means:<br>
+There are no particular costs aside from the operational ones.</p></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-12-04T16:31:55.776Z">04 Dec 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><div class="poll" data-poll-status="open" data-poll-public="true" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><ul>
+<li data-poll-option-id="3b5de5b5de94fcfa815a43238ade643e">For</li>
+<li data-poll-option-id="90f00905354f08ec064f0eb09f9c6f65">Against</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/73a555d3b9-334_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">psybull</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-12-04T19:15:58.790Z">04 Dec 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Great move, I don’t want to hold any OHM and would rather have ETH exposure</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-12-05T08:20:59.279Z">05 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for this proposal !</p>
+<p>Make sense to switch back to an ETH pool, however would this new one be also eligible for the ARB rewards ?</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-12-05T08:50:44.665Z">05 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>It would be eligible</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/3b7597a1f6-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">yieldohmie</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-12-06T09:55:01.177Z">06 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>gm sers,</p>
+<p>ty for the proposal.</p>
+<p>I agree with the core of the proposal, with Olympus slowing down their Arbitrum expansion it makes the whole routing thesis not very efficient anymore.</p>
+<p>That being said, Olympus is still cooking, and a great treasury asset to be held.</p>
+<p>Instead of unwinding and liquidating the OHM position, my recommendation would be to bridge the $OHM back to Mainnet and deploy it as a cooler loan. This way you will also have instant liquidity available to create the new LP pairs and retain exposure to OHM.</p>
+<p>Cooler-Loans are non-liquidateable and have a fixed expiry of 121 days, with a 0.5% interest.<br>
+Loans can be extended with the same terms an arbitrary number of times into the future, meaning the borrowed amount does not need to be paid back every 121 days but instead only the accrued 0.5% interest. (In case of loan extension)<br>
+You can take out a loan at 95% LTV at a gOHM price of $2892 per gOHM.</p>
+<p>Here for more info: <a href="https://docs.olympusdao.finance/main/overview/cooler-loans/" class="inline-onebox" rel="noopener nofollow ugc">Cooler Loans | Olympus Docs</a></p>
+<p>Many DAO’s like TempleDAO already have it as a core asset in their treasury:</p><aside class="onebox twitterstatus" data-onebox-src="https://twitter.com/dcfgod/status/1730713172515139703">
+  <header class="source">
+
+      <a href="https://twitter.com/dcfgod/status/1730713172515139703" target="_blank" rel="noopener nofollow ugc">twitter.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <img src="../../../assets/a98f05923a-64630edc191243e5240afd16072465d12b9a36cc.jpeg" class="thumbnail onebox-avatar" data-dominant-color="36404E" width="48" height="48">
+<h4><a href="https://twitter.com/dcfgod/status/1730713172515139703" target="_blank" rel="noopener nofollow ugc">DCF GOD</a></h4>
+<div class="twitter-screen-name"><a href="https://twitter.com/dcfgod/status/1730713172515139703" target="_blank" rel="noopener nofollow ugc">@dcfgod</a></div>
+
+<div class="tweet">
+  <span class="tweet-description">the lads <a href="https://twitter.com/templedao" target="_blank" rel="noopener nofollow ugc">@templedao</a> did it again
+
+another up only month of 3.6% non-native token treasury growth with 0 emissions<div class="aspect-image-full-size" style="--aspect-ratio:166/500;"><img class="tweet-image" src="../../../assets/bba73312ae-f9b1586ab3f33bc5a3f39c4070eeecb49b075bfb_2_166x500.jpeg" data-dominant-color="E1C7A2" width="166" height="500"></div></span>
+</div>
+
+<div class="date">
+  <a href="https://twitter.com/dcfgod/status/1730713172515139703" class="timestamp" target="_blank" rel="noopener nofollow ugc">10:19 PM - 1 Dec 2023</a>
+
+    <span class="like">
+      <svg viewBox="0 0 512 512" width="14px" height="16px" aria-hidden="true">
+        <path d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"></path>
+      </svg>
+      74
+    </span>
+
+    <span class="retweet">
+      <svg viewBox="0 0 640 512" width="14px" height="16px" aria-hidden="true">
+        <path d="M629.657 343.598L528.971 444.284c-9.373 9.372-24.568 9.372-33.941 0L394.343 343.598c-9.373-9.373-9.373-24.569 0-33.941l10.823-10.823c9.562-9.562 25.133-9.34 34.419.492L480 342.118V160H292.451a24.005 24.005 0 0 1-16.971-7.029l-16-16C244.361 121.851 255.069 96 276.451 96H520c13.255 0 24 10.745 24 24v222.118l40.416-42.792c9.285-9.831 24.856-10.054 34.419-.492l10.823 10.823c9.372 9.372 9.372 24.569-.001 33.941zm-265.138 15.431A23.999 23.999 0 0 0 347.548 352H160V169.881l40.416 42.792c9.286 9.831 24.856 10.054 34.419.491l10.822-10.822c9.373-9.373 9.373-24.569 0-33.941L144.971 67.716c-9.373-9.373-24.569-9.373-33.941 0L10.343 168.402c-9.373 9.373-9.373 24.569 0 33.941l10.822 10.822c9.562 9.562 25.133 9.34 34.419-.491L96 169.881V392c0 13.255 10.745 24 24 24h243.549c21.382 0 32.09-25.851 16.971-40.971l-16.001-16z"></path>
+      </svg>
+      6
+    </span>
+</div>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p>Given the hardcoded cooler price is roughly 10% below gOHM market price + 5% LTV, you would miss out on $3300 worth ETH of liquidity.</p>
+<p>I think this is still worth it, as it’s a pretty cheap call option / carry trade on $OHM since is fully backed by sDAI which yields 5% per year.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/b03952f696-367_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">relwyn</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-12-06T16:18:58.028Z">06 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>One other datapoint for consideration would be the use of gOHM on Arb One verses the OHM that’s used today.  OHM liquidity on Arb One is thin but there is 700k of gOHM liquidity available and tied into stable pairs.  This may make sense to utilize if an gOHM based pairing is maintained.  On mainnet, both ERC20’s are fully liquid.</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/be74cd9c91-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Trantor</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2023-12-08T08:13:45.458Z">08 Dec 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>This proposal has a lot of benefits and of course some risks. Liquidating the OHM may come with some risks to your friendship with them and so may not be ideal.<br>
+Whilst the 80/20 option on Balancer is likely to generate some significant returns in the form of incentives, I would think there may be some benefit to increasing the options and spread of your liquidity on Arbitrum more broadly. The 110K on Balancer currently is a small deposit but if you were to consider a 50K deposit on Bal/Aura and a similar sized deposit on RAMSES exchange, it would be instructive to see where the majority of trades route through and how the benefit compare.<br>
+The 80/20 model is good, but to be honest, a pool on RAMSES can be set up with the same weights if desired and your users will then have the option of experimenting with concentrated Liquidity pools.</p>
+<p>I might also add, that you already have great exposure with BAL/Aura and that this can continue with part of your LP, a matching deposit on RAMSES would open a new community with a friendly protocol who will assist in ensuring that your pool gets attention through options such as bribe matching or partner NFT.</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/be74cd9c91-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Trantor</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2023-12-08T08:15:11.393Z">08 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>happy to open a discussion to look at these options. We could get you set up with a pool in under 24 hours if the community wanted.</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2023-12-08T09:12:08.283Z">08 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I do think the DAO could think to move some liquidity into Ramses at some point but this feels totally out of scope in this specific proposal. First, splitting it right now would fragment liquidity even more, which is something we’d be better off avoiding.<br>
+It also means that we would need an incentive budget for Ramses incentives, which we isn’t under the voted purview. Additionally, Quest isn’t on Ramses yet (but it’s coming) which means we would lose our nudge, and even worse potentially use a competing platform, all while being unable to recoup part of the budget since we will be a new a minority player in the incentive game there.</p>
+<p>Imo, better focus on the actual way to enhance liquidity on Balancer now and then once routing issues are fixed and Quest becomes compatible with more AMMs, consider them</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2023-12-08T09:14:16.333Z">08 Dec 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>That seems like a really efficient solution, as it stays in line with the idea of the DAO growing its treasury in decentralized assets, which will likely become an important aspect of treasury management over the coming years</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/dd64b8b04e-335_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Bozo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2023-12-08T15:14:44.157Z">08 Dec 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Yes, but do we have enough OHM for it to be profitable to carry out these transactions on the mainnet? If I understand correctly, we will need to bridge back to the mainnet, take out a loan, send DAI or another stablecoin back to Arbitrum, and every 121 days pay interest on the mainnet. Gas fees will likely increase with the market picking up again.</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/be74cd9c91-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Trantor</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2023-12-08T22:16:29.215Z">08 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I think you are correct. The proposal is probably out of scope based on what you have in the proposal above. I would add though, that a relatively small deposit of POL would enable you to compare and contrast trade efficiency with your larger deposit on Balancer and determine if this is an option that the DAO would like to pursue.<br>
+More notably, the RAMSES team would be able to provide some starting benefits to enable a deployment there and some co-marketing. I will leave it there. I simply want to leave the door open as I am a big fan of what PAL does and want to ensure that this is successful.</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/1569f201ee-325_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xmemorygrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2023-12-11T05:45:38.394Z">11 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thank you for this proposal ! Move to ETH makes sense to have an easier access to PAL. I am supportive of this proposal.</p></div>
+</li><li class="post" id="post-15">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-15">#15</a>
+      <time datetime="2023-12-11T12:09:17.408Z">11 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Still we’re talking about 200$ at most for a 50k$ LP, we’re probably just losing more per month in trading volume because of the current routing.</p>
+<p>I’d like to also add two more items to this PGM:</p>
+<ol>
+<li>
+<p>Give the Council rights to swap from yCRV to CRV when the peg is good enough in order to prepare for Loan Repayment with Mimo Labs;</p>
+</li>
+<li>
+<p>Approve the bridging of 100,000 PAL to Arbitrum from the vote incentive budget in order to start creating L2 Quests for Paladin;</p>
+</li>
+</ol>
+<p>Both should be non-controversial but we do need governance approval with the current setup</p></div>
+</li><li class="post" id="post-16">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-16">#16</a>
+      <time datetime="2023-12-13T22:20:16.315Z">13 Dec 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Trantor" data-post="8" data-topic="511">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/26e40b09b6-48.png" class="avatar"> Trantor:</div>
+<blockquote>
+<p>I might also add, that you already have great exposure with BAL/Aura and that this can continue with part of your LP, a matching deposit on RAMSES would open a new community with a friendly protocol who will assist in ensuring that your pool gets attention through options such as bribe matching or partner NFT.</p>
+</blockquote>
+</aside>
+<p>Gm ! Agree that Ramses should be considered, especially if there are some partnership opportunities. Do you have any idea of the veNFT size currently allocated to partners ?<br>
+This could help estimate the emission power &amp; the share that Paladin would have according to DeFiWars.</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="511">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Additionally, Quest isn’t on Ramses yet (but it’s coming) which means we would lose our nudge, and even worse potentially use a competing platform, all while being unable to recoup part of the budget since we will be a new a minority player in the incentive game there.</p>
+</blockquote>
+</aside>
+<p>Potentially with a veNFT, it might be enough to kickstart a side pool without bribing at first, at least until Quest is available for ve3,3 designs.</p>
+<aside class="quote no-group" data-username="Figue" data-post="15" data-topic="511">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Still we’re talking about 200$ at most for a 50k$ LP, we’re probably just losing more per month in trading volume because of the current routing.</p>
+</blockquote>
+</aside>
+<p>Agree, this looks interesting with important holdings but we have too little OHM imo</p>
+<aside class="quote no-group" data-username="Figue" data-post="15" data-topic="511">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Give the Council rights to swap from yCRV to CRV when the peg is good enough in order to prepare for Loan Repayment with Mimo Labs;</p>
+</blockquote>
+</aside>
+<p>Agree but considering the amount, and since the peg is not the only metric to consider, it might make sense to do a specific proposal for it (I thought you were doing it). Otherwise, adding more details such as a CRV price above which we can sell is also important imo.</p>
+<aside class="quote no-group" data-username="Figue" data-post="15" data-topic="511">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Approve the bridging of 100,000 PAL to Arbitrum from the vote incentive budget in order to start creating L2 Quests for Paladin;</p>
+</blockquote>
+</aside>
+<p>I support this, looking forward to see the first Paladin Quests on L2 <img src="../../../assets/82fd2b05e9-fire.png" title=":fire:" class="emoji" alt=":fire:" loading="lazy" width="20" height="20"></p></div>
+</li><li class="post" id="post-17">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-17">#17</a>
+      <time datetime="2023-12-14T09:27:06.427Z">14 Dec 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Ok, will push the proposal tomorrow if no other comment arises, with several options:</p>
+<ul>
+<li>Move PoL to PAL/ETH</li>
+<li>Move PoL via a Cooler Loan</li>
+<li>Move PoL to PAL/ETH + L2 rewards</li>
+<li>Move PoL via a Cooler Loan + L2 rewards</li>
+<li>Don’t move PoL</li>
+</ul>
+<p>Will push another proposal when I have time for yCRV.</p></div>
+</li><li class="post" id="post-18">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-18">#18</a>
+      <time datetime="2023-12-15T13:21:09.761Z">15 Dec 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="17" data-topic="511">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<ul>
+<li>Move PoL to PAL/ETH</li>
+<li>Move PoL via a Cooler Loan</li>
+<li>Move PoL to PAL/ETH + L2 rewards</li>
+<li>Move PoL via a Cooler Loan + L2 rewards</li>
+<li>Don’t move PoL</li>
+</ul>
+</blockquote>
+</aside>
+<p><a href="https://signal.paladin.vote/#/proposal/0xd4d602baa6a4b699241a224124d07168b1acfe1c410c0fd2c80f62c5670b168f" class="onebox" target="_blank" rel="noopener">https://signal.paladin.vote/#/proposal/0xd4d602baa6a4b699241a224124d07168b1acfe1c410c0fd2c80f62c5670b168f</a></p></div>
+</li><li class="post" id="post-19">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-19">#19</a>
+      <time datetime="2023-12-15T13:39:09.698Z">15 Dec 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum PGM-44: 733 927 votes</p>
+<p><img src="../../../assets/5a7310da2a-07761dc210caa99e4cc28d21b469a51b20d0714c.png" alt="image" data-base62-sha1="140p7uFcH85RlUq7jdNPMEW8OYs" width="488" height="188"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,4 892 847,44
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,489 285
+PGM,15,00%,733 927
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li><li class="post" id="post-20">
+  <div class="post-head">
+    <img class="av" src="../../../assets/be74cd9c91-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Trantor</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-20">#20</a>
+      <time datetime="2023-12-18T08:20:06.062Z">18 Dec 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Yes I have a very good idea of what partners have and am happy to discuss with you guys.</p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-43-treasury-management-10/510/"><span class="pn-l">Previous</span>PGM-43 Treasury Management #10</a><a class="pn next" href="../../../t/pgm-45-mithras-labs-q1-24-budget-request/516/"><span class="pn-l">Next</span>PGM-45: Mithras Labs Q1-24 Budget Request</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

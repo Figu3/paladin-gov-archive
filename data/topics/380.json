@@ -1,0 +1,1360 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 1084,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-02-10T10:02:27.025Z",
+    "cooked": "<p>Dear community,<br>\nThis update is another step forward for Paladin\u2019s growth.</p>\n<p><strong>Context</strong>:<br>\nThe Paladin team and community has always been dedicated to decentralization and innovation, and the creation of a legal wrapper for the Paladin DAO is a natural next step in order to continue to grow while ensuring that the DAO is the primary beneficiary of the future developments.</p>\n<p>This structuring constitutes a major challenge for our future prospects, as much with our community as with regulators. In the next few posts (and proposals) we will detail our ambitions with the highest possible transparency.</p>\n<p>The vision we carry for improving governance in DeFi tends to be long-term and will not be fully successful without consideration of the following underlying regulatory assumptions:</p>\n<ol>\n<li>\n<p><strong>Liability of DAO participants.</strong> Evolving regulatory debates in Europe and the United-States (e.g Ooki DAO case, Alexey Pertsev held in detention for his role in Tornado Cash) expose the core team and hPAL token holders to significant regulatory risk, including the risk of being considered as an unincorporated entity (i.e. de facto company).</p>\n</li>\n<li>\n<p><strong>Intellectual property protection</strong>. The applications deployed and governed by Paladin DAO are not protected and are exposed to risks of industrial theft by its competitors.</p>\n</li>\n<li>\n<p><strong>Contractualization of agreements between DAO and third parties</strong>. The DAO does not currently have an ad hoc vehicle acting in the general interest of the DAO in the real world in an appropriate manner, so it cannot act in a formalized manner by contracting with more institutional actors.</p>\n</li>\n</ol>\n<p><strong>Rationale:</strong></p>\n<p>With this in mind, the proposed legal wrapper, called the \u201cPaladin Association\u201d, will have two main roles:</p>\n<ol>\n<li>Being the legal owner of various IP elements (such as trademark, logos, domain name, and code) that are ultimately the property of the entire DAO. As such, the legal wrapper would serve as a \u201csteward\u201d/\u201dguardian\u201d/\u201dsafekeeper\u201d of these assets, owning them \u201cin trust\u201d for the DAO.</li>\n<li>Enter into legal agreements with third parties (such as contributors or partners), and reduce their liability by providing them with written and enforceable agreements.</li>\n</ol>\n<p><strong>What is the value of this legal wrapper for Paladin?</strong></p>\n<p>Paladin\u2019s legal wrapper is an ad hoc legal entity. It has its own identity and legal personality - in parallel to the DAO which has no legal nature (at least in France) and acts as a protocol.</p>\n<p>The legal wrapper is not the DAO. The legal wrapper does not \u201cown\u201d the DAO or its on-chain assets (such as the treasury). The holders of hPAL do not automatically become members of the legal wrapper. The legal wrapper is only a tool to improve the decentralization and resilience of Paladin.</p>\n<p>The legal wrapper can thus be used by the DAO to manage activities that cannot be done on-chain, such as hiring developers, securing code, maintaining the main front-end and marketing alternative front-ends, awarding grants, and entering into legal agreements with more institutional players. It can also be used to hold and manage assets outside the chain, such as a portion of the PAL or strategic assets, intellectual property rights, trademarks, domain names, etc. Finally, the legal wrapper protects DAO members and multi-sig controllers from liabilities related to their daily activity.</p>\n<p>The main objective of the Paladin Association is to act in the general interest of the hPAL holders, ensuring that the DAO continues to operate in a transparent and decentralized manner while also providing legal protection to the community.</p>\n<p><strong>Structure of the Paladin Legal Wrapper:</strong></p>\n<p>The legal form chosen for the Paladin Association is an ad hoc Association under French law. We chose France considering the fact that the IT development company of the core team \u2014 <a href=\"https://www.societe.com/societe/mithras-labs-897947040.html\">Mithras Labs</a> \u2014 is already established in France and that it is a precursor country regarding crypto-assets regulation.</p>\n<p>The Association will be an association under the <a href=\"https://www.associations.gouv.fr/la-loi-du-1er-juillet-1901-et-la-liberte-d-association.html\">French law of 1901</a>.</p>\n<p>The proposed bylaws of the legal entity will be available shortly in the comments and will remain accessible to all.</p>\n<p>In the same vein, the governance mechanisms of the DAO will be embedded in the internal governance mechanisms of the Paladin Association, which is unprecedented to date. More detailed documentation on the Paladin architecture will be presented soon.</p>\n<p><strong>Purpose and Control of the Legal Wrapper:</strong></p>\n<p>The Association is organized through its bylaws, which establish its purpose and the powers of Association members who act in the interest of the DAO.</p>\n<p>Members of the Association are responsible for managing the Association in accordance with the terms of its bylaws. They are subject to general obligations, including the duty to always act honestly and in the best interest of the DAO. Mechanisms in the bylaws will seek to ensure that the Members uphold in their votes and their behavior the decisions made by the DAO through the community proposals on the forum and Snapshot. Members of the Association may use crypto-assets transferred by the DAO for any purpose that supports the objectives of the DAO. Members of the Association are allowed to receive compensation for their roles for the benefit of the DAO, as long as the compensation is approved by the hPAL token holders.</p>\n<p>Making the right choices for the structure and management of the Paladin Association is important as in the future it may hold and manage certain strategic assets of the DAO - after a formal process to transfer assets to the legal vehicle for a specific purpose.</p>\n<p>With respect to the powers of the Association\u2019s members, the Association\u2019s bylaws will limit the power of the managers to hold and administer tokens and intellectual property held by the legal vehicle, conclude certain transactions (below a certain threshold which will be specified in the bylaws), and perform certain other actions. As a general rule, the management of the Association will not be allowed to make significant commitments or decisions (such as entering into strategic agreements with partners, hiring contributors above a certain amount, selling strategic assets, etc.) without the prior consent of the DAO.</p>\n<p>Finally, the DAO may, at any time, propose the replacement of the Association\u2019s managers if it deems it necessary.</p>\n<p>In any case, if the regulatory context in France becomes hostile to DeFi and DAOs, the Association will retain the ability to disband itself and transfer all its assets to another non-profit organization or foundation based abroad.</p>\n<p><strong>Next steps:</strong></p>\n<ul>\n<li>Publish a draft of association statutes</li>\n<li>Vote a PIP to validate the model association</li>\n<li>Introduce the list of founding / honorary members (anyone with hPAL can become a member of the association)</li>\n<li>Create the legal entity</li>\n<li>Elect representatives</li>\n</ul>\n<p>We remain available in the forum to obtain any recommendations on this legal wrapper or to give you any useful information. <a class=\"mention\" href=\"/u/hu_bo\">@hu_bo</a>, the lead on the topic internally will give more context in case of any questions.</p>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2023-03-17T14:18:28.097Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 280,
+    "reads": 25,
+    "readers_count": 24,
+    "score": 1625.0,
+    "yours": false,
+    "topic_id": 380,
+    "topic_slug": "pip-10-creating-legal-wrapper-for-paladin",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 4,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://www.societe.com/societe/mithras-labs-897947040.html",
+      "internal": false,
+      "reflection": false,
+      "title": "MITHRAS LABS (PARIS 15) Chiffre d'affaires, r\u00e9sultat, bilans sur SOCIETE.COM - 897947040",
+      "clicks": 11
+     },
+     {
+      "url": "https://www.associations.gouv.fr/la-loi-du-1er-juillet-1901-et-la-liberte-d-association.html",
+      "internal": false,
+      "reflection": false,
+      "title": "La loi du 1er Juillet 1901 et la libert\u00e9 d'association | Associations.gouv.fr",
+      "clicks": 1
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pgm-xx-treasury-management-5/407",
+      "internal": true,
+      "reflection": true,
+      "title": "PGM-XX: Treasury Management #5",
+      "clicks": 1
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pip-xx-election-of-the-paladin-association-co-presidents/401",
+      "internal": true,
+      "reflection": true,
+      "title": "PIP-XX: Election of the Paladin Association Co-Presidents",
+      "clicks": 1
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pip-xx-election-of-the-paladin-association-treasurer/400",
+      "internal": true,
+      "reflection": true,
+      "title": "PIP-XX: Election of the Paladin Association Treasurer",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 11
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-10-creating-legal-wrapper-for-paladin/380/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 11
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 11,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1085,
+    "name": "",
+    "username": "Salome",
+    "avatar_template": "/user_avatar/gov.paladin.vote/salome/{size}/44_2.png",
+    "created_at": "2023-02-11T06:16:25.275Z",
+    "cooked": "<p>Super happy to see this moving forward thanks <a class=\"mention\" href=\"/u/figue\">@Figue</a> for kickstarting this initiative. I think this is a very positive step forward for the growth of Paladin, and I also believe it will open new doors for adding more value to the DAO! Following the latest regulatory developments, it feels to me that this is also great timing to try to address legal uncertainty surrounding the DAO while at the same time ensuring even further decentralization, creating new growth opportunities for Paladin, and leading by example.</p>\n<p>Choosing a french association as a \u201clegal wrapper\u201d allows the DAO to access a broader range of products and services outside blockchains, protects its members from liabilities, ensures IP rights, and introduces new business development opportunities.</p>\n<p>After the Paladin association is incorporated, it is crucial to still actively keep an eye on the regulatory environment in France, in case changes are recommended at a later stage.<br>\nIt\u2019s also crucial to ensure that the powers of the Association\u2019s members are limited, that they act in the best interest of the DAO and the community, and that the actions of the association do not violate French laws.</p>\n<p>Seems that the team is approaching this decision with caution and ensuring that all necessary measures are taken to protect the entire Paladin ecosystem.</p>\n<p>I would love to see a diverse member base of the Paladin Association, a clear framework in case of \u201cdisputes\u201d, clear communication, documentation and reporting of all association activities to the DAO, and last but not least include in the board of the association an \u201cEthics\u201d director.</p>",
+    "post_number": 2,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2023-02-11T06:16:25.275Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 2,
+    "reads": 22,
+    "readers_count": 21,
+    "score": 179.4,
+    "yours": false,
+    "topic_id": 380,
+    "topic_slug": "pip-10-creating-legal-wrapper-for-paladin",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 5
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 28,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-10-creating-legal-wrapper-for-paladin/380/2",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 5
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 5,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1087,
+    "name": "SKM",
+    "username": "SKM",
+    "avatar_template": "/user_avatar/gov.paladin.vote/skm/{size}/258_2.png",
+    "created_at": "2023-02-15T14:37:17.313Z",
+    "cooked": "<p>Legal wrappers for DAO\u2019s could also be Swiss associations.</p>\n<p>Switzerland enjoys a splendid reputation. With the famous Crypto Valley, Switzerland is known worldwide for its strong crypto reputation and community.</p>\n<p>In addition, many blockchain projects set up their foundation there.</p>",
+    "post_number": 3,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2023-02-15T14:37:17.313Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 1,
+    "reads": 19,
+    "readers_count": 18,
+    "score": 88.8,
+    "yours": false,
+    "topic_id": 380,
+    "topic_slug": "pip-10-creating-legal-wrapper-for-paladin",
+    "display_username": "SKM",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 165,
+    "hidden": false,
+    "trust_level": 0,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-10-creating-legal-wrapper-for-paladin/380/3",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1088,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-02-16T23:39:10.224Z",
+    "cooked": "<p>For sure! We\u2019ve identified several pros and cons. The reasons why Switzerland is only our second choice right now are the following:</p>\n<ul>\n<li>Cost of administration is way higher vs similar legal entity in France;</li>\n<li>We have no one in the team in Switzerland, and no internal knowledge of Swiss law (which the core team does in France);</li>\n<li>There are interesting reputational advantages to develop Paladin in France, especially since the initial dev company is also there, in Swiss there already are a ton of high profile projects;</li>\n<li>To my knowledge, the administrative process are longer in Switzerland, and in case of a need to move the wrapper around, we will be less reactive with a swiss entity</li>\n</ul>",
+    "post_number": 4,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2023-02-16T23:39:10.224Z",
+    "reply_count": 0,
+    "reply_to_post_number": 3,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 18,
+    "readers_count": 17,
+    "score": 33.6,
+    "yours": false,
+    "topic_id": 380,
+    "topic_slug": "pip-10-creating-legal-wrapper-for-paladin",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 165,
+     "username": "SKM",
+     "name": "SKM",
+     "avatar_template": "/user_avatar/gov.paladin.vote/skm/{size}/258_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-10-creating-legal-wrapper-for-paladin/380/4",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1091,
+    "name": "Hugo",
+    "username": "hu_bo",
+    "avatar_template": "/user_avatar/gov.paladin.vote/hu_bo/{size}/257_2.png",
+    "created_at": "2023-02-21T08:15:50.076Z",
+    "cooked": "<p>Dear community,</p>\n<p>We are delighted to introduce the first version of the <a href=\"https://docs.google.com/document/d/15T4hbA-bFQIW8lZnFaYFMJlJ-ImuaStXfKme6IGMXvQ/edit\" rel=\"noopener nofollow ugc\">Paladin Association statutes</a>, which focus on the elements we mentioned above. We have made an effort to integrate the DAO directly into the governance mechanisms of the Association to ensure it represents the general interest of the protocol.</p>\n<p>These statutes will soon be voted on and validated by the DAO before being registered in France. Note that we will have to file these statutes in French at the Companies Register but to make it more accessible, we have translated it in English. It is therefore possible that some formal differences may appear but they will not change the substance of the document.</p>\n<p>Until the vote, we would be delighted to receive your feedback and recommendations. So please do not hesitate to ask questions and give your opinion.</p>\n<p>We look forward to your feedback with <a class=\"mention\" href=\"/u/figue\">@figue</a>!</p>",
+    "post_number": 5,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2023-02-21T08:15:50.076Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 2,
+    "reads": 15,
+    "readers_count": 14,
+    "score": 93.0,
+    "yours": false,
+    "topic_id": 380,
+    "topic_slug": "pip-10-creating-legal-wrapper-for-paladin",
+    "display_username": "Hugo",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://docs.google.com/document/d/15T4hbA-bFQIW8lZnFaYFMJlJ-ImuaStXfKme6IGMXvQ/edit",
+      "internal": false,
+      "reflection": false,
+      "title": "2023-02 - Paladin - Paladin DAO statutes [EN] - Google Docs",
+      "clicks": 25
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 164,
+    "hidden": false,
+    "trust_level": 1,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-10-creating-legal-wrapper-for-paladin/380/5",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1108,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-03-06T08:19:00.826Z",
+    "cooked": "<p>Vote will start end of day</p>",
+    "post_number": 6,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2023-03-06T08:19:00.826Z",
+    "reply_count": 0,
+    "reply_to_post_number": 5,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 14,
+    "readers_count": 13,
+    "score": 32.8,
+    "yours": false,
+    "topic_id": 380,
+    "topic_slug": "pip-10-creating-legal-wrapper-for-paladin",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 164,
+     "username": "hu_bo",
+     "name": "Hugo",
+     "avatar_template": "/user_avatar/gov.paladin.vote/hu_bo/{size}/257_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-10-creating-legal-wrapper-for-paladin/380/6",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1115,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-03-07T11:31:03.113Z",
+    "cooked": "<p>Vote is up: <a href=\"https://signal.paladin.vote/#/proposal/0x644623e4fb4a4d40b5bb101dbc126f028c3e17d143a5d4944d4e88b027250236\" class=\"inline-onebox\">Snapshot</a></p>",
+    "post_number": 7,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2023-03-07T11:31:03.113Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 14,
+    "readers_count": 13,
+    "score": 37.8,
+    "yours": false,
+    "topic_id": 380,
+    "topic_slug": "pip-10-creating-legal-wrapper-for-paladin",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://signal.paladin.vote/#/proposal/0x644623e4fb4a4d40b5bb101dbc126f028c3e17d143a5d4944d4e88b027250236",
+      "internal": false,
+      "reflection": false,
+      "title": "Snapshot",
+      "clicks": 8
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-10-creating-legal-wrapper-for-paladin/380/7",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1117,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2023-03-07T21:41:20.674Z",
+    "cooked": "<p>Quorum PIP-10: 717 688 votes</p>\n<p><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/1203ad161a95e06ad0020a03f7f7a08a13cad0bd.png\" alt=\"image\" data-base62-sha1=\"2zmtaF49veuxIy6Gu74bE30Gyux\" width=\"404\" height=\"152\"></p>\n<aside class=\"onebox googledocs\" data-onebox-src=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\">\n  <header class=\"source\">\n\n      <a href=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\" target=\"_blank\" rel=\"noopener nofollow ugc\">docs.google.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <a href=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\" target=\"_blank\" rel=\"noopener nofollow ugc\"><span class=\"googledocs-onebox-logo g-sheets-logo\"></span></a>\n\n<h3><a href=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\" target=\"_blank\" rel=\"noopener nofollow ugc\">Paladin DAO Quorums &amp;amp; Gov Framework</a></h3>\n\n<p>Quorum / Category\n\n\nhttps://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6\nhPAL Supply,3\u202f588\u202f442,22\nProposal Category,Quorum %,hPAL Needed for Quorum \nPIR,10,00%,358\u202f844\nPGM,15,00%,538\u202f266\nPIP,20,00...</p>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n",
+    "post_number": 8,
+    "post_type": 1,
+    "posts_count": 8,
+    "updated_at": "2023-03-07T21:41:20.674Z",
+    "reply_count": 0,
+    "reply_to_post_number": 7,
+    "quote_count": 0,
+    "incoming_link_count": 2,
+    "reads": 12,
+    "readers_count": 11,
+    "score": 12.4,
+    "yours": false,
+    "topic_id": 380,
+    "topic_slug": "pip-10-creating-legal-wrapper-for-paladin",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing",
+      "internal": false,
+      "reflection": false,
+      "title": "Paladin DAO Quorums & Gov Framework - Google Sheets",
+      "clicks": 4
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "reply_to_user": {
+     "id": 1,
+     "username": "Figue",
+     "name": "Romain",
+     "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pip-10-creating-legal-wrapper-for-paladin/380/8",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   1084,
+   1085,
+   1087,
+   1088,
+   1091,
+   1108,
+   1115,
+   1117
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1273
+  ],
+  [
+   2,
+   1272
+  ],
+  [
+   3,
+   1268
+  ],
+  [
+   4,
+   1267
+  ],
+  [
+   5,
+   1262
+  ],
+  [
+   6,
+   1249
+  ],
+  [
+   7,
+   1248
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [
+  {
+   "id": 11,
+   "name": "regulatory",
+   "slug": "regulatory"
+  }
+ ],
+ "tags_descriptions": {},
+ "fancy_title": "PIP-10: Creating legal wrapper for Paladin",
+ "id": 380,
+ "title": "PIP-10: Creating legal wrapper for Paladin",
+ "posts_count": 8,
+ "created_at": "2023-02-10T10:02:26.942Z",
+ "views": 1521,
+ "reply_count": 3,
+ "like_count": 28,
+ "last_posted_at": "2023-03-07T21:41:20.674Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "pip-10-creating-legal-wrapper-for-paladin",
+ "category_id": 26,
+ "word_count": 1779,
+ "deleted_at": null,
+ "user_id": 1,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": null,
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_380",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 8,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 5,
+ "show_read_indicator": false,
+ "thumbnails": null,
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PIP-2 : Paladin Constitution Draft (Formerly PCM-0)",
+   "id": 53,
+   "title": "PIP-2 : Paladin Constitution Draft (Formerly PCM-0)",
+   "slug": "pip-2-paladin-constitution-draft-formerly-pcm-0",
+   "posts_count": 11,
+   "reply_count": 5,
+   "highest_post_number": 12,
+   "image_url": null,
+   "created_at": "2021-11-22T19:54:56.222Z",
+   "last_posted_at": "2023-01-03T13:25:52.621Z",
+   "bumped": true,
+   "bumped_at": "2023-01-03T13:25:52.621Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 33,
+   "views": 1327,
+   "category_id": 26,
+   "featured_link": null,
+   "op_like_count": 17,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 75,
+      "username": "fig",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/fig/{size}/98_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 16,
+      "username": "jakelynch",
+      "name": "Jake Lynch",
+      "avatar_template": "/user_avatar/gov.paladin.vote/jakelynch/{size}/34_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-69:Establishing Trevee Legal Wrapper via Cayman Foundation",
+   "id": 638,
+   "title": "PGM-69:Establishing Trevee Legal Wrapper via Cayman Foundation",
+   "slug": "pgm-69-establishing-trevee-legal-wrapper-via-cayman-foundation",
+   "posts_count": 21,
+   "reply_count": 14,
+   "highest_post_number": 21,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/cdbe5170249f68a661a4428a04a0d496e32088dc_2_1024x528.png",
+   "created_at": "2025-07-17T02:46:33.423Z",
+   "last_posted_at": "2025-08-28T20:36:56.675Z",
+   "bumped": true,
+   "bumped_at": "2025-08-28T20:36:56.675Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [
+    {
+     "id": 5,
+     "name": "budget",
+     "slug": "budget"
+    }
+   ],
+   "tags_descriptions": {},
+   "like_count": 7,
+   "views": 290,
+   "category_id": 21,
+   "featured_link": null,
+   "op_like_count": 1,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 234,
+      "username": "FrontierPartners.ky",
+      "name": "Rapha - Frontier Partners",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/f/8797f3/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 226,
+      "username": "2beornot2be",
+      "name": "2beornot2be",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/57b2e6/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 160,
+      "username": "0xtekgrinder",
+      "name": "0xtekgrinder",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xtekgrinder/{size}/235_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Welcome to the Realm!",
+   "id": 7,
+   "title": "Welcome to the Realm!",
+   "slug": "welcome-to-the-realm",
+   "posts_count": 3,
+   "reply_count": 0,
+   "highest_post_number": 8,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/ab29e2c25eae2b7abdf1a0429264b60ddcb2ddcd_2_1024x537.png",
+   "created_at": "2021-11-10T13:23:41.688Z",
+   "last_posted_at": "2021-11-15T16:23:24.915Z",
+   "bumped": true,
+   "bumped_at": "2021-11-15T16:24:07.982Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": true,
+   "unpinned": null,
+   "excerpt": "Welcome to the Paladin\u2019s Realm traveler! \nHere, you can find thought provoking, engaging discussion on dGov (decentralized governance), DeFi (decentralized finance), and everything related to the (Paladin) Realm! \nYou wi&hellip;",
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 3,
+   "views": 1082,
+   "category_id": 24,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": -1,
+      "username": "system",
+      "name": "system",
+      "avatar_template": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/9df1ecd4bf9effb48d46a79a3a40b57f360e5372.png",
+      "admin": true,
+      "moderator": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Delegate Intros",
+   "id": 21,
+   "title": "Delegate Intros",
+   "slug": "delegate-intros",
+   "posts_count": 19,
+   "reply_count": 5,
+   "highest_post_number": 21,
+   "image_url": null,
+   "created_at": "2021-11-12T19:17:59.355Z",
+   "last_posted_at": "2023-10-22T18:58:12.416Z",
+   "bumped": true,
+   "bumped_at": "2023-10-22T18:58:12.416Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": true,
+   "unpinned": null,
+   "excerpt": "Where delegates can introduce themselves.",
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 87,
+   "views": 3228,
+   "category_id": 8,
+   "featured_link": null,
+   "op_like_count": 6,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 187,
+      "username": "alex_eth",
+      "name": "alex_eth",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alex_eth/{size}/323_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 188,
+      "username": "0xmemorygrinder",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xmemorygrinder/{size}/325_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 160,
+      "username": "0xtekgrinder",
+      "name": "0xtekgrinder",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xtekgrinder/{size}/235_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PCM 2 : Constitution Draft Upgrade",
+   "id": 193,
+   "title": "PCM 2 : Constitution Draft Upgrade",
+   "slug": "pcm-2-constitution-draft-upgrade",
+   "posts_count": 3,
+   "reply_count": 0,
+   "highest_post_number": 3,
+   "image_url": null,
+   "created_at": "2022-03-23T20:37:56.771Z",
+   "last_posted_at": "2022-04-18T22:39:17.078Z",
+   "bumped": true,
+   "bumped_at": "2022-04-18T22:39:17.078Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 2,
+   "views": 611,
+   "category_id": 13,
+   "featured_link": null,
+   "op_like_count": 2,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 102,
+      "username": "Roald",
+      "name": "Roald",
+      "avatar_template": "/user_avatar/gov.paladin.vote/roald/{size}/129_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 111,
+      "username": "dwidoo",
+      "name": "",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/ed8c4c/{size}.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 1,
+    "username": "Figue",
+    "name": "Romain",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "post_count": 4,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "admin": true,
+    "trust_level": 4
+   },
+   {
+    "id": 164,
+    "username": "hu_bo",
+    "name": "Hugo",
+    "avatar_template": "/user_avatar/gov.paladin.vote/hu_bo/{size}/257_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 1
+   },
+   {
+    "id": 31,
+    "username": "Dydymoon",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 165,
+    "username": "SKM",
+    "name": "SKM",
+    "avatar_template": "/user_avatar/gov.paladin.vote/skm/{size}/258_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 0
+   },
+   {
+    "id": 28,
+    "username": "Salome",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/salome/{size}/44_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   }
+  ],
+  "created_by": {
+   "id": 1,
+   "username": "Figue",
+   "name": "Romain",
+   "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+  },
+  "last_poster": {
+   "id": 31,
+   "username": "Dydymoon",
+   "name": "",
+   "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+  },
+  "links": [
+   {
+    "url": "https://docs.google.com/document/d/15T4hbA-bFQIW8lZnFaYFMJlJ-ImuaStXfKme6IGMXvQ/edit",
+    "title": "2023-02 - Paladin - Paladin DAO statutes [EN] - Google Docs",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 25,
+    "user_id": 164,
+    "domain": "docs.google.com",
+    "root_domain": "google.com"
+   },
+   {
+    "url": "https://www.societe.com/societe/mithras-labs-897947040.html",
+    "title": "MITHRAS LABS (PARIS 15) Chiffre d'affaires, r\u00e9sultat, bilans sur SOCIETE.COM - 897947040",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 11,
+    "user_id": 1,
+    "domain": "www.societe.com",
+    "root_domain": "societe.com"
+   },
+   {
+    "url": "https://signal.paladin.vote/#/proposal/0x644623e4fb4a4d40b5bb101dbc126f028c3e17d143a5d4944d4e88b027250236",
+    "title": "Snapshot",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 8,
+    "user_id": 1,
+    "domain": "signal.paladin.vote",
+    "root_domain": "paladin.vote"
+   },
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing",
+    "title": "Paladin DAO Quorums & Gov Framework - Google Sheets",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 4,
+    "user_id": 31,
+    "domain": "docs.google.com",
+    "root_domain": "google.com"
+   },
+   {
+    "url": "https://gov.paladin.vote/t/pip-xx-election-of-the-paladin-association-co-presidents/401",
+    "title": "PIP-XX: Election of the Paladin Association Co-Presidents",
+    "internal": true,
+    "attachment": false,
+    "reflection": true,
+    "clicks": 1,
+    "user_id": 164,
+    "domain": "gov.paladin.vote",
+    "root_domain": "paladin.vote"
+   },
+   {
+    "url": "https://gov.paladin.vote/t/pgm-xx-treasury-management-5/407",
+    "title": "PGM-XX: Treasury Management #5",
+    "internal": true,
+    "attachment": false,
+    "reflection": true,
+    "clicks": 1,
+    "user_id": 31,
+    "domain": "gov.paladin.vote",
+    "root_domain": "paladin.vote"
+   },
+   {
+    "url": "https://www.associations.gouv.fr/la-loi-du-1er-juillet-1901-et-la-liberte-d-association.html",
+    "title": "La loi du 1er Juillet 1901 et la libert\u00e9 d'association | Associations.gouv.fr",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 1,
+    "domain": "www.associations.gouv.fr",
+    "root_domain": "associations.gouv.fr"
+   }
+  ]
+ },
+ "bookmarks": []
+}

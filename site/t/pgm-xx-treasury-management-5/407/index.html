@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-XX: Treasury Management #5 — Paladin Governance</title>
+<meta name="description" content="Summary: Discuss topics related to treasury management strategies &amp;amp; Warlord infrastructure. Context: The PIP-11 is introducing the Warlord components and discussing potential i">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-unapproved/31/">PGM - Unapproved</a>
+      <span class="code mono">PGM-XX</span>
+    </div>
+    <h1>PGM-XX: Treasury Management #5</h1>
+    <p class="tmeta mono">
+      24 March 2023 &middot;
+      16 posts &middot;
+      1151 views &middot;
+      6 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-03-24T12:28:23.556Z">24 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><strong>Summary:</strong> Discuss topics related to treasury management strategies &amp; Warlord infrastructure.</p>
+<p><strong>Context:</strong> The PIP-11 is introducing the Warlord components and discussing potential infrastructure design improvements. This PGM will discuss Warlord launch strategies, treasury management, WAR distribution and DAO profitability &amp; treasury distribution.</p>
+<p><strong>Rationale:</strong> The topics discussed on <a href="../../../t/pgm-17-treasury-management-1-formerly-pgp-17/275/">PGM-17</a> were almost all tackled over the past weeks/months such as:</p>
+<ul>
+<li>Improve the Paladin ecosystem growth (Quest amount growing + monthly updates + communication on Lens),</li>
+<li>Accumulate stables (Discussed in <a href="../../../t/pgm-30-treasury-management-4/396/">PGM-30: Treasury Management #4</a>)</li>
+<li>Allocate strategic assets (Discussed on <a href="../../../t/pgm-25-treasury-management-3-1/337/">PGM-25</a> &amp; <a href="../../../t/pgm-27-treasury-management-3-2/338/">27</a> and executed)</li>
+<li>Build Warlord (Discussed on <a href="../../../t/pip-11-enabling-warlord-into-the-paladin-protocol/404/">PIP-11</a> &amp; In work by the Mithras Labs)</li>
+<li>Create a legal entity used by the DAO (Voted <a href="../../../t/pip-10-creating-legal-wrapper-for-paladin/380/">PIP-10</a> &amp; In work by the Paladin team)</li>
+<li>Retroactive grant &amp; compensation for contributors (Discussion started on <a href="../../../t/pgm-26-retro-active-grant-jan-2023/360/#post-6">PGM-26</a>)</li>
+</ul>
+<p>As mentioned on the PIP-11, this proposal will focus on the following topics:</p>
+<ol>
+<li>Strategic treasury deposit discussion to bootstrap Warlord and mint WAR</li>
+<li>WAR allocation if treasury mint (held on Warlord Msigs or distributed)</li>
+<li>Profitability threshold to enable enable WAR &amp; treasury distribution</li>
+<li>Strategic assets yield management on Warlord Msigs</li>
+</ol>
+<p>These discussions will help finalize the Warlord strategies before the release.</p>
+<p><strong>I) Strategic treasury deposit discussion to bootstrap Warlord and mint WAR</strong></p>
+<p>PIP-11 considers deploying the Warlord infra and adding WAR mint cap on both assets to begin with and a redeem module. The Paladin DAO could decide to deposit part/all of its strategic assets on Warlord lock contracts or to keep growing its strategic treasury managed by the Warlord committee.</p>
+<p>My thoughts on this point will change depending on the redeem implementation discussed in PIP-11, but i’ll describe all situations and why I think it’s very dangerous for the DAO to keep the proposed design:</p>
+<p>a) Implementation of redeem with small exit penalty</p>
+<p>Mithras Labs suggested implementing a redeem feature allowing to burn WAR to get AURA and CVX redeemable with a small fee, which is good for external users but there would be huge risks of treasury attacks so the DAO should not deposit on Warlord to avoid it.</p>
+<p>In this case, the strategic holdings should continue to be managed on the Warlord multisigs by the committee.</p>
+<p>b) Removal of the redeem feature</p>
+<p>Accumulating a strong voting influence takes time and the DAO started very recently.<br>
+Growth would be much more complex if we risk any locker redeeming the strategic assets.</p>
+<p>In my opinion, the DAO goals should always be to avoid governance attacks &amp; increase the backing value (which means relock until voted otherwise and no redeem possibility). In this case, the Paladin DAO could safely deposit but this would reduce some interest for external users.</p>
+<p>C) Implementation of the redeem feature with a serious exit penalty</p>
+<p>Implementing a serious exit penalty considerably reduces the risks by dissuading anyone to redeem. In which case, the DAO could deposit part of its strategic assets on Warlord contracts &amp; manage the remaining on the multisigs.</p>
+<p><strong>II) WAR allocation if treasury mint (held on Warlord Msigs or distributed)</strong></p>
+<p>If the Paladin DAO decides to deposit on Warlord (which could be dangerous if the redeem with small exit fee is implemented), the warlord multisig would mint WAR tokens.</p>
+<p>In this scenario, Mithras Labs suggested distributing it to hPAL lockers but an alternative solution could be to accumulate the WAR on the Warlord multisigs, which can do retroactive airdrop with a portion of the WAR accumulated once it’s not critically impacting the strategic voting power anymore.</p>
+<p>Several options should be considered here:</p>
+<ul>
+<li>
+<p>Either consider using the infrastructure for the DAO treasury and remove the redeem module</p>
+</li>
+<li>
+<p>Or, short term: Keep managing the DAO strategic voting power by the committee, to deploy the Warlord infrastructure proposed (with a potential exit fee increase)</p>
+</li>
+<li>
+<p>Mid term: Fork the Warlord infra by removing WAR mint &amp; redeem modules, and dedicated to the Paladin treasury which protects from governance attacks and automatize part of the management.</p>
+</li>
+</ul>
+<p><strong>III) Profitability threshold to enable WAR &amp; treasury distribution</strong></p>
+<p>Mithras Labs suggested a potential WAR airdrop for hPAL lockers, as well as depositing some strategic assets in Warlord infrastructure, which makes it redeemable and similar to a treasury distribution. I would be the first to support this if the treasury was in a healthy state, but not in these conditions:</p>
+<p>While the non PAL treasury is worth 730,000$, 75% of this value is materialized by debts:</p>
+<ul>
+<li>100 ETH (180,000$) loan from Mithras Labs (Used to fund the POL strategies)</li>
+<li>320,000 USDC loan from Mimo Labs (Used to avoid liquidation on Ondo)</li>
+<li>48,000 USDC interests to pay for Mimo loan</li>
+</ul>
+<p><img src="../../../assets/6459d1a912-293ba1ec08426e86d097b4d0349f97b1b1499fd5.png" alt="" data-base62-sha1="5SLkYBByliSnx6k7GnmRMsImDOd" width="306" height="225" role="presentation"></p>
+<p>Additionally, PGM-17 voted for a 2M stables accumulation target, which would set the minimal threshold after which treasury distribution could be considered would be 2,5M$.</p>
+<p>However, I believe the DAO should vote for a more conservative threshold enabling it to secure a good treasury and incentivization of the Paladin ecosystem pillars.</p>
+<p>Additionally, another threshold for governance influence should also be defined before considering to deposit part of the strategic assets &amp; make it redeemable.</p>
+<p><strong>IV) Strategic assets yield management on Warlord Msigs</strong></p>
+<p>Assuming that all strategic assets managed by the committee are generating revenues, we can estimate a yield generated in cvxCRV, cvxFXS, auraBAL, bb-a-USD as native yield and USDC from Quest votes incentives for the vlCVX &amp; vlAURA positions.</p>
+<p>vlCVX base APR is 2,32% paid in cvxCRV &amp; cvxFXS + 25% APR in USDC<br>
+9,1K vlCVX would generate 1,182$ + 12,740$ = 13,922$</p>
+<p>vlAURA base APR is 3,35% paid in auraBAL + 37% APR in USDC<br>
+11,8K vlAURA would generate 1,320$ + 13,970$ = 15,291$</p>
+<p>While the Paladin revenues will grow over time, 29K$/year is very limited to consider distributing part of the treasury (might result in a poor APR) + it’s not an appropriate time (too early) considering the DAO treasury and debts, especially if part of it will be sold for ETH to cover gas costs of the Warlord infra.</p>
+<p>In my opinion, the remaining yield generated in non-strategic assets on the Warlord multisigs should either be used to pay back the loan and accumulate the stable treasury needed.<br>
+An alternative option could be to fully compound this yield in the vlAURA &amp; vlCVX strategies.</p>
+<p><em><strong>Strategies updates proposed:</strong></em></p>
+<ul>
+<li>Depending on redeem &amp; exit fee, discuss if strategic assets should be allocated to Warlord or not for now</li>
+<li>Postone initial distribution by holding WAR on Warlord MS if treasury allocation (retroactive airdrop later)</li>
+<li>Minimal profitability threshold for WAR &amp; treasury distribution set to 2,5M$ stables (higher threshold recommended).</li>
+<li>Minimal governance influence threshold to start minting WAR (if redeem implemented)</li>
+<li>Use the yield in non-strategic assets to pay back &amp; accumulate stables (or compound)</li>
+</ul>
+<p>This PGM might be split into several proposals for clarity purposes.</p>
+<p><strong>Means:</strong><br>
+Potential audit cost</p>
+<p><strong>Voting Options:</strong></p>
+<p>Yes, implement the updates<br>
+No, rework proposal<br>
+Abstain</p>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><div class="poll-title">PGM XX - Treasury Management <span class="hashtag-raw">#5</span> ?</div><ul>
+<li data-poll-option-id="9b62356e8047ff51bf09d1a11c529245">Yes, implement updates</li>
+<li data-poll-option-id="13400bb710c47499258c2d5beab9ef3f">No, rework the proposal</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-03-25T00:02:15.092Z">25 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>As I already answered for the questions around the Redeem Module in the <a href="../../../t/pip-11-enabling-warlord-into-the-paladin-protocol/404/#post-5">other discussion</a>, I will not repeat myself here.</p>
+<p>I agree on the fact that the DAO should already discuss and decide on the allocation of strategic assets (CVX &amp; AURA) to be deposited in Warlord, and the amount for the initial deposit + the share of each month farm to be deposited periodically.</p>
+<p>Concerning the allocation of WAR minted by the DAO, I think allowing to distribute WAR to hPAL holders is a nice step in the growth of the overall protocol, and I would like to remind that it only concerns a part of the strategic assets the DAO holds &amp; farms currently, not all of it.<br>
+But I also understand the point of holding those minted WAR in the Treasury to earn the yield and grow the DAO Treasury through the WAR staking.<br>
+I think we should discuss of a split for the WAR minted (initial mint + other periodical mints) between what should be held in the Treasury, and what should be distributed to hPAL lockers. This will allow us to test both solutions at the same time, ans see the results of both directly. And later on, we can start another discussion to adapt that split, based on the results of it and the state of the DAO Treasury at that point.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-03-25T22:27:56.242Z">25 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I think it wouldn’t be a great image if we deployed Warlord, but then didn’t trust it enough for the DAO to deposit its strategic assets and mint WAR tokens.<br>
+The DAO could vote to decide if an Audit should be a prerequisite, or if a partial allocation of the treasury is sufficiently prudent as a short term start.</p>
+<p>If I understand correctly what you describe as a “governance attack”, it doesn’t sound like the issue is the redemption mechanism, but more the potential airdrop of WAR to current hPAL lockers and if a few of them (with the largest airdrop) decided to redeem the underlying tokens.  Could the details of the airdrop be tweaked to mitigate that risk?  If users already committed to lock their hPal for 2 years, why would they now decide to burn WAR tokens and wait a full 16 weeks rather than just enjoy the proceeds for the voting power that they control? (btw, are users still receiving a yield during that 16 week waiting period following the redemption /while tokens are getting unlocked)?</p>
+<p>I agree with what has been said already: if we think that attracting external users to mint WAR is worthwhile (for the DAO to collect additional fees while only adding a minimum of additional work), then I wouldn’t implement the exit fee.  It is important for users to have the possibility to back out if they chose so.<br>
+If we insist on having an exit fee, why no have it reduce progressively over time.  For example, the minter would start with a 5% exit fee which would then progressively trend down to 0.5% or even 0% after x weeks?)</p>
+<p>One last question that popped in my head is the loan from Mithras Labs.  What is the debt denominated in?  Is it 100 ETH regardless of the euro equivalent, or is it a Euro amount (for example, 250k euros = value of 100 ETH back in March 2022 or 180k euro which is the value of 100 ETH as of today).  This is an important detail when deciding to accumulate a treasury in Stablecoins, in ETH or a combination of both.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-03-26T03:37:30.746Z">26 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="2" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>As I already answered for the questions around the Redeem Module in the <a href="../../../t/pip-11-enabling-warlord-into-the-paladin-protocol/404/#post-5">other discussion </a>, I will not repeat myself here.</p>
+<p>I agree on the fact that the DAO should already discuss and decide on the allocation of strategic assets (CVX &amp; AURA) to be deposited in Warlord, and the amount for the initial deposit + the share of each month farm to be deposited periodically.</p>
+<p>Concerning the allocation of WAR minted by the DAO, I think allowing to distribute WAR to hPAL holders is a nice step in the growth of the overall protocol, and I would like to remind that it only concerns a part of the strategic assets the DAO holds &amp; farms currently, not all of it.</p>
+</blockquote>
+</aside>
+<p>As explained earlier, I’m strongly against any distribution at the moment, especially if the redeem is implemented.<br>
+As for strategic assets allocation from the DAO into Warlord, I believe it should be not more than 5-10% of holdings if the WAR minted are not held by the multisig.</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="2" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>But I also understand the point of holding those minted WAR in the Treasury to earn the yield and grow the DAO Treasury through the WAR staking.</p>
+</blockquote>
+</aside>
+<p>The yield can also be earned from the multisig directly, we’d have the same operation to do anyway since we’d have to sell non strategic assets earned to stables in both cases and either compound in other DAO strategies or sell the auraBAL/cvxCRV received.</p>
+<p>Anyway, if the WAR minted are staked by the multisig, then we could consider increasing the allocation, but the first goal of the DAO should be to accumulate a stable &amp; strategic treasury at the moment.</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="2" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>I think we should discuss of a split for the WAR minted (initial mint + other periodical mints) between what should be held in the Treasury, and what should be distributed to hPAL lockers. This will allow us to test both solutions at the same time, ans see the results of both directly. And later on, we can start another discussion to adapt that split, based on the results of it and the state of the DAO Treasury at that point.</p>
+</blockquote>
+</aside>
+<p>I disagree, there should be no split and no distribution to hPAL lockers in the current setup, everything should stay in the treasury to grow until reaching a defined threshold (which can be discussed).</p>
+<p>As for any WAR mint by the treasury, in the current setup I disagree too, but it will depend on both if the redeem is implemented and how would be managed the WAR minted.<br>
+Considering that the redeem seems important for external users, either all the WAR minted should be managed by the multisig if an allocation is decided, or the DAO should just continue to manage its strategies without changes.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="3" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>I think it wouldn’t be a great image if we deployed Warlord, but then didn’t trust it enough for the DAO to deposit its strategic assets and mint WAR tokens.<br>
+The DAO could vote to decide if an Audit should be a prerequisite, or if a partial allocation of the treasury is sufficiently prudent as a short term start.</p>
+</blockquote>
+</aside>
+<p>It’s not a question of image or trusting the product, but to avoid trusting humans about doing what’s good for the protocol rather than for themselves.</p>
+<p>My goal of Warlord was initially to make the strategic voting power accumulation more efficient and growing because of no redeem feature.<br>
+Building a good treasury takes time, which is why we created the multisig and started the strategies voted in PGM 25 &amp; 27 to strart earning before even deciding the final design or developpement of Warlord.</p>
+<p>With the redeem &amp; distribution propositions, this is not fitting the strategy which is why it might be better to just not use it or at least keep the management of the assets by the DAO until the treasury is in a better state.</p>
+<p>An audit is not mandatory but can be discussed. However considering that Mithras Labs would not handle it, this would add a 50-70k expense for the DAO treasury which would requires to sell assets.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="3" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>If I understand correctly what you describe as a “governance attack”, it doesn’t sound like the issue is the redemption mechanism, but more the potential airdrop of WAR to current hPAL lockers and if a few of them (with the largest airdrop) decided to redeem the underlying tokens. Could the details of the airdrop be tweaked to mitigate that risk?</p>
+</blockquote>
+</aside>
+<p>Not only current holders, if the current strategies are moved even partially to Warlord and if WAR are periodically distributed then first the treasury would not grow as fast anymore, and other holders could lock PAL, receive WAR &amp; redeem underlying…</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="3" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>If users already committed to lock their hPal for 2 years, why would they now decide to burn WAR tokens and wait a full 16 weeks rather than just enjoy the proceeds for the voting power that they control?</p>
+</blockquote>
+</aside>
+<p>What people usually do with airdrop ? Sell<br>
+How to sell this airdrop, especially if no liquidity ? Redeem &amp; sell underlying</p>
+<p>Now to answer more seriously to your question, if you think about people who bought &amp; locked PAL at a higher price than the current one and receive an airdrop redeemable for underlying liquid assets, don’t you think they would just think about selling it to offset the cost of the locked position ?</p>
+<p>Alternatively, and this also answers the second part fo your question, WAR stakers don’t control the voting power of the underlying assets, it is delegated.</p>
+<p>However, PAL lockers can also be involved in governance influence and not only looking for yield, in this case, for someone who already have PAL locked but also CVX/AURA locked personally, what’s the rationale for not redeeming &amp; relocking personally to fully control the voting &amp; gauge power associated ?</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="3" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>(btw, are users still receiving a yield during that 16 week waiting period following the redemption /while tokens are getting unlocked)?</p>
+</blockquote>
+</aside>
+<p>This question would fit more in the PIP-11 because it concerns the app design, and I’ll let <span class="mention" title="mithras_labs">@Mithras_Labs</span> answer it</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="3" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>I agree with what has been said already: if we think that attracting external users to mint WAR is worthwhile (for the DAO to collect additional fees while only adding a minimum of additional work), then I wouldn’t implement the exit fee. It is important for users to have the possibility to back out if they chose so.</p>
+</blockquote>
+</aside>
+<p>Agree, as long as the DAO does not mint &amp; distribute WAR for now.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="3" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>One last question that popped in my head is the loan from Mithras Labs. What is the debt denominated in? Is it 100 ETH regardless of the euro equivalent, or is it a Euro amount (for example, 250k euros = value of 100 ETH back in March 2022 or 180k euro which is the value of 100 ETH as of today). This is an important detail when deciding to accumulate a treasury in Stablecoins, in ETH or a combination of both.</p>
+</blockquote>
+</aside>
+<p>This loan is denominated in ETH, without interest or deadline to pay back iirc; and it was used to launch the protocol owned liquidity strategies.</p>
+<p>There are currently 161 ETH in the PAL-ETH pool deposited on Convex, including 66 on the community multisig and 95 in the collateral multisig meaning these funds are still in the treasury, but it would seriously impact the PAL liquidity and the protocol revenues if we were to pay it back now, so the goal is to accumulate Stables to pay back Mimo loan and ETH to pay back Mithras loan.<br>
+(Both assets would also be accumulated to build the treasury once paid back ofc)</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-03-26T21:09:00.168Z">26 Mar 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="1" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Warlord committee.</p>
+</blockquote>
+</aside>
+<p>Doesn’t exist.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="1" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>but there would be huge risks of treasury attacks so the DAO should not deposit on Warlord to avoid it.</p>
+</blockquote>
+</aside>
+<p>Yeah, which is why this product is not made for the DAO’s treasury, as clearly highlighted in PIP-11.<br>
+Also, CVX and Aura represent ~10% of Paladin treasury, so I think the worry is pretty overstated. If the OP had waited for the actually PGM dedicated to the topic, he would have seen that the distribution of WAR was suggested over a 6 month period, and because WAR has a 4 month max-cooldown, Paladin would be distributing 10% of its current assets while earning new fees greatly compensating the above.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="1" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>In my opinion, the DAO goals should always be to avoid governance attacks &amp; increase the backing value (which means relock until voted otherwise and no redeem possibility).</p>
+</blockquote>
+</aside>
+<p>Paladin is not an Olympus fork, nor a hedge fund, there is no asset backing the PAL price. Seems to be a terrible route to venture into.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="1" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<ul>
+<li>48,000 USDC interests to pay for Mimo loan</li>
+</ul>
+</blockquote>
+</aside>
+<p>This is highly deceptive as they are owed over 12 months and 1 installment was already paid.</p>
+<hr>
+<p>As a founder it is hard to see such proposals posted in the forums, as they are not proposals, but comments to proposals that we intended to post. In essence, there is noting asked for the DAO here except waiting as no thresholds were offered as a starting point. It is just a way to pre-empt the 2 part of PIP-11 that was supposed to ask the DAO to deposit 80,000$ of CVX &amp; AURA over 6 months to boostrap the product. This was planned in the following fashion:<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/27e0f96248-c5424a3c48cab3562a7bf381c41fece2601cf35d.png" data-download-href="../../../assets/2fa6f8be14-s925pCzL7cbgbQupvGB3yfB6pE9.png" title="image"><img src="../../../assets/6830f27c78-c5424a3c48cab3562a7bf381c41fece2601cf35d_2_690x397.png" alt="image" data-base62-sha1="s925pCzL7cbgbQupvGB3yfB6pE9" width="690" height="397" srcset="../../../assets/6830f27c78-c5424a3c48cab3562a7bf381c41fece2601cf35d_2_690x397.png, ../../../assets/27e0f96248-c5424a3c48cab3562a7bf381c41fece2601cf35d.png 1.5x, ../../../assets/27e0f96248-c5424a3c48cab3562a7bf381c41fece2601cf35d.png 2x" data-dominant-color="D4E2FA"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image</span><span class="informations">832×479 23.8 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>There a ton of good suggestions in the above proposal so I would like to use them to craft a better proposal. The idea here will be to find a compromise between rigorous treasury management and Warlord bootsrapping.</p>
+<p>Instead of locking newly farmed CVX and AURA we could lock WAR as a DAO and start the distribution once we hit the 25k$ of the first month. This would have zero impact on current financial situation and enable to start creating additional utility for hPAL lockers.</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-03-29T11:30:52.889Z">29 Mar 2023</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Doesn’t exist.</p>
+</blockquote>
+</aside>
+<p>As precised in the post, what I call the committee is represented by the multisig(s) for locked tokens &amp; the signers, which both exist.</p>
+<p>I’m not the one who started to call these the Warlord multisigs, but I guess it’s better to start referring to it as Locked Tokens multisig like when it was created.</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Yeah, which is why this product is not made for the DAO’s treasury, as clearly highlighted in PIP-11.</p>
+</blockquote>
+</aside>
+<p>It was clearly stated in the article and in the comments of the PIP-11 that the core team suggestion was to deposit treasury in Warlord too.</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Also, CVX and Aura represent ~10% of Paladin treasury, so I think the worry is pretty overstated.</p>
+</blockquote>
+</aside>
+<p>I’m assuming we’re taking non PAL treasury, in which case it’s actually 11,9%<br>
+<img src="../../../assets/ce9dce9de2-da77162b89dc4a2481ab2337b2b79e61ee41fbdb.png" alt="image" data-base62-sha1="vaDehKSKCn0D3N8XetO3ywSlIH9" width="480" height="270"></p>
+<p>However if we’re taking debt into account, the CVX &amp; AURA share are significantly increasing:</p>
+<p><img src="../../../assets/0833bb1d2d-ef34aaf4f4b9b50169eebcec9c161d5c29c3648b.png" alt="image" data-base62-sha1="y86XfD2CgddnaAm4VPlPREZ4KyD" width="481" height="270"></p>
+<p>As a reminder, the 100 ETH loan has no deadline or interest, so this is framing the worst case scenario if we were to pay back everything.<br>
+However, the Mimo loan has to be paid back in 11 months, paying up to 4k$ of interest per month depending on potential anticipated payback.</p>
+<p>Additionally, the main reason of why I’d like to grow the strategic assets and avoid starting a distribution now is because over time, it’s possible to reduce the main PAL outflow (the Quests) by voting &amp; filling it directly.</p>
+<p>This would allow the DAO to reduce significantly the PAL selling pressure and sustain a good APR on the Paladin related pools.</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>he would have seen that the distribution of WAR was suggested over a 6 month period, and because WAR has a 4 month max-cooldown</p>
+</blockquote>
+</aside>
+<p>I understand that point, but I believe 6 months is a bit short to estimate that the treasury state will be high enough to start self sustain at least part of the costs, which is why I suggested to define threshold and rediscuss distrubution once reached.</p>
+<p>For the Stable/ETH part, I suggest at least 2,5M minimum for the following reasons:</p>
+<ul>
+<li>500k would be used to pay back all debts</li>
+<li>2M would be used as runaway over 2 years (including part of the Paladin core team currently paid by Mithras Labs, and the DAO contributors)</li>
+</ul>
+<p>However I believe this threshold should be higher to allow more margin.</p>
+<p>As for the strategic assets threshold is a bit harder to define but i’d say:</p>
+<ul>
+<li>AURA: At least 0,4% of the vlAURA supply (currently 0,08% held by the DAO)<br>
+This would allow to fill around 20% of both PAL-USDC &amp; palStkAAVE-AAVE quests, and allow to always have the 0,2% quorum needed per gauge for vlAURA to count on the vote.</li>
+</ul>
+<p>Above that, I believe part of the AURA earned (up to 50%) could be deposited on Warlord &amp; distributed, while the remaining should be either delegated to earn USDC, or deposited on Warlord but without distributing it.</p>
+<ul>
+<li>
+<p>auraBAL: This is the 2nd AURA yield stream after the PAL-USDC POL.<br>
+Hard to estimate a treshold on this one but I believe the strategy should keep running until the AURA treshold is reached, then the position could be reduced if needed.</p>
+</li>
+<li>
+<p>CRV &amp; CVX: The DAO currently holds 155K CRV mostly on the collateral multisig.<br>
+If locked, this represents 10% of the Quest on PAL-ETH but it would require a whitelist and long time locked. The DAO also holds 8,6k vlCVX (which represent 45k veCRV votes)</p>
+</li>
+</ul>
+<p>Assuming all CRV are sold for CVX over time (without premium), 200k veCRV votes could fill 13% of the current Quest. I didn’t took discount into account but this will increase over time with the POL &amp; st-yCRV strategies.</p>
+<p>We could also aim for 20% filled so around 300k veCRV votes, and same as AURA, up to 50% of the tokens earned after this could be deposited on Warlord and distributed, while the remaining would be delegated for USDC, or deposited on Warlord without distirbuting it.</p>
+<ul>
+<li>veTETU: This position is currently delegated but not included into Warlord because of the veToken design. It’s currently earning USDC &amp; imo this should remain this way until the stable treasury treshold is reached.</li>
+</ul>
+<p>After that, I believe the DAO could stop relock and decide if this should be converted for vlAURA (depending on the rates, underlying votes between both, and AURA treshold), sold or distributed.</p>
+<ul>
+<li>veAPW: Same as veTETU, not included in Warlord because of the veToken design.<br>
+I believe its too early to take a decision on this asset considering that the V2 is about to go live but not many informations have been revealed yet.</li>
+</ul>
+<p>So to resume:</p>
+<ul>
+<li>
+<p>Accumulate at least 0,4% of the vlAURA supply (covering 20% of both quests) in vlAURA, which will also reduce the PAL expenses by the same ratio.</p>
+</li>
+<li>
+<p>Progressively pay back Mimo loan, retrieve CRV &amp; convert for CVX locked to cover 20% of the PAL-ETH quest, and reducing the PAL expense by the same ratio.</p>
+</li>
+<li>
+<p>Accumulate stables with non strategic assets and votes incentives delegated until at least 2,5M$ (including all debt paid back)</p>
+</li>
+<li>
+<p>Consider distributing up to 50% of the revenues once these threshold are reached</p>
+</li>
+<li>
+<p>Wait &amp; see for veAPW</p>
+</li>
+</ul>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Paladin is not an Olympus fork, nor a hedge fund, there is no asset backing the PAL price. Seems to be a terrible route to venture into.</p>
+</blockquote>
+</aside>
+<p>I never spoke about OHM fork or hedge fund ?</p>
+<p>As for the value backing it might be a wrong formulation but what I meant is the healthier the treasury is, the better it will be for PAL appreciation I guess.</p>
+<p>This is not forking ohm or being a fund, i’m just supporting DAO treasury management &amp; optimization imo.</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>This is highly deceptive as they are owed over 12 months and 1 installment was already paid.</p>
+</blockquote>
+</aside>
+<p>You right I forgot to deduce 1 month (one of the data manually updated in my sheet sorry) however I explained that this would be paid over 12 months and can be reduced.</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>In essence, there is noting asked for the DAO here except waiting as no thresholds were offered as a starting point.</p>
+</blockquote>
+</aside>
+<p>I think this comment details everything pretty well, my bad if I wasn’t clear enough.</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>It is just a way to pre-empt the 2 part of PIP-11 that was supposed to ask the DAO to deposit 80,000$ of CVX &amp; AURA over 6 months to boostrap the product.</p>
+</blockquote>
+</aside>
+<p>80K$ represents the quasi totality of the CVX &amp; AURA holdings, which is why I’m against depositing now if it means distributing it and losing the yield.</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>There a ton of good suggestions in the above proposal so I would like to use them to craft a better proposal. The idea here will be to find a compromise between rigorous treasury management and Warlord bootsrapping.</p>
+</blockquote>
+</aside>
+<p>Happy to collaborate on this proposal to present a good compromise to the community, I believe the details outlined above can be interesting too.</p>
+<aside class="quote no-group" data-username="Figue" data-post="5" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Instead of locking newly farmed CVX and AURA we could lock WAR as a DAO and start the distribution once we hit the 25k$ of the first month. This would have zero impact on current financial situation and enable to start creating additional utility for hPAL lockers.</p>
+</blockquote>
+</aside>
+<p>You mean stake WAR ?<br>
+25K$ of what ?<br>
+Not sure about the impact since I didn’t fully inderstood the alternative.</p>
+<p>Again, I’m not fully against depositing if the WAR are controled by the DAO, as long as the yield is retained and the strategic assets underlying are not redeemable. (However I’d like to follow the strategy explained above and reach the threshold before starting a distribution, which will be much interesting at this point anyway.)</p>
+<p>However, if you absolutely want to do an airdrop to bootstrap the product (which can make sense) I’d like to suggest another option:<br>
+A retroactive hPAL airdrop vested for early depositors on Warlord, let me explain why:</p>
+<ol>
+<li>
+<p>The PAL holdings is representing 89% of the total treasury, and beside the small part in POL, is not generating revenue compared to the 11% of remaining.<br>
+An airdrop of the governance token would not hurt the treasury earning as much as distributing the strategic assets at the moment.</p>
+</li>
+<li>
+<p>This solution would attract new depositors not familiar with the project and would increase the decentralization by increasing the amount of hPAL holders</p>
+</li>
+<li>
+<p>Using hPAL over PAL for the airdrop could reduce the selling pressure because of the 10 days cooldown, and because people could hold PAL to vote considering it’s related to Warlord where they deposited.</p>
+</li>
+<li>
+<p>Adding a vesting on the airdrop could also help to spread &amp; reduce the potential selling pressure over time.</p>
+</li>
+<li>
+<p>These new hPAL lockers could be interested to lock their hPAL if they follow the governance forum as they would know that long term goal is to distribute part of the revenues</p>
+</li>
+</ol>
+<p>The amount should definitely be discussed, but I believe it’s a much better solution than distributing WAR just yet. A snapshot could be done a few weeks/month after the Warlord release to distribute the hPAL airdrop vested to every depositors.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-03-30T13:14:03.899Z">30 Mar 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thank you for that extremely thorough and thoughtful. The main points about distribution seem very reasonable and ought to be included in the general logic.</p>
+<p>On a personal I highly disagree we should hold the accumulation of non ETH/stable assets as a core target. We are doing it because there a significant opportunities with our PoL strategy. However it should not be conceptualized as an evergreen strategy where we lock and it will run by itself. This is disingenuous as more and more tokens are locked daily while de emissions are slashed on a yearly basis. In essense, it would force us into a constant chase straying us away from our main focus: governance infrastructure.<br>
+Additionally this is a totally different idea than the initial potential WAR distribution and I would rather see it discussed in another proposal.</p>
+<p>Mithras Labs has been working on an alternative that should be a good compromise.</p>
+<p>Looking forward to see how the discussions flow!</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/6af74368ed-469_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Mithras_Labs</span><span class="realname">Mithras</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2023-03-30T15:54:46.942Z">30 Mar 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>After seeing your feedbacks, and with the goal of balancing out the growth of the treasury via Warlord while bringing more utility to hPAL locking, we’d like to offer a new alternative for WAR distribution to hPAL Lockers : esWAR</p>
+<p>esWAR is an escrowed version of the WAR token, still able to receive the yield from WAR staking, while not allowing the esWAR to be transferable (meaning those WAR will not be able to be used in the Redeem module), and even blocking the possibility for vesting and converting esWAR back to WAR until the DAO decides to.</p>
+<p>After vesting is activated, a vesting duration will be decided, and will allow esWAR holders to vest their tokens for X weeks, after which they can convert them back to WAR.<br>
+The esWAR logic will also allow to “clawback” a part of the yield from stkWAR before distributing to esWAR. This means if a 30% clawback is decided, the esWAR will only receive 70% of the stkWAR yield, and the rest of the yield will be absorbed by the DAO Treasury instead.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/cba6c81670-4ce3308d9cd78a980a8904fc1d171fa81a339bbc.jpeg" data-download-href="../../../assets/84a34945f0-aYb2ri16iaZh3VpZY4cCb6EMr9y.jpeg" title="" rel="noopener nofollow ugc"><img src="../../../assets/e8620af59d-4ce3308d9cd78a980a8904fc1d171fa81a339bbc_2_624x364.jpeg" alt="" data-base62-sha1="aYb2ri16iaZh3VpZY4cCb6EMr9y" width="624" height="364" role="presentation" srcset="../../../assets/e8620af59d-4ce3308d9cd78a980a8904fc1d171fa81a339bbc_2_624x364.jpeg, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/4ce3308d9cd78a980a8904fc1d171fa81a339bbc_2_936x546.jpeg 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/4ce3308d9cd78a980a8904fc1d171fa81a339bbc_2_1248x728.jpeg 2x" data-dominant-color="151414"><div class="meta">
+<svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1600×932 131 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg>
+</div></a></div></p>
+<p>By coupling this system with a split before distribution of any WAR minted by the DAO, this will allow a more flexible strategy, that could have 3 phases, based on the growth of both Warlord &amp; the DAO Treasury :</p>
+<ul>
+<li>
+<p>Phase 1 : Accumulation =&gt; The DAO keeps 50% of all minted WAR from the Treasury to farm with it. The other 50% will be distributed via esWAR to hPAL Lockers, based on their Lock state. And esWAR will have a 50% clawback on the yield (meaning only half of the stkWAR yield is distributed via esWAR, the other 50% are sent to the treasury to accumulate more assets)</p>
+</li>
+<li>
+<p>Phase 2 : Rewards =&gt; The split on minted WAR stays the same (50/50), but the clawback on esWAR yield is reduced over time, until no clawback, at which point the esWAR yield becomes the exact same as stkWAR yield</p>
+</li>
+<li>
+<p>Phase 3 : Distribution =&gt; esWAR vesting is enabled by the DAO, allowing esWAR holders to vest and convert them back to WAR (vesting duration to be decided). Depending on the Treasury state, the split on minted WAR can also be changed to distribute more to hPAL Lockers</p>
+</li>
+</ul>
+<p>(WAR mint shares &amp; clawback values can be adjusted based on the DAO decision, to have a system to fits the DAO the best)</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2023-04-05T18:44:54.777Z">05 Apr 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>If no other comments arise, vote will start in 24h.</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2023-04-06T16:27:33.722Z">06 Apr 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I’m not a big fan of this last suggestion (esWAR, clawback and vesting), it seems overly complicated, and there are just so many parameters left to be decided (duration and starting %age of the clawback, duration of the vesting… etc).  As an hPal locker, I’d be happy to forget about a potential airdrop and just let the team further develop the product and roll out more features.<br>
+Not letting users redeem (or applying a high exit fee) will probably also push away potential users who would have been curious about minting WAR tokens themselves…. we’ll see.<br>
+It’s a bit disappointing that there is not more participation on this forum, especially from those that are delegates.  I would have been curious to hear more opinions on this, but I guess between the 3 participants on this thread, there is enough votes to push this through and reach a quorum, so we might as well get it over with and move on.</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2023-04-06T17:29:59.389Z">06 Apr 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="7" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>On a personal I highly disagree we should hold the accumulation of non ETH/stable assets as a core target. We are doing it because there a significant opportunities with our PoL strategy. However it should not be conceptualized as an evergreen strategy where we lock and it will run by itself.</p>
+</blockquote>
+</aside>
+<p>I believe there is a huge difference between having it as a core target in the long term vs aiming for a short term accumulation used to sustain our own treasury strategies et reduce costs.</p>
+<p>As mentioned, I believe the most important is to have a base to sustain the Paladin related pools. Once done, while I believe that the DAO should not distribute 100% at this point, part could be distributed while the remaining would be delegated to accumulate stablecoins &amp; ETH.</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>However it should not be conceptualized as an evergreen strategy where we lock and it will run by itself. This is disingenuous as more and more tokens are locked daily while de emissions are slashed on a yearly basis. In essense, it would force us into a constant chase straying us away from our main focus: governance infrastructure.</p>
+</blockquote>
+</aside>
+<p>This is why I support the election of a committee dedicated to manage the strategic assets of the DAO, and allowing others contributors &amp; team to focus on governance infrastructure &amp; protocol growth.<br>
+Maybe this committee could work with the association once ready &amp; elected by the DAO ? (Not sure, maybe <span class="mention" title="hu_bo">@hu_bo</span> can highlight if possible ?)</p>
+<p>Additionally, having a automated infrastructure and dedicated to the DAO would help a lot (could be a Warlord fork with some updates, allowing to not modify the inital product proposed)</p>
+<aside class="quote no-group" data-username="Figue" data-post="7" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Additionally this is a totally different idea than the initial potential WAR distribution and I would rather see it discussed in another proposal.</p>
+</blockquote>
+</aside>
+<p>This is a PGM about treasury management discussing different topics, based on the information in the article and personal thoughts about the situation. To clarify, this proposal will be split into different topics:</p>
+<p>5-1: Define a stable/ETH threshold before distribution considerations<br>
+5-2: Define a strategic assets treshold before distirbution considerations<br>
+5-3: Strategic assets committee discussion<br>
+5-4: Consider an airdrop of vested hPAL to bootstrap Warlord<br>
+5-5: Discuss if strategic treasury allocation to Warlord</p>
+<p>I’ll try to draft &amp; publish these next week, hopefully it will bring some clarity and recap the topics discussed here.</p>
+<aside class="quote no-group" data-username="Mithras_Labs" data-post="8" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/de611782bd-469_2.png" class="avatar"> Mithras_Labs:</div>
+<blockquote>
+<p>After seeing your feedbacks, and with the goal of balancing out the growth of the treasury via Warlord while bringing more utility to hPAL locking, we’d like to offer a new alternative for WAR distribution to hPAL Lockers : esWAR</p>
+</blockquote>
+</aside>
+<p>Thanks for the proposition, while this should be discussed in PIP-11 as it seems more of a design feature (because as I understand it both WAR and esWAR would exist in your proposal), this could be considered in the future as it solves part of the issues (The stable/Eth accumulation).</p>
+<p>However, this is too early because it is excluding the other main issue, which is that the DAO would not control its own gauge power anymore (which completely excludes &amp; prevents to pursue the treasury strategies outlined above)</p>
+<p>Once the strategic assets threshold is reached (if voted) part of the new strategic assets earned could be deposited in Warlord and distributed as esWAR, allowing to retain most of the yield to reach the Stable/Eth threshold, while starting to distribute part of the earnings redeemable after a period and earning some yield.</p>
+<aside class="quote no-group" data-username="Mithras_Labs" data-post="8" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/de611782bd-469_2.png" class="avatar"> Mithras_Labs:</div>
+<blockquote>
+<p>By coupling this system with a split before distribution of any WAR minted by the DAO, this will allow a more flexible strategy, that could have 3 phases, based on the growth of both Warlord &amp; the DAO Treasury :</p>
+<ul>
+<li>Phase 1 : Accumulation =&gt; The DAO keeps 50% of all minted WAR from the Treasury to farm with it. The other 50% will be distributed via esWAR to hPAL Lockers, based on their Lock state. And esWAR will have a 50% clawback on the yield (meaning only half of the stkWAR yield is distributed via esWAR, the other 50% are sent to the treasury to accumulate more assets)</li>
+<li>Phase 2 : Rewards =&gt; The split on minted WAR stays the same (50/50), but the clawback on esWAR yield is reduced over time, until no clawback, at which point the esWAR yield becomes the exact same as stkWAR yield</li>
+<li>Phase 3 : Distribution =&gt; esWAR vesting is enabled by the DAO, allowing esWAR holders to vest and convert them back to WAR (vesting duration to be decided). Depending on the Treasury state, the split on minted WAR can also be changed to distribute more to hPAL Lockers</li>
+</ul>
+</blockquote>
+</aside>
+<p>You assume that all strategic assets would be deposited on Warlord with a split between WAR &amp; esWAR but this is off topic as my point is to not deposit, and especially not everything on Warlord for now, and until the treasury is in a better state.</p>
+<aside class="quote no-group" data-username="Figue" data-post="9" data-topic="407" data-full="true">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/70e7784c59-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>If no other comments arise, vote will start in 24h.</p>
+</blockquote>
+</aside>
+<p>I believe this is way too early to vote on a topic so confused and where there is no clear consensus</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="10" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/ff9cf601c3-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>As an hPal locker, I’d be happy to forget about a potential airdrop and just let the team further develop the product and roll out more features.</p>
+</blockquote>
+</aside>
+<p>Of course the Paladin community don’t need it as they know about the produts, the goal of an airdrop is to attract new users to the community</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="10" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/ff9cf601c3-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Not letting users redeem (or applying a high exit fee) will probably also push away potential users who would have been curious about minting WAR tokens themselves…. we’ll see.</p>
+</blockquote>
+</aside>
+<p>To clarify, the only reason of why I proposed this, was in the case of the DAO would absolutely want to deposit its strategic asets treasury in it, but we’ve been considering several other options allowing to reach the DAO goals over time while not changing the initial new product proposed which I support because its very interesting for small holders.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="10" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/ff9cf601c3-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>It’s a bit disappointing that there is not more participation on this forum, especially from those that are delegates</p>
+</blockquote>
+</aside>
+<p>I’m sorry for my late reply I got very little time available over the past few days and missed the last community call. I’d also like to see other delegates getting involved indeed.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="10" data-topic="407">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="../../../assets/ff9cf601c3-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>but I guess between the 3 participants on this thread, there is enough votes to push this through and reach a quorum, so we might as well get it over with and move on.</p>
+</blockquote>
+</aside>
+<p>I disagree, severals ideas where mentionned and that it was just a first discussion, but just pushing everything in one proposal will confuse everyone, especially considering that there is no consensus for now</p>
+<p>Additionally, while you might be right about the voting power capacity, my goal is not to push something that the community disagree with, and I believe the work on the governance framework as well as the clarity &amp; transparency of the DAO actions definitely shows that the goal is to involve everyone in the discussions and always try to reach a consensus on the forum</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2023-04-07T12:17:00.806Z">07 Apr 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>As mentioned by French Tony, it seems we are erring towards too much complexity. Let’s forget about esWAR and disitribution and focus on depositing assets in WAR, can we at least agree to this?</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2023-04-07T17:36:19.802Z">07 Apr 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>As mentioned above, let’s discuss and vote on the different topics in sub proposals and reconsider this question after</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2023-04-07T17:47:51.685Z">07 Apr 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Additionally, this proposal is about several topics, I would appreciate if you don’t avoid it to only discuss the last point announced before even voting on it</p>
+<p>I’m strongly against depositing the treasury strategic assets at the moment because it’s way too early (I outlined why &amp; proposed several alternatives), so i’d like to see the people voting the opposite to manifest themselves in this topic to explain their reasoning and be sure they fully understand what it means for the treasury strategies</p></div>
+</li><li class="post" id="post-15">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-15">#15</a>
+      <time datetime="2023-04-07T20:00:40.442Z">07 Apr 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div>
+<div class="poll-container">
+<ul>
+<li data-poll-option-id="7d6a23fda291909fb5af65536b2170d9">Yes, deposit all available  CVX &amp; AURA into WAR</li>
+<li data-poll-option-id="611dec391dbd563f46960c20e95658eb">Yes, but a partial allocation to be determined</li>
+<li data-poll-option-id="8dafc69642a9191de082f5b9328c4588">No, I disagree with this strategy</li>
+</ul>
+</div>
+<div class="poll-info">
+<p>
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</p>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-16">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-16">#16</a>
+      <time datetime="2024-02-19T13:23:23.795Z">19 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Replaced by PGM-31: <a href="../../../t/pgm-31-allocation-of-resources-in-warlord/416/" class="inline-onebox">PGM-31 :Allocation of resources in Warlord</a></p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pip-11-enabling-warlord-into-the-paladin-protocol/404/"><span class="pn-l">Previous</span>PIP-11: Enabling Warlord into the Paladin Protocol</a><a class="pn next" href="../../../t/pgm-31-allocation-of-resources-in-warlord/416/"><span class="pn-l">Next</span>PGM-31 :Allocation of resources in Warlord</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

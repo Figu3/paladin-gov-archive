@@ -1,0 +1,1118 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 709,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2022-06-06T11:40:53.932Z",
+    "cooked": "<p><strong>Summary:</strong>  <em>Swap 24.750 PAL for 69,000 D2D OTC with a 30D moving average (figures will be updated when the vote is passed)</em></p>\n<p><strong>Context:</strong><br>\nPrimeDAO is a partner that has helped us launch $PAL with an LBP on Prime Launch and who has now released a new platform called Prime Deals. They offered to reinforce our links by doing an OTC swap.</p>\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://deals.prime.xyz/deal/nwuncLfgHB4nEbDXH25gHH\">\n  <header class=\"source\">\n      <img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/c151228d66cfaab6b5ce95ad72d252c3bf1f9bcd.png\" class=\"site-icon\" width=\"256\" height=\"256\">\n\n      <a href=\"https://deals.prime.xyz/deal/nwuncLfgHB4nEbDXH25gHH\" target=\"_blank\" rel=\"noopener\">deals.prime.xyz</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    \n\n<h3><a href=\"https://deals.prime.xyz/deal/nwuncLfgHB4nEbDXH25gHH\" target=\"_blank\" rel=\"noopener\">Prime Deals</a></h3>\n\n  <p>A decentralized autonomous organization and ecosystem for the adoption of decentralized, open finance.</p>\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<p><strong>Rationale:</strong><br>\nPrime is creating financial services for DAO\u2019s \u201ccorporate lifecycle\u201d (fundraising, deal-making and liquidity) like investment banks have been doing in TradFi. Their approach is very synergistic with ours, as we are trying a similar approach but for \u201ccorporate governance\u201d. Combined, we can give a vertical service to DAOs from 0 to becoming a live-player.</p>\n<p>While not exclusive, our swap would incentivize Prime to collaborate with us on their vote lending strategies on Balancer (in which they are very well integrated) as well as help us benefit from the upcoming Prime Pools for our Balancer PAL-USDC gauge.</p>\n<p><strong>Means:</strong></p>\n<ul>\n<li>24,750 PAL</li>\n</ul>\n<p><strong>Sustainability:</strong><br>\nTo make this swap fairer we suggest doing a 30-day TWAP price feed</p>\n<p><strong>Voting options:</strong><br>\nYes / No / Abstain</p>\n<div class=\"poll\" data-poll-status=\"open\" data-poll-results=\"always\" data-poll-charttype=\"bar\" data-poll-type=\"regular\" data-poll-name=\"poll\">\n<div>\n<div class=\"poll-container\">\n<ul>\n<li data-poll-option-id=\"3b5de5b5de94fcfa815a43238ade643e\">For</li>\n<li data-poll-option-id=\"90f00905354f08ec064f0eb09f9c6f65\">Against</li>\n<li data-poll-option-id=\"d28722ed31d2410f46a95e3b0f143f91\">Abstain</li>\n</ul>\n</div>\n<div class=\"poll-info\">\n<p>\n<span class=\"info-number\">0</span>\n<span class=\"info-label\">voters</span>\n</p>\n</div>\n</div>\n</div>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 7,
+    "updated_at": "2023-01-03T14:52:19.953Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 12,
+    "reads": 16,
+    "readers_count": 15,
+    "score": 83.2,
+    "yours": false,
+    "topic_id": 255,
+    "topic_slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 2,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://deals.prime.xyz/deal/nwuncLfgHB4nEbDXH25gHH",
+      "internal": false,
+      "reflection": false,
+      "title": "Prime Deals",
+      "clicks": 1
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-15-token-swap-with-primedao-formerly-pgp-15/255/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null,
+    "polls": [
+     {
+      "id": 16,
+      "name": "poll",
+      "type": "regular",
+      "status": "open",
+      "dynamic": false,
+      "results": "always",
+      "options": [
+       {
+        "id": "3b5de5b5de94fcfa815a43238ade643e",
+        "html": "For",
+        "votes": 11
+       },
+       {
+        "id": "90f00905354f08ec064f0eb09f9c6f65",
+        "html": "Against",
+        "votes": 0
+       },
+       {
+        "id": "d28722ed31d2410f46a95e3b0f143f91",
+        "html": "Abstain",
+        "votes": 0
+       }
+      ],
+      "voters": 11,
+      "chart_type": "bar",
+      "title": null,
+      "closed_at": null,
+      "closed_by": null
+     }
+    ]
+   },
+   {
+    "id": 713,
+    "name": null,
+    "username": "svpal",
+    "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/ee7513/{size}.png",
+    "created_at": "2022-06-06T12:37:40.505Z",
+    "cooked": "<p>Would both tokens be subject to long term vesting schedules to ensure full alignment?</p>",
+    "post_number": 2,
+    "post_type": 1,
+    "posts_count": 7,
+    "updated_at": "2022-06-06T12:37:40.505Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 4,
+    "reads": 15,
+    "readers_count": 14,
+    "score": 73.0,
+    "yours": false,
+    "topic_id": 255,
+    "topic_slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+    "display_username": null,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 118,
+    "hidden": false,
+    "trust_level": 1,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-15-token-swap-with-primedao-formerly-pgp-15/255/2",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 717,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2022-06-06T13:06:11.563Z",
+    "cooked": "<p>There is currently no locking system on Prime\u2019s D2D and we\u2019d like to fully benefit from its utility once live, but we could vest / lock, of course.<br>\nThat\u2019s a really good question which I will let our friends from Prime also pitch in.</p>",
+    "post_number": 3,
+    "post_type": 1,
+    "posts_count": 7,
+    "updated_at": "2022-06-06T13:06:11.563Z",
+    "reply_count": 0,
+    "reply_to_post_number": 2,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 15,
+    "readers_count": 14,
+    "score": 18.0,
+    "yours": false,
+    "topic_id": 255,
+    "topic_slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 118,
+     "username": "svpal",
+     "name": null,
+     "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/ee7513/{size}.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-15-token-swap-with-primedao-formerly-pgp-15/255/3",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 721,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2022-06-06T19:52:40.184Z",
+    "cooked": "<p>Interesting proposal, It\u2019s true that the PAL launch was very smooth, however not sure how can the Paladin DAO use the D2D tokens ?</p>\n<aside class=\"quote no-group\" data-username=\"Figue\" data-post=\"1\" data-topic=\"255\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/figue/48/38_2.png\" class=\"avatar\"> Figue:</div>\n<blockquote>\n<p>They offered to reinforce our links by doing an OTC swap.</p>\n</blockquote>\n</aside>\n<p>What\u2019s the utility of the D2D ? Can it generate any yield ?</p>",
+    "post_number": 4,
+    "post_type": 1,
+    "posts_count": 7,
+    "updated_at": "2022-06-06T19:52:40.184Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 1,
+    "incoming_link_count": 0,
+    "reads": 12,
+    "readers_count": 11,
+    "score": 32.4,
+    "yours": false,
+    "topic_id": 255,
+    "topic_slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-15-token-swap-with-primedao-formerly-pgp-15/255/4",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 723,
+    "name": "LuukDAO",
+    "username": "LuukDAO",
+    "avatar_template": "/user_avatar/gov.paladin.vote/luukdao/{size}/140_2.png",
+    "created_at": "2022-06-06T21:21:16.308Z",
+    "cooked": "<p>Luuk here from Prime! Excited to see this proposal move forward and looking forward to increasing Paladin &lt;&gt; Prime integration - especially Quest &lt;&gt; Prime Pools.</p>\n<p><a class=\"mention\" href=\"/u/dydymoon\">@Dydymoon</a> we\u2019re working on a veD2D upgrade that will give multiple perks to veD2D holders - for now D2D is most useful as part of one of the two D2D pools in Balancer with about 70% APR.</p>",
+    "post_number": 5,
+    "post_type": 1,
+    "posts_count": 7,
+    "updated_at": "2022-06-06T21:21:16.308Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 12,
+    "readers_count": 11,
+    "score": 127.4,
+    "yours": false,
+    "topic_id": 255,
+    "topic_slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+    "display_username": "LuukDAO",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 4
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 110,
+    "hidden": false,
+    "trust_level": 1,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-15-token-swap-with-primedao-formerly-pgp-15/255/5",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 4
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 4,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 724,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2022-06-06T22:39:58.120Z",
+    "cooked": "<p>Hey Luuk, thanks for the quick reply !<br>\nveD2D seems really interesting, can you leak some alpha on the upcoming perks ? <img src=\"https://emoji.discourse-cdn.com/twitter/eyes.png?v=12\" title=\":eyes:\" class=\"emoji\" alt=\":eyes:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n<p>Indeed the 80/20 LP can be really profitable to accumulate more veBAL voting power.</p>",
+    "post_number": 6,
+    "post_type": 1,
+    "posts_count": 7,
+    "updated_at": "2022-06-06T22:39:58.120Z",
+    "reply_count": 0,
+    "reply_to_post_number": 5,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 12,
+    "readers_count": 11,
+    "score": 17.4,
+    "yours": false,
+    "topic_id": 255,
+    "topic_slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "reply_to_user": {
+     "id": 110,
+     "username": "LuukDAO",
+     "name": "LuukDAO",
+     "avatar_template": "/user_avatar/gov.paladin.vote/luukdao/{size}/140_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-15-token-swap-with-primedao-formerly-pgp-15/255/6",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 750,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2022-06-13T15:38:51.938Z",
+    "cooked": "<p>Vote is now live: <a href=\"https://signal.paladin.vote/#/proposal/0xf18b3329cf0513d8b4b42d9414945050e0dd31a4031a628565ffa88402289bee\" class=\"inline-onebox\">Snapshot</a></p>",
+    "post_number": 7,
+    "post_type": 1,
+    "posts_count": 7,
+    "updated_at": "2022-06-13T15:38:51.938Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 2,
+    "reads": 10,
+    "readers_count": 9,
+    "score": 12.0,
+    "yours": false,
+    "topic_id": 255,
+    "topic_slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://signal.paladin.vote/#/proposal/0xf18b3329cf0513d8b4b42d9414945050e0dd31a4031a628565ffa88402289bee",
+      "internal": false,
+      "reflection": false,
+      "title": "Snapshot",
+      "clicks": 2
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-15-token-swap-with-primedao-formerly-pgp-15/255/7",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   709,
+   713,
+   717,
+   721,
+   723,
+   724,
+   750
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1522
+  ],
+  [
+   7,
+   1515
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [],
+ "tags_descriptions": {},
+ "fancy_title": "PGM-15 : Token Swap with PrimeDAO (Formerly PGP-15)",
+ "id": 255,
+ "title": "PGM-15 : Token Swap with PrimeDAO (Formerly PGP-15)",
+ "posts_count": 7,
+ "created_at": "2022-06-06T11:40:53.824Z",
+ "views": 530,
+ "reply_count": 2,
+ "like_count": 10,
+ "last_posted_at": "2022-06-13T15:38:51.938Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "pgm-15-token-swap-with-primedao-formerly-pgp-15",
+ "category_id": 28,
+ "word_count": 425,
+ "deleted_at": null,
+ "user_id": 1,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": null,
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_255",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 7,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 4,
+ "show_read_indicator": false,
+ "thumbnails": null,
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PGM-9 : Tip PrimeDAO for their support during the lPAL LBP (Formerly PGP-9)",
+   "id": 216,
+   "title": "PGM-9 : Tip PrimeDAO for their support during the lPAL LBP (Formerly PGP-9)",
+   "slug": "pgm-9-tip-primedao-for-their-support-during-the-lpal-lbp-formerly-pgp-9",
+   "posts_count": 15,
+   "reply_count": 4,
+   "highest_post_number": 15,
+   "image_url": null,
+   "created_at": "2022-04-14T15:33:09.268Z",
+   "last_posted_at": "2022-04-19T07:17:59.788Z",
+   "bumped": true,
+   "bumped_at": "2022-04-19T07:17:59.788Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 41,
+   "views": 805,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 7,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 110,
+      "username": "LuukDAO",
+      "name": "LuukDAO",
+      "avatar_template": "/user_avatar/gov.paladin.vote/luukdao/{size}/140_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 75,
+      "username": "fig",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/fig/{size}/98_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-XX: Spiral DAO x Paladin strategic partnership &amp; Token Swap",
+   "id": 422,
+   "title": "PGM-XX: Spiral DAO x Paladin strategic partnership & Token Swap",
+   "slug": "pgm-xx-spiral-dao-x-paladin-strategic-partnership-token-swap",
+   "posts_count": 4,
+   "reply_count": 1,
+   "highest_post_number": 4,
+   "image_url": null,
+   "created_at": "2023-04-23T12:53:03.983Z",
+   "last_posted_at": "2023-04-27T07:52:09.514Z",
+   "bumped": true,
+   "bumped_at": "2023-04-27T08:41:58.793Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 5,
+   "views": 347,
+   "category_id": 31,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 175,
+      "username": "dioL",
+      "name": "",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/8797f3/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-16 : PAL x APW token swap (Formerly PGP-16)",
+   "id": 265,
+   "title": "PGM-16 : PAL x APW token swap (Formerly PGP-16)",
+   "slug": "pgm-16-pal-x-apw-token-swap-formerly-pgp-16",
+   "posts_count": 3,
+   "reply_count": 0,
+   "highest_post_number": 3,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/1bb3c85cf672086602dfd23dbee61c9709542e81_2_1024x497.png",
+   "created_at": "2022-06-13T18:37:47.083Z",
+   "last_posted_at": "2022-06-16T15:46:27.817Z",
+   "bumped": true,
+   "bumped_at": "2022-06-16T15:46:27.817Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 9,
+   "views": 642,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 84,
+      "username": "Beguin",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/ecccb3/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-6 : Transferability Event Strategy (Formerly PGP-6)",
+   "id": 157,
+   "title": "PGM-6 : Transferability Event Strategy (Formerly PGP-6)",
+   "slug": "pgm-6-transferability-event-strategy-formerly-pgp-6",
+   "posts_count": 26,
+   "reply_count": 12,
+   "highest_post_number": 26,
+   "image_url": null,
+   "created_at": "2022-02-01T17:38:08.209Z",
+   "last_posted_at": "2022-03-22T21:09:29.598Z",
+   "bumped": true,
+   "bumped_at": "2022-03-22T21:09:29.598Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 68,
+   "views": 1917,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 14,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 65,
+      "username": "disiaque.eth",
+      "name": "",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/b77776/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 32,
+      "username": "E231",
+      "name": "E231",
+      "avatar_template": "/user_avatar/gov.paladin.vote/e231/{size}/47_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 12,
+      "username": "GHunter",
+      "name": "GHunter",
+      "avatar_template": "/user_avatar/gov.paladin.vote/ghunter/{size}/110_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-52 Treasury Management #12",
+   "id": 552,
+   "title": "PGM-52 Treasury Management #12",
+   "slug": "pgm-52-treasury-management-12",
+   "posts_count": 6,
+   "reply_count": 3,
+   "highest_post_number": 6,
+   "image_url": null,
+   "created_at": "2024-04-22T19:16:31.994Z",
+   "last_posted_at": "2024-04-29T03:10:15.147Z",
+   "bumped": true,
+   "bumped_at": "2024-04-29T03:10:15.147Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 5,
+   "views": 493,
+   "category_id": 21,
+   "featured_link": null,
+   "op_like_count": 2,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 1,
+    "username": "Figue",
+    "name": "Romain",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "post_count": 3,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "admin": true,
+    "trust_level": 4
+   },
+   {
+    "id": 31,
+    "username": "Dydymoon",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "post_count": 2,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 110,
+    "username": "LuukDAO",
+    "name": "LuukDAO",
+    "avatar_template": "/user_avatar/gov.paladin.vote/luukdao/{size}/140_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 1
+   },
+   {
+    "id": 118,
+    "username": "svpal",
+    "name": null,
+    "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/ee7513/{size}.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 1
+   }
+  ],
+  "created_by": {
+   "id": 1,
+   "username": "Figue",
+   "name": "Romain",
+   "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+  },
+  "last_poster": {
+   "id": 1,
+   "username": "Figue",
+   "name": "Romain",
+   "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+  },
+  "links": [
+   {
+    "url": "https://signal.paladin.vote/#/proposal/0xf18b3329cf0513d8b4b42d9414945050e0dd31a4031a628565ffa88402289bee",
+    "title": "Snapshot",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 2,
+    "user_id": 1,
+    "domain": "signal.paladin.vote",
+    "root_domain": "paladin.vote"
+   },
+   {
+    "url": "https://deals.prime.xyz/deal/nwuncLfgHB4nEbDXH25gHH",
+    "title": "Prime Deals",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 1,
+    "domain": "deals.prime.xyz",
+    "root_domain": "prime.xyz"
+   }
+  ]
+ },
+ "bookmarks": []
+}

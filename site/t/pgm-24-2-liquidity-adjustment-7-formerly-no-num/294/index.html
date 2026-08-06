@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-24.2 : Liquidity Adjustment #7 (Formerly No Num) — Paladin Governance</title>
+<meta name="description" content="TL-DR: Reduce and stop LM in the palStkAave module and move it to the Balancer pool Context: As stated in PuRe 1 2, confirmed in PGP-4 and extended in PGP-12, we regularly update o">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-approved/28/">PGM - Approved</a>
+      <span class="code mono">PGM-24</span>
+    </div>
+    <h1>PGM-24.2 : Liquidity Adjustment #7 (Formerly No Num)</h1>
+    <p class="tmeta mono">
+      04 October 2022 &middot;
+      3 posts &middot;
+      684 views &middot;
+      3 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2022-10-04T11:03:42.300Z">04 Oct 2022</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p><em>TL-DR: Reduce and stop LM in the palStkAave module and move it to the Balancer pool</em></p>
+<p><strong>Context:</strong><br>
+As stated in PuRe 1 2, confirmed in PGP-4 and extended in PGP-12, we regularly update our LM program.</p>
+<p>Reminder : The LM campaign was created to push the deposit pools to proposal threshold, this goal hasn’t been reached yet, the stkAave pool is currently experiencing stalled TVL. The new stkAave code should only be live end of Q4, in the meantime, we need to allocate the LM in a more efficient way as the market is bleeding pretty hard and most PAL dumped comes from palStkAave LM.</p>
+<p><strong>Rationale:</strong><br>
+The current LM allocates 100,000 PAL / month to the palStkAave pool. While this was reasonable during a bull market, it is impossible to manage in a bear market as it is a pool that drives no revenue. Furthermore, most emissions dumped are happening on this vault.</p>
+<p>This represents 60% of our LM for 0 revenue while we are being net positive one the emissions on Quest. By moving our palStkAave/Aave pool on Balancer we aim to merge both incentives program and move the incentives from the vault to the pool (via Quest) over the next 6 weeks in the following fashion:</p>
+<ul>
+<li>11/10 - 18/10 → 80% in the vault &amp; 20% in Quest</li>
+<li>18/10 - 25/10 → 70% in the vault &amp; 30% in Quest</li>
+<li>25/10 - 01/11 → 50% in the vault &amp; 50% in Quest</li>
+<li>01/11 - 08/11 → 25% in the vault &amp; 75% in Quest</li>
+<li>08/11 - 15/11 → 10% in the vault &amp; 90% in Quest</li>
+<li>22/11 onwards → 100% in Quest</li>
+</ul>
+<p><strong>Means:</strong><br>
+<a href="https://app.balancer.fi/#/pool/0xae7bfd6fa54259fc477879712eebe34164d3a84f000200000000000000000376">None, the pool is already seeded;</a></p>
+<p><strong>Voting Options:</strong><br>
+Yes / No / Abstain</p></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/c5bbc1ff07-238_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">FrenchTony</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2022-10-04T13:01:16.326Z">04 Oct 2022</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="294">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<p>Do you think it’s necessary to shift the incentives gradually over 6 weeks? Why not move all at once?</p>
+</blockquote>
+</aside>
+<p>Yes, because we want to avoid users thinking that we stopped rewarding users. The 6 weeks is a transition period that will allow us to attract sticky voters. Just yesterday a french influencer was saying nonsense on the topic, so I think we need to communicate very clearly on the migration.</p>
+<aside class="quote no-group" data-username="FrenchTony" data-post="2" data-topic="294">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/1de78a0ae8-238_2.png" class="avatar"> FrenchTony:</div>
+<blockquote>
+<ul>
+<li>What’s that StkAAVE code updgrade you mentioned? Can you share some details?</li>
+</ul>
+</blockquote>
+</aside>
+<p>I’m refering to the GHO release. It will affect stkAave.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2022-10-09T22:15:49.589Z">09 Oct 2022</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Optimistic vote posted on Snapshot: <a href="https://snapshot.org/#/palvote.eth/proposal/0x0b629182e99dd63e558f0004c879846805485c8e31fb99ba827ec9724f2a1390" class="inline-onebox" rel="noopener nofollow ugc">Snapshot</a></p></div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-20-bug-bounty-proposal-by-hats-finance-formerly-pgp-20/291/"><span class="pn-l">Previous</span>PGM-20 : Bug Bounty Proposal by Hats Finance (Formerly PGP-20)</a><a class="pn next" href="../../../t/pgm-21-optimizing-liquidity-management-for-pal-via-arrakis-genesis-house-formerly-pgp-21/296/"><span class="pn-l">Next</span>PGM-21 : Optimizing liquidity management for $PAL via Arrakis Genesis House (Formerly PGP-21)</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

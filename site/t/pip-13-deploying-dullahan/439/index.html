@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-13: Deploying Dullahan — Paladin Governance</title>
+<meta name="description" content="Summary: Deploy Dullahan and enable Paladin to collect fees Context: Paladin’s initial venture was a vote marketplace for governance tokens like stkAAVE. Its auto-compounding capab">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pip-approved/26/">PIP - Approved</a>
+      <span class="code mono">PIP-13</span>
+    </div>
+    <h1>PIP-13: Deploying Dullahan</h1>
+    <p class="tmeta mono">
+      19 June 2023 &middot;
+      17 posts &middot;
+      1084 views &middot;
+      6 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-06-19T08:40:58.452Z">19 Jun 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p><em>Summary: Deploy Dullahan and enable Paladin to collect fees</em></p>
+<p><strong>Context:</strong><br>
+Paladin’s initial venture was a vote marketplace for governance tokens like stkAAVE. Its auto-compounding capabilities enabled it to attract over 60,000 stkAave in 2022.</p>
+<p>Capitalizing on Aave’s new tokenomics enabled by the launch of GHO, we have reworked our vault to create Dullahan.</p>
+<p>Vote lending will be ceased on Dullahan as its sole aim is to promote the adoption of GHO while also incentivizing stkAAVE participation via a representative system. The governance power in Dullahan will instead be managed by an appointed delegate from the Paladin ecosystem. Their goal will be to advocate for Dullahan depositors, AAVE and Paladin. <a href="../../../t/pgm-34-appoint-delegates-to-better-represent-our-dapps-in-their-respective-ecosystem/438/">See PGM-36 for more info</a>.</p>
+<p><strong>Rationale:</strong><br>
+Paladin has built a brand with the Aave community, an expertise around the AAVE token and has a specific vision for Dullahan: building the prime venue for non-AAVE holders to borrow GHO while enabling stkAAVE holders to maximize their potential yield.This is possible because Dullahan can allow GHO borrowers to access discounted minting power from its depositors. Those depositors will be able to enjoy auto-compounding of safety module returns and the passive fees earned from GHO borrowing.</p>
+<p>Users can zap into the vault with AAVE, which is immediately staked, or directly with stkAAVE. Borrowers will continue to interact with AAVE V3 market but through a Dullahan interface that manages their borrowed discount rate.</p>
+<p>Dullahan’s audit has been sponsored by AAVE Grants.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/471088150e-b6f11fe14c7b995d85e93ed08c9de0d69302b1ce.jpeg" data-download-href="../../../assets/6f605d077a-q6nvpaz85BKr8UkEIuwX035fD54.jpeg" title=""><img src="../../../assets/cd5b16e998-b6f11fe14c7b995d85e93ed08c9de0d69302b1ce_2_508x500.jpeg" alt="" data-base62-sha1="q6nvpaz85BKr8UkEIuwX035fD54" width="508" height="500" role="presentation" srcset="../../../assets/cd5b16e998-b6f11fe14c7b995d85e93ed08c9de0d69302b1ce_2_508x500.jpeg, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/b6f11fe14c7b995d85e93ed08c9de0d69302b1ce_2_762x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/b6f11fe14c7b995d85e93ed08c9de0d69302b1ce_2_1016x1000.jpeg 2x" data-dominant-color="121213"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename"></span><span class="informations">1600×1574 245 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>The Paladin protocol will be earning stkAAVE and GHO as fees starting from the moment Dullahan is deployed.</p>
+<p><strong>Means:</strong></p>
+<ul>
+<li>Deploying the smart contracts and directing revenue streams to Paladin Treasury Contracts;</li>
+</ul>
+<p><strong>Technical implementation:</strong><br>
+The Dullahan system is composed of 3 main components:</p>
+<ul>
+<li>The Vault, holding the stkAAVE and claiming rewards from the Aave Safety Module to stake in more stkAAVE. When depositing in the Vault, the user will receive dstkAAVE token, which is a rebasing token representing the share of the user in the Vault in a way that 1 dstkAAVE is always equal 1 stkAAVE.</li>
+<li>The Staking contract, where dstkAAVE can be staked to receive the rewards from renting stkAAVE for GHO discount (rewards are in GHO). Users that chose not to stake (to LP in a pool for example) will forfeit those rewards to other stakers.</li>
+<li>The Pod Manager, handling the main logic allowing users to create Pods (contract interfacing Aave V3 to supply and borrow GHO) and pull stkAAVE from the Vault into Pods to apply the discount on GHO interest rate. Renting fees are applied to Pod based on the amount of stkAAVE rented, and those renting fees are only payable using GHO (fees are always paid before the debt is repaid in Pods). Pods also handle logic allowing the held stkAAVE to claim the Safety Module rewards and stake them into more stkAAVE.</li>
+</ul>
+<p><strong>Voting Options:</strong></p>
+<ul>
+<li>Yes, Deploy</li>
+<li>No, Rework design</li>
+<li>Abstain</li>
+</ul>
+<p><strong>Community poll:</strong></p>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><ul>
+<li data-poll-option-id="3b5de5b5de94fcfa815a43238ade643e">For</li>
+<li data-poll-option-id="90f00905354f08ec064f0eb09f9c6f65">Against</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/f0d06d646a-255_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kene_StableLab</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-06-19T09:39:46.159Z">19 Jun 2023</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="1" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>This is possible because Dullahan can allow GHO borrowers to access discounted minting power from its depositors. Those depositors will be able to enjoy auto-compounding of safety module returns and the passive fees earned from GHO borrowing.</p>
+</blockquote>
+</aside>
+<p>Looking forward to seeing the results of Dullahan being deployed. With Dullahan we will be meeting an essential need for compounded safety module returns, hand in hand with fees generated from GHO borrowing.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/22b016a4b2-213_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">StephaneSG</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-06-19T09:41:42.358Z">19 Jun 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Love the fact that the dstkAAVE token becomes a rebasing token, with a 1 to 1 ratio :<br>
+This could greatly simplify the set up of a efficient AAVE / dstkAAVE pool, with a controlled deviation from actual value, compared to the AAVE / palstkAAVE pool.<br>
+Like a Uni v3 (v4?) pool with a custom assets ratio, managed by Arrakis or equivalent. Wdyt ?</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-06-19T11:45:37.064Z">19 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for putting this proposal, quite hyped about this release, it was teased for a long time ! Hopefully it should be good in a few weeks max <img src="../../../assets/29f88955d1-pray.png" title=":pray:" class="emoji" alt=":pray:" loading="lazy" width="20" height="20"></p>
+<aside class="quote no-group" data-username="Figue" data-post="1" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>The Staking contract, where dstkAAVE can be staked to receive the rewards from renting stkAAVE for GHO discount (rewards are in GHO). Users that chose not to stake (to LP in a pool for example) will forfeit those rewards to other stakers.</p>
+</blockquote>
+</aside>
+<p>Can you confirm that SM rewards are still accumulated by LPs ?</p>
+<p>Also, doesn’t feels right to prevent LPs to earn fees from the new Dullahan feature, maybe there is a way to create an proof of deposit when staking in the reward contact, which would be the one deposited in LPs (for example “StkdStkAAVE”) so that LPs could also claim rewards from the staking contract ?</p>
+<aside class="quote no-group" data-username="StephaneSG" data-post="3" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/a1c862fa51-213_2.png" class="avatar"> StephaneSG:</div>
+<blockquote>
+<p>This could greatly simplify the set up of a efficient AAVE / dstkAAVE pool, with a controlled deviation from actual value, compared to the AAVE / palstkAAVE pool.</p>
+</blockquote>
+</aside>
+<p>Agree, it can make sense to also consider Maverick for this type of pool, however if there is a way to wrap dstkAAVE in the reward contract, I don’t think this one would be rebasing too, so we’d have the same issue for LPs.</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/eb86f07659-235_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">0xtekgrinder</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-06-22T11:06:13.269Z">22 Jun 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="4" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Also, doesn’t feels right to prevent LPs to earn fees from the new Dullahan feature, maybe there is a way to create an proof of deposit when staking in the reward contact, which would be the one deposited in LPs (for example “StkdStkAAVE”) so that LPs could also claim rewards from the staking contract ?</p>
+</blockquote>
+</aside>
+<p>Quite agree with you, if we can manage to make some kind of boosted pools it could bring more attractivity for LPs</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-06-22T13:51:05.427Z">22 Jun 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>On the subject of dstkAAVE :<br>
+Yes the rebasing token was chosen so 1 dstkAAVE always equals 1 stkAAVE (and so 1 AVVE as long as there is no slashing). This would allow pools on some DEX where the rebasing factor will allow for easy exit for holders into AAVE.<br>
+But on some other DEX, such as Balancer, that does not handle well rebasing tokens (take stETH for example), this would require some light wrapper to be integrated in a pool (same logic as wstETH).</p>
+<p>On the subject of Staking :<br>
+The design choice of not streaming GHO rewards to dstkAAVE directly was mainly to prevent those rewards to be lost when a holder would deposit the dstkAAVE in a Pool, because the AAVE rewards are re-staked easily, but in the case of GHO it would have been accruing to the address holding, so in that case to the Pool contract, which would mean the rewards would be lost, as the pool would not be able to claim it. Instead, the idea is if there is a need, some type of Boosted Pool that stake the dstkAAVe while not used would be a better alternative to consider further down the line.</p>
+<p>The current Staker design does not issue shares when staking, as this system is not aimed to be used as an LP token, but rather integrated in other product as a yield source. If there is a need for such share, a wrapper around the contract could be later deployed (imagine it the same way Convex did for staked cvxCRV lately). But in the same logic as dstkAAVE, keep in mind that such share token deposited in a Pool not able to claim the rewards will accrue it instead of the user LPing, and effectively lose the rewards.</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-06-26T08:47:19.583Z">26 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>If no other comment arise, we will push the proposal tomorrow</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2023-06-26T09:11:50.428Z">26 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>But on some other DEX, such as Balancer, that does not handle well rebasing tokens (take stETH for example), this would require some light wrapper to be integrated in a pool (same logic as wstETH).</p>
+</blockquote>
+</aside>
+<p>The solution seems similar to what I described above no ? Creating a wrapper thatt is not 1:1 for LPs.</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>If there is a need for such share, a wrapper around the contract could be later deployed (imagine it the same way Convex did for staked cvxCRV lately).</p>
+</blockquote>
+</aside>
+<p>There is clearly a need for this from the start imo, I get that a migration could be done later, but why deploy a contrat not issuing shares when it’s clearly not what the community think is best, and do a migration later, instead of implementing this change before deploying and while GHO is still not live ?</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>But in the same logic as dstkAAVE, keep in mind that such share token deposited in a Pool not able to claim the rewards will accrue it instead of the user LPing, and effectively lose the rewards.</p>
+</blockquote>
+</aside>
+<p>I don’t understand why rewards would not be claimable with a wrapper/underlying receipt token. The dstkAAVE would remain staked on the rewards contract, allowing to claim the yield from Dullahan, and the receipt token like “StkdstkAAVE” or “PaldstkAAVE” would not be 1:1 and could be deposited in LPs</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2023-06-26T09:20:03.242Z">26 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>I don’t understand why rewards would not be claimable with a wrapper/underlying receipt token. The dstkAAVE would remain staked on the rewards contract, allowing to claim the yield from Dullahan, and the receipt token like “StkdstkAAVE” or “PaldstkAAVE” would not be 1:1 and could be deposited in LPs</p>
+</blockquote>
+</aside>
+<p>Please read this before including everyone in your opinion. At some point we have to decide if we want a wrapper compatible with an LP strategy or if we want a composable wrapper that farms (but won’t be able to be used efficiently as LP)</p>
+<aside class="quote no-group" data-username="StephaneSG" data-post="3" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/a1c862fa51-213_2.png" class="avatar"> StephaneSG:</div>
+<blockquote>
+<p>Love the fact that the dstkAAVE token becomes a rebasing token, with a 1 to 1 ratio :<br>
+This could greatly simplify the set up of a efficient AAVE / dstkAAVE pool, with a controlled deviation from actual value, compared to the AAVE / palstkAAVE pool.</p>
+</blockquote>
+</aside></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2023-06-26T09:24:41.025Z">26 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I read it, agreed with it and my suggestion includes both possibilities:</p>
+<ul>
+<li>dstkAAVE at 1:1 with AAVE only for staking (it can also be used for CL but without rewards as Koga mentioned)</li>
+<li>Mint a wrapper /  receipt token that is not 1:1 with dstkAAVE that can still be used in LPs  strategies</li>
+</ul>
+<p>Seems the only update required is that the staking contract needs to issue a receipt token, doesn’t seems too complex to change</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2023-06-26T09:39:14.091Z">26 Jun 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="10" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Mint a wrapper / receipt token that is not 1:1 with dstkAAVE that can still be used in LPs strategies</p>
+</blockquote>
+</aside>
+<p>This was litterally the pb in v1, why would we want to replicate it?<br>
+I’m not saying we shouldn’t have a wrapper, I agree with you, but just not to LP</p></div>
+</li><li class="post" id="post-12">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-12">#12</a>
+      <time datetime="2023-06-26T10:24:01.797Z">26 Jun 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="8" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>The solution seems similar to what I described above no ? Creating a wrapper thatt is not 1:1 for LPs.</p>
+</blockquote>
+</aside>
+<p>Yes, and as I said, it’s the only choice for LPing.</p>
+<p>The reason there is no share emitted when staking is to prevent from a situation where users think this share can be used as any token and start LPing with it, and lose their yield by doing so.<br>
+Because the way rewards work in the Staking module, they are accrued by the address depositing. If there is a share token, it would accrue for the address holding them instead. So if you LP with your share, the pool contract will accrue rewards from all the LPing users, with no way for them to retrieve it.<br>
+And before anyone asks, no there is not another logic possible to accrue rewards to address that would not be gamed or potentially exploited.</p>
+<p>We think it’s best for now to do without the shares for the Staking module, so only dstkAAVE and a possible wdstkAAVE are used to LP, and when the way the protocol works is clear for amm users and won’t lead to situation were they lose their rewards, we can (if necessary) see for a share token for the Staking module.</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2023-07-04T06:29:47.024Z">04 Jul 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>If no other comments arise, we will push the vote tomorrow</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2023-07-04T18:24:00.847Z">04 Jul 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>After some discussions with Koga to understand the issue, it seems the blocker comes from the Staking Module design and the way Dullahan protocol fees are distributed if got it right.</p>
+<p>Considering that Dullahan is already coded &amp; audited, and since the contracts are not upgradable, I guess the only way to change that would be a V2 deployment ?</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="6" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>Instead, the idea is if there is a need, some type of Boosted Pool that stake the dstkAAVe while not used would be a better alternative to consider further down the line.</p>
+</blockquote>
+</aside>
+<p>In the meantime, can we explore this possibility ? How would be managed the rewards in this scenario ? Also why not prepare it for the launch if technically possible ?</p></div>
+</li><li class="post" id="post-15">
+  <div class="post-head">
+    <img class="av" src="../../../assets/22b016a4b2-213_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">StephaneSG</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-15">#15</a>
+      <time datetime="2023-07-04T20:51:14.342Z">04 Jul 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Well, I think that the proposed setup is great.<br>
+I just wish Mangrove could be deployed on Mainnet !<br>
+Imagine : no more need for LPing in traditional AMMs, just programmable liquidity, perfect for this kind of situation.<br>
+dStkAAVE would be liquidity to be swap at a 1:1 price AND could be staked while unused.<br>
+No more need for pool management or arbitrage, which would be great for the end user and the protocol.</p>
+<p>Just like Koga said. Maybe some solution will appear in the near future, who knows.</p></div>
+</li><li class="post" id="post-16">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-16">#16</a>
+      <time datetime="2023-07-06T08:23:28.200Z">06 Jul 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="StephaneSG" data-post="15" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/a1c862fa51-213_2.png" class="avatar"> StephaneSG:</div>
+<blockquote>
+<p>dStkAAVE would be liquidity to be swap at a 1:1 price AND could be staked while unused.<br>
+No more need for pool management or arbitrage, which would be great for the end user and the protocol.</p>
+</blockquote>
+</aside>
+<p>This is actually doable with a Balancer Boosted Pool</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="14" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Considering that Dullahan is already coded &amp; audited, and since the contracts are not upgradable, I guess the only way to change that would be a V2 deployment ?</p>
+</blockquote>
+</aside>
+<p>At the moment there is no v2 planned, but if someone wants to upgrade the protocol, they are free to do it. Most of it can be solved with a Boosted Pool and better liquidity management strategies, so we (Mithras Labs) would rather leave these choices and opportunities to other community members.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="14" data-topic="439">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>In the meantime, can we explore this possibility ? How would be managed the rewards in this scenario ? Also why not prepare it for the launch if technically possible ?</p>
+</blockquote>
+</aside>
+<p>It is being worked on, can’t tell if it will be ready for launch.</p>
+<p>I pushed the vote here: <a href="https://signal.paladin.vote/#/proposal/0x5c5e617cd61e31e847549376249021f0bf25cbba881e511a655905ce8f31bf80" class="inline-onebox">Snapshot</a></p></div>
+</li><li class="post" id="post-17">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-17">#17</a>
+      <time datetime="2023-07-06T08:34:17.422Z">06 Jul 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum PIP-13: 783 685 votes</p>
+<p><img src="../../../assets/0b3830b72d-a939db789c358d002374990baa73710602676613.png" alt="image" data-base62-sha1="o92EnhIqVV2SusIyTVWhACQtmHV" width="458" height="179"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,3 918 423,42
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,391 842
+PGM,15,00%,587 764
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-34-appoint-delegates-to-better-represent-our-dapps-in-their-respective-ecosystem/438/"><span class="pn-l">Previous</span>PGM-34: Appoint delegates to better represent our dapps in their respective ecosystem</a><a class="pn next" href="../../../t/pgm-xx-paladin-alerts-analytics/443/"><span class="pn-l">Next</span>PGM-XX : Paladin Alerts (Analytics)</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

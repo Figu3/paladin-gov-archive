@@ -1,0 +1,1667 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 1069,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-01-25T17:26:19.193Z",
+    "cooked": "<p>Dear community,</p>\n<p>Some of you might have noticed we never proceeded with <a href=\"https://gov.paladin.vote/t/pgm-xx-refinancing-our-ageur-loan-with-a-loan-on-atlendis/308/9\">PGP-XX</a>.</p>\n<p>Initially Paladin was supposed to refinance its Angle loan with Atlendis. However, the market conditions for lending have radically changed since the FTX debacle.</p>\n<p>Atlendis communicated they were no longer ready to support us for the operation a few days before the deadline, which pushed us to ask for a new deadline before the end of the initial loan.</p>\n<p>This hard deadline was set on 31/01/23.</p>\n<p>Since then, we have spent a considerable amount of time negociating with lenders in order to find another taker for our refinancing.</p>\n<p>We pride ourselves in being a healthy DAO, and have offered a 12 month loan at 15% APY, which the DAO could easily pay off considering its revenue (39,000$ / month on average for S2-2022).</p>\n<p>The current impermanent loss in the pool is of 292,000 agEUR + 14,000 agEUR of interest, for a grand total of 306,000 agEUR.</p>\n<p>Bear in mind that Angle controls 1 000 000 PAL from the LP which they intend to dump if we don\u2019t pay them whole. Additionally, not honoring our debt would create significant backlash on our reputation, and prevent us from doing business with some DAOs in the future.</p>\n<p>Here are the solutions I have in mind:</p>\n<ol>\n<li>\n<p>We are currently in serious talks with Mimo Labs to refinance the loan, but in case the negotiations fail, we have to prepare alterative solutions;</p>\n</li>\n<li>\n<p>Liquidate DAO assets to pay off the loan.</p>\n</li>\n</ol>\n<p>We own almost 600,000$ of liquid assets (150 ETH in LP, 135 000 CRV, 1200 auraBAL, 30 000 of Quest fees) and we can sell some of them to honor the debt.</p>\n<p>However, this would mean we halve the Curve LP\u2019s size.</p>\n<ol start=\"3\">\n<li>\n<p>Open a community debt pool at 15% APY over 12 month where we try to refinance ourselves directly with our community;</p>\n</li>\n<li>\n<p>Offer a higher borrowing rate (25-30%) and try to see if any lenders will bite.</p>\n</li>\n</ol>\n<p>This is highly risky for multiple reasons:</p>\n<ul>\n<li>\n<p>30% APY are rates for distressed entities, we are very far from being one, it might send the wrong message to the markets;</p>\n</li>\n<li>\n<p>30% APY on 300,000$ is almost 90,000$ of interests, and i believe it to be terms that we should never offer;</p>\n</li>\n<li>\n<p>We have a very limited timeframe to pay-back Angle and I am not convinced someone will accept lending us on such short notice;</p>\n</li>\n</ul>\n<p>We can of course mix in various solutions, the goal is simply we mobilize the required funds.</p>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-03-17T14:18:03.505Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 8,
+    "reads": 22,
+    "readers_count": 21,
+    "score": 119.4,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 4,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.paladin.vote/t/pgm-xx-refinancing-our-ageur-loan-with-a-loan-on-atlendis/308/9",
+      "internal": true,
+      "reflection": false,
+      "title": "PGM-XX : Refinancing our agEUR loan with a loan on Atlendis",
+      "clicks": 9
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1072,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-01-31T17:03:43.742Z",
+    "cooked": "<p>Update: We have negociated acceptable terms with Mimo Labs. We will now proceed with a vote to ratify them (or negate them, which will imply liquidation of assets).</p>\n<p>The terms are the following:</p>\n<ul>\n<li>Paladin will borrow 300,000 PAR at 15% APR (3750 PAR of interest per month);</li>\n<li>Paladin will provide a collateral of ~150% composed of: 300,000$ of WETH/PAL + 87,000 CRV + 50,000 sdCRV as well as a warrant from my dev. company;</li>\n<li>The collateral will be deposited in a 3/3 Multi-sig with one member of Mimo Labs, one representative of Paladin and one independant third party, a public figure who\u2019s reputation is above the amounts at play;</li>\n</ul>\n<p>Funds will be transfered to the multisig today as it is the hard deadline but we will honor the DAO\u2019s choice in the end.</p>",
+    "post_number": 2,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-01-31T17:03:43.742Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 13,
+    "reads": 18,
+    "readers_count": 17,
+    "score": 188.6,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 4
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/2",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 4
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 4,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1073,
+    "name": "Starny",
+    "username": "Starny",
+    "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+    "created_at": "2023-01-31T17:06:09.902Z",
+    "cooked": "<p>Since I\u2019m biased , I\u2019ll vote abstain</p>",
+    "post_number": 3,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-01-31T17:06:09.902Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 18,
+    "readers_count": 17,
+    "score": 48.6,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "Starny",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 81,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/3",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1074,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2023-01-31T18:44:52.288Z",
+    "cooked": "<p>To answer the initial post (which should be in PGM category as about the treasury), I believe that we should avoid to liquidate strategic assets unless if we have no choice.<br>\nThe strategies have been deployed recently and are very lucrative for the DAO, so I\u2019m in favor of exploring the options 1, 3 and 4 first.</p>\n<p>As seen on this <a href=\"https://etherscan.io/tx/0x473cea1274bdd3de7b44e256ff2f92302f5f139a6d6043348b7fb6e06474502f\" rel=\"noopener nofollow ugc\">transaction</a>, the agEUR-PAL LP have been withdrawn 8 days ago, and 291125 agEUR are missing. Adding 14000 agEUR of interest to pay: At the current rate that\u2019s 332.5K$ to pay back.</p>\n<p>Here is an overview of the total of fees generated by the protocol (which can be sold minus the PAL and CRV, so 40800$)<br>\n<img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/04a761af8e7a3c5086be75e888320fc611e0f89f.png\" alt=\"image\" data-base62-sha1=\"FawrsNJy97Nvo1BtZRUec6k27B\" width=\"574\" height=\"237\"><br>\nThe total debt can be reduced to: 332.5k - 40.8k = 291.7K, let\u2019s say 295k$ to get a small margin, so 270k if we borrow in Euro, which can reduce the loan of 10%</p>\n<p>Since Mimo is interested in Option 1 it seems the best lead, however i\u2019m a bit worried in borrowing PAR as we get exposed to slippage (270k PAR to agEUR swap has 1.1% slippage on defillama) &amp; depeg risk as the liquidity is low, as well as the mainnet MCap: 7M$<br>\nI would be more comfortable borrowing in USDC if that\u2019s possible</p>\n<p>As for the collateral, makes totally sense to over-collateralize, and 150% might be a bit low.<br>\nThe PAL-WETH POL is worth 490k$ and the PAL-USDC is worth 77K$ so a total of 567k$<br>\nBy using the as collateral which requires less management, we could have a ratio of 192% (567/295k$), and keep the sdCRV which are in process to be sold for CVX locked, and the CRV that have to be allocated to st-yCRV.</p>\n<p>About the multisig, 3/3 seems limited security and can add issues when managing the POL yield.<br>\n5/8 or 6/9 might be better with 3 from Paladin, 3 From Mimo Labs and 2-3 public figures to insure safety and fluidity on this multisig (which would only have to claim &amp; send yield to the Locked Msig once or twice a month)</p>\n<p>Also, do we have more infos on the loan terms ?<br>\nI guess it\u2019s a 12 month debt, but do we have to pay back only interest each month and the capital at the end or both linearly?<br>\nCan we pay back by anticipation part of the loan over the year to recalculate &amp; reduce the interest left to pay ?</p>\n<p>Looking forward for the answers and thanks a lot to MimoLabs for the proposed solution !</p>",
+    "post_number": 4,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-01-31T18:44:52.288Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 6,
+    "reads": 17,
+    "readers_count": 16,
+    "score": 53.4,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://etherscan.io/tx/0x473cea1274bdd3de7b44e256ff2f92302f5f139a6d6043348b7fb6e06474502f",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 1
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/4",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1075,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-01-31T22:20:41.949Z",
+    "cooked": "<p>Hello, thank you for such a thorough opinion.<br>\nI think its pretty obvious that a stablecoin provider wants to lend its own asset, not another one. Furthermore, PAR is far more stable than implied.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/1e7cbd7a244b61955e1a081dbc30db8e0c56c6c7.png\" data-download-href=\"/uploads/short-url/4lHzSitNpXfC8iaa5OTao15XoJF.png?dl=1\" title=\"Capture\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/1e7cbd7a244b61955e1a081dbc30db8e0c56c6c7_2_608x500.png\" alt=\"Capture\" data-base62-sha1=\"4lHzSitNpXfC8iaa5OTao15XoJF\" width=\"608\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/1e7cbd7a244b61955e1a081dbc30db8e0c56c6c7_2_608x500.png, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/1e7cbd7a244b61955e1a081dbc30db8e0c56c6c7_2_912x750.png 1.5x, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/1e7cbd7a244b61955e1a081dbc30db8e0c56c6c7_2_1216x1000.png 2x\" data-dominant-color=\"ECECF2\"><div class=\"meta\">\n<svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Capture</span><span class=\"informations\">1251\u00d71028 63.9 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg>\n</div></a></div></p>\n<p>However, if you are worried about a risk of depeg, you should see this more as an opportunity to pay back the loan cheaper than anything else as the DAO will not be holding PAR for other reasons than paying back the loan.</p>\n<ul>\n<li>\n<p>Concerning slippage, we have found a pathing to get down to 0.6% slippage, which is acceptable for such quantity.</p>\n</li>\n<li>\n<p>I am not sure which issues could happen with a 3/3 MS concerning the PoL management could you expand? This is clearly a a detail that can be modified further down the like.</p>\n</li>\n<li>\n<p>Regarding the loan term, its for 12 months with monthly interest expected to be paid, but I haven\u2019t gotten any answers yet on paying back in anticipation</p>\n</li>\n<li>\n<p>Finally, on the subject of PoL vs CVX, I heavily disagree. A lender will prefer liquid assets, and having someone with liquidation power own half or more of the PoL means he can reduce our liquidity to smitherens if worst comes through. We believe it is much better for us to swap to CVX and lock on the liquidator\u2019s MS, and then delegate to paladin-voter.eth if possible. Similarly while I agree we should swap the Quest fees to stablecoin, I disagree that we should use them now to reduce the loan size.<br>\nInstead we should focus on building a stablecoin treasury to either swap out the assets used as collateral, reimburse the loan in anticipation, or simply prepare the capital necessary to pay it back in full in 12 months.</p>\n</li>\n</ul>\n<p>Vote will be up once we have the info on repayment options.</p>",
+    "post_number": 5,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-01-31T22:20:41.949Z",
+    "reply_count": 1,
+    "reply_to_post_number": 4,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 16,
+    "readers_count": 15,
+    "score": 8.2,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/1e7cbd7a244b61955e1a081dbc30db8e0c56c6c7.png",
+      "internal": false,
+      "reflection": false,
+      "title": "1e7cbd7a244b61955e1a081dbc30db8e0c56c6c7.png",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "reply_to_user": {
+     "id": 31,
+     "username": "Dydymoon",
+     "name": "",
+     "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/5",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1076,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2023-02-01T10:31:08.624Z",
+    "cooked": "<aside class=\"quote no-group\" data-username=\"Figue\" data-post=\"5\" data-topic=\"377\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/figue/48/38_2.png\" class=\"avatar\"> Figue:</div>\n<blockquote>\n<p>However, if you are worried about a risk of depeg, you should see this more as an opportunity to pay back the loan cheaper than anything else as the DAO will not be holding PAR for other reasons than paying back the loan.</p>\n</blockquote>\n</aside>\n<p>I was thinking about the other side of the depeg ofc, but this can be arb quickly so agree it shouldn\u2019t be a big issue.</p>\n<aside class=\"quote no-group\" data-username=\"Figue\" data-post=\"5\" data-topic=\"377\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/figue/48/38_2.png\" class=\"avatar\"> Figue:</div>\n<blockquote>\n<p>Concerning slippage, we have found a pathing to get down to 0.6% slippage, which is acceptable for such quantity.</p>\n</blockquote>\n</aside>\n<p>Interesting, which path ? Just checked and DefiLlama shows 295k agEUR for 300k PAR.</p>\n<aside class=\"quote no-group\" data-username=\"Figue\" data-post=\"5\" data-topic=\"377\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/figue/48/38_2.png\" class=\"avatar\"> Figue:</div>\n<blockquote>\n<p>I am not sure which issues could happen with a 3/3 MS concerning the PoL management could you expand? This is clearly a a detail that can be modified further down the like.</p>\n</blockquote>\n</aside>\n<p>I just meant that we more tx to do with locked assets as we vote and farrm assets as we might compound. Sure this can be changed after but it\u2019s important imo.</p>\n<aside class=\"quote no-group\" data-username=\"Figue\" data-post=\"5\" data-topic=\"377\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/figue/48/38_2.png\" class=\"avatar\"> Figue:</div>\n<blockquote>\n<p>Finally, on the subject of PoL vs CVX, I heavily disagree. A lender will prefer liquid assets, and having someone with liquidation power own half or more of the PoL means he can reduce our liquidity to smitherens if worst comes through. We believe it is much better for us to swap to CVX and lock on the liquidator\u2019s MS, and then delegate to paladin-voter.eth if possible. Similarly while I agree we should swap the Quest fees to stablecoin, I disagree that we should use them now to reduce the loan size.</p>\n</blockquote>\n</aside>\n<p>You say liquidators want liquid assets, then that we should lock assets on their multisig, the POL is more liquid than vlCVX.</p>\n<p>Not sure to understand why borrow more than needed and pay interests on a bigger amount ?</p>\n<aside class=\"quote no-group\" data-username=\"Figue\" data-post=\"5\" data-topic=\"377\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex005/user_avatar/gov.paladin.vote/figue/48/38_2.png\" class=\"avatar\"> Figue:</div>\n<blockquote>\n<p>Instead we should focus on building a stablecoin treasury to either swap out the assets used as collateral, reimburse the loan in anticipation, or simply prepare the capital necessary to pay it back in full in 12 months.</p>\n</blockquote>\n</aside>\n<p>Agree, but which assets will be sold and how to accumulate the stable treasury will be another topic, the terms should be that the Loan multisig periodically (monthly ?) send the Paladin yield to one of the Paladin Msigs which will manage it\u2019s treasury (maybe after selling enough to cover the interests but it requires more interactions on the Loan Msig)</p>",
+    "post_number": 6,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-02-01T10:31:08.624Z",
+    "reply_count": 0,
+    "reply_to_post_number": 5,
+    "quote_count": 1,
+    "incoming_link_count": 0,
+    "reads": 16,
+    "readers_count": 15,
+    "score": 3.2,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/6",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1077,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-02-01T18:38:34.942Z",
+    "cooked": "<p>Okay the deal was finalised with the same terms as above but with the loan denominated in USDC, the installments due monthly, and the possibility to pay back in anticipation.</p>",
+    "post_number": 7,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-02-01T18:38:34.942Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 16,
+    "readers_count": 15,
+    "score": 33.2,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 2
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/7",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 2
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 2,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1078,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-02-01T18:52:48.368Z",
+    "cooked": "<p>Vote live: <a href=\"https://signal.paladin.vote/#/proposal/0x285e78c7ea21c2b2692eeb9ae3b5cd07b969a307b8dede75b2639b0c8e304910\" class=\"inline-onebox\">Snapshot</a></p>",
+    "post_number": 8,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-02-01T18:52:48.368Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 16,
+    "readers_count": 15,
+    "score": 8.2,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://signal.paladin.vote/#/proposal/0x285e78c7ea21c2b2692eeb9ae3b5cd07b969a307b8dede75b2639b0c8e304910",
+      "internal": false,
+      "reflection": false,
+      "title": "Snapshot",
+      "clicks": 19
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/8",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1081,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2023-02-02T19:47:48.887Z",
+    "cooked": "<p>Quorum for PEP-1: 178686 votes</p>\n<p><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/8624110147c04b82f8b76d49627a4b163e74d3ca.png\" alt=\"image\" data-base62-sha1=\"j8FfGxeqYoCbH87RzBh3yOi2JlM\" width=\"406\" height=\"155\"></p>\n<aside class=\"onebox googledocs\" data-onebox-src=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\">\n  <header class=\"source\">\n\n      <a href=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\" target=\"_blank\" rel=\"noopener nofollow ugc\">docs.google.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <a href=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\" target=\"_blank\" rel=\"noopener nofollow ugc\"><span class=\"googledocs-onebox-logo g-sheets-logo\"></span></a>\n\n<h3><a href=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\" target=\"_blank\" rel=\"noopener nofollow ugc\">Paladin DAO Quorums &amp;amp; Gov Framework</a></h3>\n\n<p>Quorum / Category\n\n\nhttps://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6\nhPAL Supply,3573718,827\nProposal Category,Quorum %,hPAL Needed for Quorum \nPIR,10,00%,357\u202f372\nPGM,15,00%,536\u202f058\nPIP,20,00%...</p>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n",
+    "post_number": 9,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-02-02T19:47:48.887Z",
+    "reply_count": 1,
+    "reply_to_post_number": 8,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 16,
+    "readers_count": 15,
+    "score": 8.2,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing",
+      "internal": false,
+      "reflection": false,
+      "title": "Paladin DAO Quorums & Gov Framework - Google Sheets",
+      "clicks": 1
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pgm-xx-refinancing-our-ageur-loan-with-a-loan-on-atlendis/308/10",
+      "internal": true,
+      "reflection": true,
+      "title": "PGM-XX : Refinancing our agEUR loan with a loan on Atlendis",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "reply_to_user": {
+     "id": 1,
+     "username": "Figue",
+     "name": "Romain",
+     "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/9",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1119,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2023-03-09T09:13:38.907Z",
+    "cooked": "<p>PEP-1 : Recap of the actions taken to avoid the DAO liquidation.</p>\n<p><strong>Summary:</strong><br>\nActions taken by the treasury committee to avoid the DAO liquidation.</p>\n<p><strong>Context:</strong><br>\nIn April 2022, the <a href=\"https://gov.paladin.vote/t/pgm-10-expanding-liquidity-into-other-dexes-with-an-under-collateralized-loan-formerly-pgp-10/224\">PGM-10</a> was voted to take a 500,000 agEUR under-collateralized loan from Angle Protocol and pairing it with 500,000 PAL to have a 1M \u20ac pair on Uniswap v2.</p>\n<p>In October 2022, the <a href=\"https://gov.paladin.vote/t/pgm-xx-refinancing-our-ageur-loan-with-a-loan-on-atlendis/308\">PGM-XX</a> was discussed to refinance the loan with Atlandis by borrowing 300k agEUR but was never voted on as the market conditions changed considerably.</p>\n<p>In January 2023, this solution was no longer possible, and the core team spent some time negotiating with lenders to find another taker for the refinancing which led to the <a href=\"https://gov.paladin.vote/t/pep-01-refinancing-the-angle-loan/377/5\">PEP-1</a> topic to discuss the available options.</p>\n<p><strong>Emergency explanation:</strong><br>\nAs the deadline to repay the debt was close, the DAO was at risk to be liquidated, which would have sold more than 1M PAL on the market, creating a huge impact on incentives created by Paladin. This post will recap what happened to avoid a massive PAL sale on the market, which would have hurted the economic activity of the protocol.</p>\n<p><strong>Rationale:</strong><br>\nThe PEP-1 discussed the available options which were:</p>\n<ol>\n<li>Discuss with Mimo as potential lender</li>\n<li>Sell DAO assets</li>\n<li>Community debt pool</li>\n<li>Higher APR paid to lender</li>\n</ol>\n<p>As seen on snapshot, option 1 was voted for a 320K USDC loan to Mimo Labs at 15% APR for 12 months and collateralized by part of the treasury.</p>\n<p>However the urgency of the situation led to many actions taken by the treasury committee which were not voted on.</p>\n<p><strong>I) Treasury Preparation:</strong></p>\n<p>One of the solutions mentioned was to gather &amp; swap the non strategic assets held for USDC (This represents Quest fees &amp; some rewards generated)</p>\n<ol>\n<li>Transfer all Quest fees &amp; Warden reserves to the Community Multisig:</li>\n</ol>\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://etherscan.io/tx/0x3ea19e265cb336808b2c86304c89253e9f777a1053d31837715c45ae9365232b\">\n  <header class=\"source\">\n      <img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/04405d922ff4eafbb1443f5163625b5ba339211e.png\" class=\"site-icon\" width=\"48\" height=\"48\">\n\n      <a href=\"https://etherscan.io/tx/0x3ea19e265cb336808b2c86304c89253e9f777a1053d31837715c45ae9365232b\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum (ETH) Blockchain Explorer</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <div class=\"aspect-image\" style=\"--aspect-ratio:101/70;\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b10426e519efd2173c25223be086d35280cfd18c.png\" class=\"thumbnail\" width=\"101\" height=\"70\"></div>\n\n<h3><a href=\"https://etherscan.io/tx/0x3ea19e265cb336808b2c86304c89253e9f777a1053d31837715c45ae9365232b\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></h3>\n\n  <p>Ethereum (ETH) detailed transaction info for txhash 0x3ea19e265cb336808b2c86304c89253e9f777a1053d31837715c45ae9365232b. The transaction status, block confirmation, gas fee, Ether (ETH), and token transfer are shown.</p>\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://etherscan.io/tx/0xff0b59a2c3eebb1e3ea9881db976d3dfa0ea5a8da22f7cfd0b2fb9adb9cd9cbc\">\n  <header class=\"source\">\n      <img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/04405d922ff4eafbb1443f5163625b5ba339211e.png\" class=\"site-icon\" width=\"48\" height=\"48\">\n\n      <a href=\"https://etherscan.io/tx/0xff0b59a2c3eebb1e3ea9881db976d3dfa0ea5a8da22f7cfd0b2fb9adb9cd9cbc\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum (ETH) Blockchain Explorer</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <div class=\"aspect-image\" style=\"--aspect-ratio:101/70;\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b10426e519efd2173c25223be086d35280cfd18c.png\" class=\"thumbnail\" width=\"101\" height=\"70\"></div>\n\n<h3><a href=\"https://etherscan.io/tx/0xff0b59a2c3eebb1e3ea9881db976d3dfa0ea5a8da22f7cfd0b2fb9adb9cd9cbc\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></h3>\n\n  <p>Ethereum (ETH) detailed transaction info for txhash 0xff0b59a2c3eebb1e3ea9881db976d3dfa0ea5a8da22f7cfd0b2fb9adb9cd9cbc. The transaction status, block confirmation, gas fee, Ether (ETH), and token transfer are shown.</p>\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<ol start=\"2\">\n<li>Transfer APW, FXS, 3CRV &amp; SDT rewards from Warlord Multisig to the Community Multisig:</li>\n</ol>\n<p><a href=\"https://etherscan.io/tx/0x1bd9d787b8d8b57af420a85b8df82f8cb3c8a57dc0d9ca4013fa46236a224e4e\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a>; <a href=\"https://etherscan.io/tx/0x8d04eeeccbba158c75f5dccd47e4e575e7ea379e62083c4538379899fbc37b99\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a> ; <a href=\"https://etherscan.io/tx/0x11171cbf1f529b9ce7a1a41c759225f0497729369e91db70b075197a491bf859\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a> ; <a href=\"https://etherscan.io/tx/0x71f4bc47f3361eb6e5edbcac68b874b23149ac4255a2487975430865e5c71e7b\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<ol start=\"3\">\n<li>\n<p>Creation of the Collateral Multisig mentioned in PEP-1 comments: <a href=\"https://etherscan.io/tx/0x115ae71ba7df869a4a6db9bd06515e541083e3b188ffb5546b941cfe51c8a041\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n</li>\n<li>\n<p>Approve &amp; Swap all non strategic assets for Warlord to USDC (48632$ total):</p>\n</li>\n</ol>\n<p>3CRV:<a href=\"https://etherscan.io/tx/0x7603136d68d57dc6c55af13031ef3907e7fc9878791127508124e16809efa140\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>INV:<a href=\"https://etherscan.io/tx/0x6af1e7ba8fdfd115479df500f6ed4f259718fc30186e9ff6d7466bf35f777338\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>SDT:<a href=\"https://etherscan.io/tx/0x2ab331110ebdf74eedd8eba7e065573e030af04fb4e751dcfb8c9b452063aa0f\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>ALCX:<a href=\"https://etherscan.io/tx/0x9c61a89b21e69cce695d13d46cffd062583f21268f942aa391cfa360f11ddd1b\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>T:<a href=\"https://etherscan.io/tx/0x50d3db3728397b3503b6bc90e5b55a6b641737fe4a26569a2067f7289017ddac\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>LQTY:<a href=\"https://etherscan.io/tx/0xaf1030fb128c237146effb197181638f8ee9a0faec5aa6c696ad984e3b247be6\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>LDO:<a href=\"https://etherscan.io/tx/0x9abc42a24fd9a2bae7f64ea6a1a4e33aad55999a58bd20d0740ce0a57f52eb4a\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>FXS:<a href=\"https://etherscan.io/tx/0x789a027751113b16c37cc89f54c7fbd9db196fa696fb8117a313b09a11be7abb\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>SNX:<a href=\"https://etherscan.io/tx/0xf5071006398905f6c94ad03a58e1a868edd7300cce32c996197acc4535bd3ac3\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>SILO:<a href=\"https://etherscan.io/tx/0x8d71d1a31dad0de7dbae1ae2b7195edec0a548cf74596155c02e43c9b68830b6\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p><strong>II) Part of the treasury sent to cover the loan on the Collateral multisig.</strong></p>\n<p>The assets in collateral accepted by Mimo are: 54k sdCRV + 100K CRV in st-yCRV and 60% of the POL in PAL-ETH. The total DAO collateral is currently worth 521,000$.</p>\n<p>There are also 12k CRV &amp; 300 CVX from the last reward claim.</p>\n<p>Transfer of the sdCRV, CRV &amp; PAL-ETH LP to the Collateral Multisig:</p>\n<p>sdCRV:<a href=\"https://etherscan.io/tx/0xb3e91ba26519727ea828f05f4e4c29f1aff7e97a15869c75bbd6d0c1a5000e3e\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>CRV:<a href=\"https://etherscan.io/tx/0x4b9fce829a510e5cafdfa8c1e3d7bd448a2f9b50e63f42dc2aecea28266ce364\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>PAL-ETH:<a href=\"https://etherscan.io/tx/0xa5f172b710866ff359a66ce5faa534544076d108f6674cc5cb51cb23f0ab8cca\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p><strong>III) Debt Repayment from Community multisig:</strong></p>\n<ol>\n<li>Reception of the 320K USDC on the community Multisig</li>\n</ol>\n<p>Test:<a href=\"https://etherscan.io/tx/0xcb177e694ae1d02a854c40b391ba589a801ee1944167a32fb9e471f2586a2361\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>Loan:<a href=\"https://etherscan.io/tx/0x2a9b3574e02ea2ee261ddbae8f987fb966bb7c42b03d1b57136504440a518713\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<ol start=\"2\">\n<li>Approve &amp; swap of 327,048.65 USDC to 305,800.28 agEUR</li>\n</ol>\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://etherscan.io/tx/0x2078d579081fe6b5e590c0b66acb65a40ccdd94dc2575015dd6538766c4a3808\">\n  <header class=\"source\">\n      <img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/04405d922ff4eafbb1443f5163625b5ba339211e.png\" class=\"site-icon\" width=\"48\" height=\"48\">\n\n      <a href=\"https://etherscan.io/tx/0x2078d579081fe6b5e590c0b66acb65a40ccdd94dc2575015dd6538766c4a3808\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum (ETH) Blockchain Explorer</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <div class=\"aspect-image\" style=\"--aspect-ratio:101/70;\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b10426e519efd2173c25223be086d35280cfd18c.png\" class=\"thumbnail\" width=\"101\" height=\"70\"></div>\n\n<h3><a href=\"https://etherscan.io/tx/0x2078d579081fe6b5e590c0b66acb65a40ccdd94dc2575015dd6538766c4a3808\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></h3>\n\n  <p>Ethereum (ETH) detailed transaction info for txhash 0x2078d579081fe6b5e590c0b66acb65a40ccdd94dc2575015dd6538766c4a3808. The transaction status, block confirmation, gas fee, Ether (ETH), and token transfer are shown.</p>\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<ol start=\"3\">\n<li>Repayment of the 305,800.28 agEUR loan to Angle</li>\n</ol>\n<p>Test:<a href=\"https://etherscan.io/tx/0x35bbcc0b2b86a34b33b9894990b37d60db06c2ef01072dbab5b8d7b44bef0ac8\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p>Loan:<a href=\"https://etherscan.io/tx/0x23b0346232fc16f48662d02a99c2dc791c1a5042357af479b55086cc5d2d76c9\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></p>\n<p><strong>IV) Actions taken by the Collateral Multisig for the Paladin DAO:</strong></p>\n<ol>\n<li>Restake PAL-ETH LP on Convex</li>\n</ol>\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://etherscan.io/tx/0xfb5f13f56d982ed4b85f91efd311972e309ceffe900e9c38a9812c608fb59c42\">\n  <header class=\"source\">\n      <img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/04405d922ff4eafbb1443f5163625b5ba339211e.png\" class=\"site-icon\" width=\"48\" height=\"48\">\n\n      <a href=\"https://etherscan.io/tx/0xfb5f13f56d982ed4b85f91efd311972e309ceffe900e9c38a9812c608fb59c42\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum (ETH) Blockchain Explorer</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <div class=\"aspect-image\" style=\"--aspect-ratio:101/70;\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b10426e519efd2173c25223be086d35280cfd18c.png\" class=\"thumbnail\" width=\"101\" height=\"70\"></div>\n\n<h3><a href=\"https://etherscan.io/tx/0xfb5f13f56d982ed4b85f91efd311972e309ceffe900e9c38a9812c608fb59c42\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></h3>\n\n  <p>Ethereum (ETH) detailed transaction info for txhash 0xfb5f13f56d982ed4b85f91efd311972e309ceffe900e9c38a9812c608fb59c42. The transaction status, block confirmation, gas fee, Ether (ETH), and token transfer are shown.</p>\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<ol start=\"2\">\n<li>Approve &amp; deposit 100k CRV on Yearn for st-yCRV</li>\n</ol>\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://etherscan.io/tx/0xa5cacf4ac8ff34c48b0dea0550802e4dda5f796d138a9942c9f7a73a1971451c\">\n  <header class=\"source\">\n      <img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/04405d922ff4eafbb1443f5163625b5ba339211e.png\" class=\"site-icon\" width=\"48\" height=\"48\">\n\n      <a href=\"https://etherscan.io/tx/0xa5cacf4ac8ff34c48b0dea0550802e4dda5f796d138a9942c9f7a73a1971451c\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum (ETH) Blockchain Explorer</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <div class=\"aspect-image\" style=\"--aspect-ratio:101/70;\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b10426e519efd2173c25223be086d35280cfd18c.png\" class=\"thumbnail\" width=\"101\" height=\"70\"></div>\n\n<h3><a href=\"https://etherscan.io/tx/0xa5cacf4ac8ff34c48b0dea0550802e4dda5f796d138a9942c9f7a73a1971451c\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></h3>\n\n  <p>Ethereum (ETH) detailed transaction info for txhash 0xa5cacf4ac8ff34c48b0dea0550802e4dda5f796d138a9942c9f7a73a1971451c. The transaction status, block confirmation, gas fee, Ether (ETH), and token transfer are shown.</p>\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<ol start=\"3\">\n<li>Claim Convex Rewards</li>\n</ol>\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://etherscan.io/tx/0x0e7639693eec3545b9bc405705451fe2326615db4bdc8c500571822ef870a044\">\n  <header class=\"source\">\n      <img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/04405d922ff4eafbb1443f5163625b5ba339211e.png\" class=\"site-icon\" width=\"48\" height=\"48\">\n\n      <a href=\"https://etherscan.io/tx/0x0e7639693eec3545b9bc405705451fe2326615db4bdc8c500571822ef870a044\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum (ETH) Blockchain Explorer</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <div class=\"aspect-image\" style=\"--aspect-ratio:101/70;\"><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/b10426e519efd2173c25223be086d35280cfd18c.png\" class=\"thumbnail\" width=\"101\" height=\"70\"></div>\n\n<h3><a href=\"https://etherscan.io/tx/0x0e7639693eec3545b9bc405705451fe2326615db4bdc8c500571822ef870a044\" target=\"_blank\" rel=\"noopener nofollow ugc\">Ethereum Transaction Hash (Txhash) Details | Etherscan</a></h3>\n\n  <p>Ethereum (ETH) detailed transaction info for txhash 0x0e7639693eec3545b9bc405705451fe2326615db4bdc8c500571822ef870a044. The transaction status, block confirmation, gas fee, Ether (ETH), and token transfer are shown.</p>\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<p>The remaining sdCRV will be converted to st-yCRV, the CRV rewards might be compounded to st-yCRV to increase the collateral and the CVX rewards will be transferred back to Warlord Multisig to follow the <a href=\"https://gov.paladin.vote/t/pgm-25-treasury-management-3-1/337/11\">PGM-25</a> strategy.</p>\n<p>The current stable balance of the DAO is 44,150 USDC, allowing to pay 11 months of interest if no anticipated payment is made. (4000$ *11 months =44,000$)</p>\n<p><strong>Means &amp; Technical Implementations:</strong><br>\nNo means &amp; Technical Implementation described in the rationale (Collateral Multisig)</p>\n<p><strong>Next Steps:</strong></p>\n<p>Paladin DAO:</p>\n<ul>\n<li>Open a PGM topic to discuss how to maximize USDC with non strategic assets to reduce its debt exposure over time</li>\n</ul>\n<p>Collateral Multisig:</p>\n<ul>\n<li>Swap sdCRV for st-yCRV according to PGM-25</li>\n<li>Swap CRV claimed for st-yCRV to increase the collateral ratio</li>\n<li>Send CVX claimed to Warlord Multisig</li>\n</ul>\n<p>Thanks to the Core team &amp; Treasury Committee for handling this situation.</p>\n<p>(Ps: Lmk if I forgot anything i\u2019ll add it)</p>",
+    "post_number": 10,
+    "post_type": 1,
+    "posts_count": 10,
+    "updated_at": "2023-03-09T09:13:38.907Z",
+    "reply_count": 0,
+    "reply_to_post_number": 9,
+    "quote_count": 0,
+    "incoming_link_count": 45,
+    "reads": 15,
+    "readers_count": 14,
+    "score": 378.0,
+    "yours": false,
+    "topic_id": 377,
+    "topic_slug": "pep-01-refinancing-the-angle-loan",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://etherscan.io/tx/0x8d71d1a31dad0de7dbae1ae2b7195edec0a548cf74596155c02e43c9b68830b6",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 1
+     },
+     {
+      "url": "https://etherscan.io/tx/0xaf1030fb128c237146effb197181638f8ee9a0faec5aa6c696ad984e3b247be6",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 1
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pgm-10-expanding-liquidity-into-other-dexes-with-an-under-collateralized-loan-formerly-pgp-10/224",
+      "internal": true,
+      "reflection": false,
+      "title": "PGM-10 : Expanding liquidity into other DEXes with an under-collateralized loan (Formerly PGP-10)",
+      "clicks": 1
+     },
+     {
+      "url": "https://etherscan.io/tx/0x11171cbf1f529b9ce7a1a41c759225f0497729369e91db70b075197a491bf859",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x8d04eeeccbba158c75f5dccd47e4e575e7ea379e62083c4538379899fbc37b99",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x115ae71ba7df869a4a6db9bd06515e541083e3b188ffb5546b941cfe51c8a041",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x0e7639693eec3545b9bc405705451fe2326615db4bdc8c500571822ef870a044",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0xa5cacf4ac8ff34c48b0dea0550802e4dda5f796d138a9942c9f7a73a1971451c",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x9c61a89b21e69cce695d13d46cffd062583f21268f942aa391cfa360f11ddd1b",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x4b9fce829a510e5cafdfa8c1e3d7bd448a2f9b50e63f42dc2aecea28266ce364",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x1bd9d787b8d8b57af420a85b8df82f8cb3c8a57dc0d9ca4013fa46236a224e4e",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0xa5f172b710866ff359a66ce5faa534544076d108f6674cc5cb51cb23f0ab8cca",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0xfb5f13f56d982ed4b85f91efd311972e309ceffe900e9c38a9812c608fb59c42",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x3ea19e265cb336808b2c86304c89253e9f777a1053d31837715c45ae9365232b",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x2ab331110ebdf74eedd8eba7e065573e030af04fb4e751dcfb8c9b452063aa0f",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x9abc42a24fd9a2bae7f64ea6a1a4e33aad55999a58bd20d0740ce0a57f52eb4a",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x50d3db3728397b3503b6bc90e5b55a6b641737fe4a26569a2067f7289017ddac",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x789a027751113b16c37cc89f54c7fbd9db196fa696fb8117a313b09a11be7abb",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x35bbcc0b2b86a34b33b9894990b37d60db06c2ef01072dbab5b8d7b44bef0ac8",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x23b0346232fc16f48662d02a99c2dc791c1a5042357af479b55086cc5d2d76c9",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pgm-25-treasury-management-3-1/337/11",
+      "internal": true,
+      "reflection": false,
+      "title": "PGM-25: Treasury Management #3.1",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x71f4bc47f3361eb6e5edbcac68b874b23149ac4255a2487975430865e5c71e7b",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x6af1e7ba8fdfd115479df500f6ed4f259718fc30186e9ff6d7466bf35f777338",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pgm-xx-refinancing-our-ageur-loan-with-a-loan-on-atlendis/308",
+      "internal": true,
+      "reflection": false,
+      "title": "PGM-XX : Refinancing our agEUR loan with a loan on Atlendis",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x2078d579081fe6b5e590c0b66acb65a40ccdd94dc2575015dd6538766c4a3808",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0xff0b59a2c3eebb1e3ea9881db976d3dfa0ea5a8da22f7cfd0b2fb9adb9cd9cbc",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x7603136d68d57dc6c55af13031ef3907e7fc9878791127508124e16809efa140",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0xf5071006398905f6c94ad03a58e1a868edd7300cce32c996197acc4535bd3ac3",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0x2a9b3574e02ea2ee261ddbae8f987fb966bb7c42b03d1b57136504440a518713",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0xcb177e694ae1d02a854c40b391ba589a801ee1944167a32fb9e471f2586a2361",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://etherscan.io/tx/0xb3e91ba26519727ea828f05f4e4c29f1aff7e97a15869c75bbd6d0c1a5000e3e",
+      "internal": false,
+      "reflection": false,
+      "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+      "clicks": 0
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pgm-30-treasury-management-4/396",
+      "internal": true,
+      "reflection": true,
+      "title": "PGM-30: Treasury Management #4",
+      "clicks": 0
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pgm-50-retroactive-grant-request/542",
+      "internal": true,
+      "reflection": true,
+      "title": "PGM-50: Retroactive Grant Request",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "reply_to_user": {
+     "id": 31,
+     "username": "Dydymoon",
+     "name": "",
+     "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 6
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pep-01-refinancing-the-angle-loan/377/10",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 6
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 6,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   1069,
+   1072,
+   1073,
+   1074,
+   1075,
+   1076,
+   1077,
+   1078,
+   1081,
+   1119
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1289
+  ],
+  [
+   2,
+   1283
+  ],
+  [
+   6,
+   1282
+  ],
+  [
+   9,
+   1281
+  ],
+  [
+   10,
+   1246
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [],
+ "tags_descriptions": {},
+ "fancy_title": "PEP-01: Refinancing the Angle loan",
+ "id": 377,
+ "title": "PEP-01: Refinancing the Angle loan",
+ "posts_count": 10,
+ "created_at": "2023-01-25T17:26:19.119Z",
+ "views": 1057,
+ "reply_count": 4,
+ "like_count": 17,
+ "last_posted_at": "2023-03-09T09:13:38.907Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "pep-01-refinancing-the-angle-loan",
+ "category_id": 29,
+ "word_count": 2716,
+ "deleted_at": null,
+ "user_id": 1,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": null,
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_377",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 10,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 3,
+ "show_read_indicator": false,
+ "thumbnails": null,
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PGM-17 : Treasury Management #1 (Formerly PGP-17)",
+   "id": 275,
+   "title": "PGM-17 : Treasury Management #1 (Formerly PGP-17)",
+   "slug": "pgm-17-treasury-management-1-formerly-pgp-17",
+   "posts_count": 19,
+   "reply_count": 13,
+   "highest_post_number": 19,
+   "image_url": null,
+   "created_at": "2022-08-04T09:15:59.281Z",
+   "last_posted_at": "2022-08-10T11:01:01.603Z",
+   "bumped": true,
+   "bumped_at": "2022-08-10T11:01:01.603Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 35,
+   "views": 1042,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 6,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 129,
+      "username": "vaultresearch",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/vaultresearch/{size}/172_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-30: Treasury Management #4",
+   "id": 396,
+   "title": "PGM-30: Treasury Management #4",
+   "slug": "pgm-30-treasury-management-4",
+   "posts_count": 29,
+   "reply_count": 21,
+   "highest_post_number": 29,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/288fe68884b9f6e6618cd58485199dfeae17fd63.png",
+   "created_at": "2023-03-09T09:24:06.221Z",
+   "last_posted_at": "2023-03-22T11:44:49.340Z",
+   "bumped": true,
+   "bumped_at": "2023-03-22T11:44:49.340Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 42,
+   "views": 1104,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 5,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 170,
+      "username": "lolo75",
+      "name": "loan",
+      "avatar_template": "/user_avatar/gov.paladin.vote/lolo75/{size}/273_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 3,
+      "username": "Kogaroshi",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/85f322/{size}.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-0 : Liquidity Mining (Formerly PURe-1)",
+   "id": 72,
+   "title": "PGM-0 : Liquidity Mining (Formerly PURe-1)",
+   "slug": "pgm-0-liquidity-mining-formerly-pure-1",
+   "posts_count": 14,
+   "reply_count": 6,
+   "highest_post_number": 14,
+   "image_url": null,
+   "created_at": "2021-12-07T12:38:52.165Z",
+   "last_posted_at": "2021-12-19T05:57:10.486Z",
+   "bumped": true,
+   "bumped_at": "2021-12-19T05:57:10.486Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 43,
+   "views": 1659,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 6,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 3,
+      "username": "Kogaroshi",
+      "name": null,
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/85f322/{size}.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 49,
+      "username": "CosmicCollusion",
+      "name": "CosmicCollusion",
+      "avatar_template": "/user_avatar/gov.paladin.vote/cosmiccollusion/{size}/62_2.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 13,
+      "username": "TokenBrice",
+      "name": "TokenBrice",
+      "avatar_template": "/user_avatar/gov.paladin.vote/tokenbrice/{size}/29_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 74,
+      "username": "monet-supply",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/monet-supply/{size}/82_2.png",
+      "trust_level": 1
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-35 Treasury Management #7",
+   "id": 460,
+   "title": "PGM-35 Treasury Management #7",
+   "slug": "pgm-35-treasury-management-7",
+   "posts_count": 17,
+   "reply_count": 12,
+   "highest_post_number": 17,
+   "image_url": null,
+   "created_at": "2023-07-26T20:18:52.706Z",
+   "last_posted_at": "2023-08-02T07:00:53.089Z",
+   "bumped": true,
+   "bumped_at": "2023-08-02T07:00:53.089Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 5,
+   "views": 773,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 1,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 160,
+      "username": "0xtekgrinder",
+      "name": "0xtekgrinder",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xtekgrinder/{size}/235_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-XX : Refinancing our agEUR loan with a loan on Atlendis",
+   "id": 308,
+   "title": "PGM-XX : Refinancing our agEUR loan with a loan on Atlendis",
+   "slug": "pgm-xx-refinancing-our-ageur-loan-with-a-loan-on-atlendis",
+   "posts_count": 10,
+   "reply_count": 2,
+   "highest_post_number": 10,
+   "image_url": null,
+   "created_at": "2022-10-20T15:17:34.734Z",
+   "last_posted_at": "2024-02-19T13:23:55.994Z",
+   "bumped": true,
+   "bumped_at": "2024-02-19T13:23:55.994Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 24,
+   "views": 1237,
+   "category_id": 31,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 149,
+      "username": "Alex",
+      "name": "Alex | Atlendis Labs",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alex/{size}/205_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 143,
+      "username": "mortez",
+      "name": "mortez",
+      "avatar_template": "/user_avatar/gov.paladin.vote/mortez/{size}/199_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 150,
+      "username": "Lavi",
+      "name": "Lavi",
+      "avatar_template": "/user_avatar/gov.paladin.vote/lavi/{size}/206_2.png",
+      "trust_level": 0
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 1,
+    "username": "Figue",
+    "name": "Romain",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "post_count": 5,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "admin": true,
+    "trust_level": 4
+   },
+   {
+    "id": 31,
+    "username": "Dydymoon",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "post_count": 4,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 81,
+    "username": "Starny",
+    "name": "Starny",
+    "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "admin": true,
+    "trust_level": 2
+   }
+  ],
+  "created_by": {
+   "id": 1,
+   "username": "Figue",
+   "name": "Romain",
+   "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+  },
+  "last_poster": {
+   "id": 31,
+   "username": "Dydymoon",
+   "name": "",
+   "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+  },
+  "links": [
+   {
+    "url": "https://signal.paladin.vote/#/proposal/0x285e78c7ea21c2b2692eeb9ae3b5cd07b969a307b8dede75b2639b0c8e304910",
+    "title": "Snapshot",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 19,
+    "user_id": 1,
+    "domain": "signal.paladin.vote",
+    "root_domain": "paladin.vote"
+   },
+   {
+    "url": "https://gov.paladin.vote/t/pgm-xx-refinancing-our-ageur-loan-with-a-loan-on-atlendis/308/9",
+    "title": "PGM-XX : Refinancing our agEUR loan with a loan on Atlendis",
+    "internal": true,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 9,
+    "user_id": 1,
+    "domain": "gov.paladin.vote",
+    "root_domain": "paladin.vote"
+   },
+   {
+    "url": "https://etherscan.io/tx/0x8d71d1a31dad0de7dbae1ae2b7195edec0a548cf74596155c02e43c9b68830b6",
+    "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 31,
+    "domain": "etherscan.io",
+    "root_domain": "etherscan.io"
+   },
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing",
+    "title": "Paladin DAO Quorums & Gov Framework - Google Sheets",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 31,
+    "domain": "docs.google.com",
+    "root_domain": "google.com"
+   },
+   {
+    "url": "https://gov.paladin.vote/t/pgm-10-expanding-liquidity-into-other-dexes-with-an-under-collateralized-loan-formerly-pgp-10/224",
+    "title": "PGM-10 : Expanding liquidity into other DEXes with an under-collateralized loan (Formerly PGP-10)",
+    "internal": true,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 31,
+    "domain": "gov.paladin.vote",
+    "root_domain": "paladin.vote"
+   },
+   {
+    "url": "https://etherscan.io/tx/0xaf1030fb128c237146effb197181638f8ee9a0faec5aa6c696ad984e3b247be6",
+    "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 31,
+    "domain": "etherscan.io",
+    "root_domain": "etherscan.io"
+   },
+   {
+    "url": "https://etherscan.io/tx/0x473cea1274bdd3de7b44e256ff2f92302f5f139a6d6043348b7fb6e06474502f",
+    "title": "Ethereum Transaction Hash (Txhash) Details | Etherscan",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 31,
+    "domain": "etherscan.io",
+    "root_domain": "etherscan.io"
+   }
+  ]
+ },
+ "bookmarks": []
+}

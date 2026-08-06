@@ -1,0 +1,1246 @@
+{
+ "post_stream": {
+  "posts": [
+   {
+    "id": 1331,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-07-04T14:00:12.814Z",
+    "cooked": "<p>TL;DR : <em>Elect / Appoint a representative for each ecosystem (Aura, Convex &amp; Aave), delegate them the underlying voting power in Warlord and Dullahan</em></p>\n<p><strong>Context &amp; Rationale:</strong><br>\n[Paladin\u2019s dapps are set to accumulate a growing amount of meta-governance power. In order to strengthen the protocols they are built on, as well as create representation of its depositors, we believe it could be optimal to start using the governance power contained in these protocols.</p>\n<p>All of this was approved by governance in a previous post: <a href=\"https://gov.paladin.vote/t/pgm-34-appoint-delegates-to-better-represent-our-dapps-in-their-respective-ecosystem/438\" class=\"inline-onebox\">PGM-34: Appoint delegates to better represent our dapps in their respective ecosystem</a><br>\nNow we need to start the elections. All interested candidates are required to post in this thread, specify which protocol they want to represent Paladin in (can only be one), if they already are a delegate, how much voting power they already have (in numbers + percentage of quorum), a synthesis of their work / vision of said protocol and the address they want delegation to.</p>\n<p><strong>Technical needs :</strong><br>\nSet delegation to the desginated adresses</p>\n<p><strong>Vote Options:</strong><br>\nThere will be 3 polls, one for each protocol, with all candidates that applied over the next 10 days.</p>",
+    "post_number": 1,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-09-20T10:31:29.726Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 31,
+    "reads": 13,
+    "readers_count": 12,
+    "score": 202.6,
+    "yours": false,
+    "topic_id": 451,
+    "topic_slug": "pgm-34-2-election-of-paladin-meta-governance-delegates",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 2,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.paladin.vote/t/pgm-34-appoint-delegates-to-better-represent-our-dapps-in-their-respective-ecosystem/438",
+      "internal": true,
+      "reflection": false,
+      "title": "PGM-34: Appoint delegates to better represent our dapps in their respective ecosystem",
+      "clicks": 3
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pgm-34-appoint-delegates-to-better-represent-our-dapps-in-their-respective-ecosystem/438/10",
+      "internal": true,
+      "reflection": true,
+      "title": "PGM-34: Appoint delegates to better represent our dapps in their respective ecosystem",
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-34-2-election-of-paladin-meta-governance-delegates/451/1",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1335,
+    "name": "Kene_StableLab",
+    "username": "Kene_StableLab",
+    "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+    "created_at": "2023-07-04T18:52:49.665Z",
+    "cooked": "<p><strong>Protocol</strong>: Aave<br>\n<strong>Voting Power in Aave</strong>: 15,285.24<br>\n<strong>Address for Delegation</strong>: stablelab.eth<br>\n<strong>Delegate Status</strong>: Active Delegate</p>\n<p><strong>Why should Paladin DAO delegate AAVE Governance Power to StableLab?</strong></p>\n<p>StableLab is the ideal candidate to represent Paladin DAO in the Aave DAO. As a Paladin DAO Delegate and Community Multi-Sig Signer, we are fully committed to executing the vision of Paladin Protocol. At Aave DAO, we have been an active contributor to governance since October 2022.</p>\n<p>At StableLab, active governance participation is ingrained in our culture. This is evident through our comprehensive understanding and active engagement at every stage of the governance process. We vote on proposals and consistently communicate our vote rationale in our Forum Delegate Thread. Additionally, we demonstrate our commitment to improving the Paladin Governance Process by documenting the Paladin Governance Process <a href=\"https://gov.paladin.vote/t/paladin-governance-process-v0/385\">here</a>.</p>\n<p>Our significant contributions to Aave DAO\u2019s governance can be observed through our consistent efforts to document and improve the Aave Governance Process. The appointment of a delegate from the Paladin Community to represent the DAO in Aave necessitates a firm understanding of meta-governance. As a Governance Firm, StableLab is best suited to fulfil this role. Our team has the necessary context to leverage the Aave Protocol and its products to create value for the Paladin DAO.</p>\n<p>In addition to supporting the Aave GHO liquidity pools <a href=\"https://governance.aave.com/t/temp-check-gho-liquidity-pools/13655\" rel=\"noopener nofollow ugc\">proposal</a>, which could possibly see an aspect of Aave\u2019s Safety Module allocation being used to source BAL and AURA incentives through Warden Quest, we would represent <a href=\"https://gov.paladin.vote/t/pip-xx-deploying-dullahan/439\">Dullahan\u2019s</a> interest by participating and voting on measures related to the dApp.</p>\n<p><strong>How will StableLab be Held Accountable?</strong></p>\n<p>If entrusted with this delegation, we will initiate a dedicated Aave delegate forum thread to report our votes and provide the rationale behind our decisions in Aave Governance.</p>\n<p>Additionally, we support the establishment of a designated channel on the Realm Discord to facilitate open communication with the community. To further strengthen transparency and engagement, we suggest organizing a biweekly Paladin Meta-Governance call. During this call, Paladin\u2019s representatives in other DAOs (Aave, Convex, and Aura Finance) would come together and address the community. They would discuss their strategies for representing Paladin\u2019s interests in those communities and delve into how their approach would ultimately generate value for the Paladin DAO.</p>\n<p>Furthermore, we recommend that each Paladin Representative submit a monthly report on the Paladin Forum. This report will provide a detailed summary of the following:</p>\n<ul>\n<li>Voting Participation rate, Communication rate, and Total number of votes cast within that month.</li>\n<li>Number of proposals written in the advancement of Paladin DAO</li>\n<li>Summary of prospective integrations or opportunities for value generation for Paladin DAO.</li>\n</ul>\n<p><strong>What is StableLab?</strong></p>\n<p><a href=\"https://www.stablelab.xyz/\" rel=\"noopener nofollow ugc\">StableLab</a> is a governance firm specializing in comprehensive services and products for DAOs. We work with numerous DeFi DAOs on Ethereum, propelling governance forward through active participation and research. Our work extends across major DeFi protocols such as MakerDAO, Optimism, Aave, 1inch, Balancer, Element, Compound, and Uniswap. We develop systematic frameworks for DAOs, encompassing governance methodologies, decentralized workforce, implementation, documentation, communication, and community engagement.</p>\n<p>Our team\u2019s diverse background brings a nuanced perspective to our work, derived from our extensive experience across the various protocols we contribute to.</p>",
+    "post_number": 2,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-07-04T18:55:10.369Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 9,
+    "reads": 11,
+    "readers_count": 10,
+    "score": 92.2,
+    "yours": false,
+    "topic_id": 451,
+    "topic_slug": "pgm-34-2-election-of-paladin-meta-governance-delegates",
+    "display_username": "Kene_StableLab",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://gov.paladin.vote/t/paladin-governance-process-v0/385",
+      "internal": true,
+      "reflection": false,
+      "title": "Paladin Governance Process V0",
+      "clicks": 0
+     },
+     {
+      "url": "https://governance.aave.com/t/temp-check-gho-liquidity-pools/13655",
+      "internal": false,
+      "reflection": false,
+      "title": "[TEMP CHECK] GHO Liquidity Pools - Governance - Aave",
+      "clicks": 0
+     },
+     {
+      "url": "https://gov.paladin.vote/t/pip-xx-deploying-dullahan/439",
+      "internal": true,
+      "reflection": false,
+      "title": "PIP-13: Deploying Dullahan",
+      "clicks": 0
+     },
+     {
+      "url": "https://www.stablelab.xyz/",
+      "internal": false,
+      "reflection": false,
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 1
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 151,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-34-2-election-of-paladin-meta-governance-delegates/451/2",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 1
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 1,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1336,
+    "name": "TokenLogic",
+    "username": "TokenLogic",
+    "avatar_template": "/user_avatar/gov.paladin.vote/tokenlogic/{size}/299_2.png",
+    "created_at": "2023-07-04T19:51:58.141Z",
+    "cooked": "<hr>\n<p><strong>Protocol</strong> : Aave<br>\n<strong>Voting Power in Aave</strong> : 604.64<br>\n<strong>Address for Delegation</strong> : <code>0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1</code><br>\n<strong>Delegate Status</strong> : Active Delegate</p>\n<hr>\n<h1><a name=\"p-1336-tokenlogic-aave-1\" class=\"anchor\" href=\"#p-1336-tokenlogic-aave-1\"></a>TokenLogic &lt;&gt; Aave</h1>\n<p>Within the Aave ecosystem, <a href=\"https://twitter.com/Token_Logic\">TokenLogic</a> is a <a href=\"https://governance.aave.com/t/arfc-gas-rebate-for-recognized-delegates/13290/4\">recognised delegate</a>, an Aave Guardian (represented by Matthew) and was recently voted by the community the winner of Butter\u2019s <a href=\"https://governance.aave.com/t/temp-check-incentivized-delegate-campaign-3-month/11732\">3 months incentivised delegate campaign</a>.</p>\n<p>More recently, TokenLogic published a forum post proposing the initial <a href=\"https://governance.aave.com/t/temp-check-gho-liquidity-pools/13655\">GHO Liquidity Pools</a>. The publication considers the ability to integrate the <a href=\"https://governance.aave.com/t/temp-check-safety-module-upgrade-part-iii-enable-gauges-on-bpt-in-safety-module-smbpt/12750\">BPTs into the Aave Safety Module</a> which could lead to a portion of Aave\u2019s SM <a href=\"https://governance.aave.com/t/temp-check-safety-module-upgrade-part-iv-incentives-management-upgrade/12751\">budget</a> being used to source BAL and AURA incentives via Warden Quest to improve the efficiency of the reward management. Details on the 6 part SM upgrade proposal can be found <a href=\"https://governance.aave.com/t/discussion-safety-module/12029/9?u=dydymoon\">here</a>. Warden boost was also proposed &amp; added to the strategic asset manager contract being developed by Llama for Aave\u2019s veBAL holdings.</p>\n<p>Both Matthew and Dydymoon contribute to TokenLogic and Llama via the Llama &lt;&gt; Aave partnership. Matthew performs a Program Manager role at Llama via TokenLogic, whilst <a href=\"https://twitter.com/dydymoon1\">Dydymoon</a>, is working as DeFi strategist at both places. Both individuals have been contributing to Aave ecosystem for <a href=\"https://governance.aave.com/t/arc-add-support-for-defi-pulse-index-dpi/3576/9\">several years</a>.</p>\n<p>TokenLogic will cast all votes with Aave\u2019s best interest in mind. As an advocate for growth, TokenLogic works with communities who have/intend to integrate the AAVE token and/or Aave Protocol to ensure members within the Aave community have an appreciation for how Aave\u2019s governance can influence other communities. TokenLogic supports a welcoming culture that encourages communities to build with Aave Protocol. Paladin DAO is one of those builders we want to integrate with Aave.</p>\n<p>As a delegate, TokenLogic commits to dedicating time and resources to supporting Aave\u2019s development and growth.</p>\n<p>This post expresses our interest in representing the Paladin DAO in the Aave governance by using the voting power to be an active delegate and the proposal power to submit improvements to the AAVE DAO.</p>\n<p>With Dydymoon being the most active delegate in the Paladin DAO and one of the TokenLogic contributors, we believe that delegating to us makes sense as he\u2019ll be involved in the voting power management and can facilitate the discussions between both entities.</p>\n<h1><a name=\"p-1336-about-tokenlogic-2\" class=\"anchor\" href=\"#p-1336-about-tokenlogic-2\"></a>About TokenLogic</h1>\n<p>TokenLogic is a team of highly skilled Defi specialists that partners with communities to help solve their most important problems. Our contributors are very well networked and actively contributing to several of the largest Defi communities.</p>\n<p>TokenLogic works closely with partners on high impact initiatives in any of the following focus areas:</p>\n<ul>\n<li>Liquidity Management</li>\n<li>Product Growth/Integrations</li>\n<li>Risk / Mechanism Analysis</li>\n<li>Treasury Management</li>\n<li>Financial Reporting</li>\n</ul>\n<p>At TokenLogic we believe in being open, building trust through collaboration and realising possibilities together as a team.</p>\n<h1><a name=\"p-1336-focus-areas-3\" class=\"anchor\" href=\"#p-1336-focus-areas-3\"></a>Focus Areas</h1>\n<p>The following are key focus areas for TokenLogic:</p>\n<ul>\n<li><strong>GHO Adoption</strong><br>\nAccelerating the transition from a safe/guarded launch to achieving escape velocity via the widespread adoption of GHO across DeFi.</li>\n<li><strong>Revenue Growth</strong><br>\nGrowth avenues expected to attract new users, protocol revenue and tailoring of risk parameters supportive of those building on top of Aave Protocol.</li>\n<li><strong>Live Financial Reporting</strong><br>\nExpansion of financial data across Aave, such as live financial statements, bad debt dashboards, service provider funding contracts v Aave budgets and asset holding performance over time</li>\n<li><strong>Aave v3 Features</strong><br>\nInitiatives that introduce and extend the v3 design features of Aave Protocol, such as portals, facilitator roles and meta-governance.</li>\n</ul>\n<h1><a name=\"p-1336-contributors-4\" class=\"anchor\" href=\"#p-1336-contributors-4\"></a>Contributors</h1>\n<p>TokenLogic consists of the following contributors: Please feel free to reach out on any of the mentioned topics.</p>\n<ul>\n<li><a href=\"https://twitter.com/Matthew_Graham_\">Matthew Graham</a>. Mechanical Engineer with 12+ years of industry experience, bachelor degrees in Mechanical Engineering, Investment Finance and Corporate Finance. Founder of TokenLogic and has published numerous ARCs with a good understanding of Defi legos, risks, governance, value flow (tokenomics) and fund management.</li>\n<li><a href=\"https://twitter.com/eldefijesus\">DefiJesus</a>. Software Engineer with 10+ years of building products from zero to one and I have been over 2 years full time working on the EVM. I am the founder of Buzzed Bear community and a keen contributor to Aave ecosystem, mostly via freelancing to Llama. Github Repository can be found <a href=\"https://github.com/defijesus\">here</a>.</li>\n<li><a href=\"https://twitter.com/dydymoon1\">Dydymoon.</a> DeFi Strategist, Consultant &amp; Advisor contributing on many aspects such as Treasury management/optimisation, governance frameworks &amp; proposals, growth &amp; integrations, BD, tokenomics &amp; more across Defi communities such as Aave, Llama, Paladin, Javis, Luchadores, APWine etc. Recently, Dydy also designed a new mechanism for <a href=\"https://governance.aave.com/t/discussion-safety-module/12029/9\">Aave\u2019s Safety Module.</a></li>\n</ul>\n<h1><a name=\"p-1336-delegation-5\" class=\"anchor\" href=\"#p-1336-delegation-5\"></a>Delegation</h1>\n<p>If anyone would like to delegate to TokenLogic, please use the following address:</p>\n<p><a href=\"https://app.aave.com/governance/\"><code>0x2cc1ADE245020FC5AAE66Ad443e1F66e01c54Df1</code></a></p>\n<p>Our voting history can be found on <a href=\"https://twitter.com/Token_Logic\">Boardroom</a> and <a href=\"https://www.tally.xyz/profile/0xa06c2e5bb33cd6718b08ec9335081cbba62861f7\">Tally</a>. Note, we are in the process of migrating from the address provided on Boardroom and Tally to the address stated above.</p>",
+    "post_number": 3,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-07-04T19:51:58.141Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 3,
+    "reads": 12,
+    "readers_count": 11,
+    "score": 92.4,
+    "yours": false,
+    "topic_id": 451,
+    "topic_slug": "pgm-34-2-election-of-paladin-meta-governance-delegates",
+    "display_username": "TokenLogic",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://github.com/defijesus",
+      "internal": false,
+      "reflection": false,
+      "title": "defijesus (defi jesus) \u00b7 GitHub",
+      "clicks": 1
+     },
+     {
+      "url": "https://app.aave.com/governance/",
+      "internal": false,
+      "reflection": false,
+      "title": "Aave - Open Source Liquidity Protocol",
+      "clicks": 1
+     },
+     {
+      "url": "https://governance.aave.com/t/discussion-safety-module/12029/9?u=dydymoon",
+      "internal": false,
+      "reflection": false,
+      "title": "[Discussion] Safety Module - #9 by Llamaxyz - Governance - Aave",
+      "clicks": 1
+     },
+     {
+      "url": "https://governance.aave.com/t/temp-check-safety-module-upgrade-part-iv-incentives-management-upgrade/12751",
+      "internal": false,
+      "reflection": false,
+      "title": "[TEMP CHECK] Safety Module Upgrade Part IV - Incentives Management Upgrade - Governance - Aave",
+      "clicks": 0
+     },
+     {
+      "url": "https://www.tally.xyz/profile/0xa06c2e5bb33cd6718b08ec9335081cbba62861f7",
+      "internal": false,
+      "reflection": false,
+      "title": "Tally | TokenLogic",
+      "clicks": 0
+     },
+     {
+      "url": "https://governance.aave.com/t/temp-check-safety-module-upgrade-part-iii-enable-gauges-on-bpt-in-safety-module-smbpt/12750",
+      "internal": false,
+      "reflection": false,
+      "title": "[TEMP CHECK] Safety Module Upgrade Part III - Enable gauges on BPT in Safety Module (smBPT) - Governance - Aave",
+      "clicks": 0
+     },
+     {
+      "url": "https://governance.aave.com/t/arc-add-support-for-defi-pulse-index-dpi/3576/9",
+      "internal": false,
+      "reflection": false,
+      "title": "ARC: Add support for DeFi Pulse Index (DPI) - #9 by MatthewGraham - New Asset - Aave",
+      "clicks": 0
+     },
+     {
+      "url": "https://governance.aave.com/t/discussion-safety-module/12029/9",
+      "internal": false,
+      "reflection": false,
+      "title": "[Discussion] Safety Module - #9 by Llamaxyz - Governance - Aave",
+      "clicks": 0
+     },
+     {
+      "url": "https://twitter.com/Token_Logic",
+      "internal": false,
+      "reflection": false,
+      "clicks": 0
+     },
+     {
+      "url": "https://twitter.com/dydymoon1",
+      "internal": false,
+      "reflection": false,
+      "clicks": 0
+     },
+     {
+      "url": "https://twitter.com/eldefijesus",
+      "internal": false,
+      "reflection": false,
+      "clicks": 0
+     },
+     {
+      "url": "https://governance.aave.com/t/arfc-gas-rebate-for-recognized-delegates/13290/4",
+      "internal": false,
+      "reflection": false,
+      "title": "[ARFC] Gas Rebate for Recognized Delegates - #4 by MarcZeller - Governance - Aave",
+      "clicks": 0
+     },
+     {
+      "url": "https://governance.aave.com/t/temp-check-incentivized-delegate-campaign-3-month/11732",
+      "internal": false,
+      "reflection": false,
+      "title": "[TEMP CHECK] - Incentivized Delegate Campaign (3-month) - General - Aave",
+      "clicks": 0
+     },
+     {
+      "url": "https://governance.aave.com/t/temp-check-gho-liquidity-pools/13655",
+      "internal": false,
+      "reflection": false,
+      "title": "[TEMP CHECK] GHO Liquidity Pools - Governance - Aave",
+      "clicks": 0
+     },
+     {
+      "url": "https://twitter.com/Matthew_Graham_",
+      "internal": false,
+      "reflection": false,
+      "clicks": 0
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [
+     {
+      "id": 2,
+      "count": 3
+     }
+    ],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 179,
+    "hidden": false,
+    "trust_level": 3,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-34-2-election-of-paladin-meta-governance-delegates/451/3",
+    "reactions": [
+     {
+      "id": "heart",
+      "type": "emoji",
+      "count": 3
+     }
+    ],
+    "current_user_reaction": null,
+    "reaction_users_count": 3,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1343,
+    "name": "Ben",
+    "username": "benhoneill",
+    "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/35a633/{size}.png",
+    "created_at": "2023-07-07T02:32:42.094Z",
+    "cooked": "<p>Hi <a class=\"mention\" href=\"/u/figue\">@Figue</a> - two questions that I raised in the <a href=\"https://governance.aave.com/t/paladin-dao-is-looking-for-aave-delegate/13900/3\" rel=\"noopener nofollow ugc\">Aave Forum</a> that would be better to be answered here, would love your thoughts!</p>\n<ol>\n<li>Will the delegate that receives this voting power also receive the corresponding prop power?</li>\n<li>Will the Paladin DAO intend to influence the vote of whoever receives the voting power? Does Paladin have any independent priorities regarding Aave governance?</li>\n</ol>\n<p>Thanks!</p>",
+    "post_number": 4,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-07-07T02:32:42.094Z",
+    "reply_count": 0,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 12,
+    "readers_count": 11,
+    "score": 2.4,
+    "yours": false,
+    "topic_id": 451,
+    "topic_slug": "pgm-34-2-election-of-paladin-meta-governance-delegates",
+    "display_username": "Ben",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://governance.aave.com/t/paladin-dao-is-looking-for-aave-delegate/13900/3",
+      "internal": false,
+      "reflection": false,
+      "title": "Paladin DAO is looking for Aave delegate - #3 by benhoneill - Other - Aave",
+      "clicks": 3
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 183,
+    "hidden": false,
+    "trust_level": 0,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-34-2-election-of-paladin-meta-governance-delegates/451/4",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1391,
+    "name": "Romain",
+    "username": "Figue",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "created_at": "2023-08-07T20:18:48.528Z",
+    "cooked": "<p><a href=\"https://signal.paladin.vote/#/proposal/0x64c238c11aa5d470cb1973d3a690b1b7948573daf9535f22f5a523e564565b75\" class=\"onebox\" target=\"_blank\" rel=\"noopener\">https://signal.paladin.vote/#/proposal/0x64c238c11aa5d470cb1973d3a690b1b7948573daf9535f22f5a523e564565b75</a></p>",
+    "post_number": 5,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-08-07T20:18:48.528Z",
+    "reply_count": 1,
+    "reply_to_post_number": null,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 8,
+    "readers_count": 7,
+    "score": 6.6,
+    "yours": false,
+    "topic_id": 451,
+    "topic_slug": "pgm-34-2-election-of-paladin-meta-governance-delegates",
+    "display_username": "Romain",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://signal.paladin.vote/#/proposal/0x64c238c11aa5d470cb1973d3a690b1b7948573daf9535f22f5a523e564565b75",
+      "internal": false,
+      "reflection": false,
+      "title": "Snapshot",
+      "clicks": 9
+     }
+    ],
+    "read": true,
+    "user_title": "",
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": true,
+    "staff": true,
+    "user_id": 1,
+    "hidden": false,
+    "trust_level": 4,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-34-2-election-of-paladin-meta-governance-delegates/451/5",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   },
+   {
+    "id": 1393,
+    "name": "",
+    "username": "Dydymoon",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "created_at": "2023-08-08T06:54:07.058Z",
+    "cooked": "<p>Quorum PGM-34.2: 593 792 votes</p>\n<p><img src=\"https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/c48be8ae088e397bee0cac4e5abb5e090f124e02.png\" alt=\"image\" data-base62-sha1=\"s2JkVWNQ9ayXbpH1shTKqyXKgCe\" width=\"486\" height=\"133\"></p>\n<aside class=\"onebox googledocs\" data-onebox-src=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\">\n  <header class=\"source\">\n\n      <a href=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\" target=\"_blank\" rel=\"noopener nofollow ugc\">docs.google.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <a href=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\" target=\"_blank\" rel=\"noopener nofollow ugc\"><span class=\"googledocs-onebox-logo g-sheets-logo\"></span></a>\n\n<h3><a href=\"https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing\" target=\"_blank\" rel=\"noopener nofollow ugc\">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>\n\n<p>Quorum / Category\n\n\nhttps://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6\nhPAL Supply,3\u202f958\u202f614,96\nProposal Category,Quorum %,hPAL Needed for Quorum \nPIR,10,00%,395\u202f861\nPGM,15,00%,593\u202f792\nPIP,20,00...</p>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n",
+    "post_number": 6,
+    "post_type": 1,
+    "posts_count": 6,
+    "updated_at": "2023-08-08T06:54:07.058Z",
+    "reply_count": 0,
+    "reply_to_post_number": 5,
+    "quote_count": 0,
+    "incoming_link_count": 0,
+    "reads": 8,
+    "readers_count": 7,
+    "score": 1.6,
+    "yours": false,
+    "topic_id": 451,
+    "topic_slug": "pgm-34-2-election-of-paladin-meta-governance-delegates",
+    "display_username": "",
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_bg_color": null,
+    "flair_color": null,
+    "flair_group_id": null,
+    "badges_granted": [],
+    "version": 1,
+    "can_edit": false,
+    "can_delete": false,
+    "can_recover": false,
+    "can_see_hidden_post": false,
+    "can_wiki": false,
+    "link_counts": [
+     {
+      "url": "https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing",
+      "internal": false,
+      "reflection": false,
+      "title": "Paladin DAO Quorums & Gov + Quest Fees Frameworks - Google Sheets",
+      "clicks": 2
+     }
+    ],
+    "read": true,
+    "user_title": null,
+    "reply_to_user": {
+     "id": 1,
+     "username": "Figue",
+     "name": "Romain",
+     "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+    },
+    "bookmarked": false,
+    "actions_summary": [],
+    "moderator": false,
+    "admin": false,
+    "staff": false,
+    "user_id": 31,
+    "hidden": false,
+    "trust_level": 2,
+    "deleted_at": null,
+    "user_deleted": false,
+    "edit_reason": null,
+    "can_view_edit_history": true,
+    "wiki": false,
+    "post_url": "/t/pgm-34-2-election-of-paladin-meta-governance-delegates/451/6",
+    "reactions": [],
+    "current_user_reaction": null,
+    "reaction_users_count": 0,
+    "current_user_used_main_reaction": false,
+    "can_accept_answer": false,
+    "can_unaccept_answer": false,
+    "accepted_answer": false,
+    "topic_accepted_answer": null
+   }
+  ],
+  "stream": [
+   1331,
+   1335,
+   1336,
+   1343,
+   1391,
+   1393
+  ]
+ },
+ "timeline_lookup": [
+  [
+   1,
+   1129
+  ],
+  [
+   4,
+   1127
+  ],
+  [
+   5,
+   1095
+  ],
+  [
+   6,
+   1094
+  ]
+ ],
+ "suggested_topics": [],
+ "tags": [],
+ "tags_descriptions": {},
+ "fancy_title": "PGM-34.2: Election of Paladin meta-governance delegates",
+ "id": 451,
+ "title": "PGM-34.2: Election of Paladin meta-governance delegates",
+ "posts_count": 6,
+ "created_at": "2023-07-04T14:00:12.759Z",
+ "views": 569,
+ "reply_count": 1,
+ "like_count": 7,
+ "last_posted_at": "2023-08-08T06:54:07.058Z",
+ "visible": true,
+ "closed": false,
+ "archived": false,
+ "has_summary": false,
+ "archetype": "regular",
+ "slug": "pgm-34-2-election-of-paladin-meta-governance-delegates",
+ "category_id": 28,
+ "word_count": 1777,
+ "deleted_at": null,
+ "user_id": 1,
+ "featured_link": null,
+ "pinned_globally": false,
+ "pinned_at": null,
+ "pinned_until": null,
+ "image_url": null,
+ "slow_mode_seconds": 0,
+ "draft": null,
+ "draft_key": "topic_451",
+ "draft_sequence": null,
+ "unpinned": null,
+ "pinned": false,
+ "current_post_number": 1,
+ "highest_post_number": 6,
+ "deleted_by": null,
+ "actions_summary": [
+  {
+   "id": 4,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 8,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 10,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  },
+  {
+   "id": 7,
+   "count": 0,
+   "hidden": false,
+   "can_act": false
+  }
+ ],
+ "chunk_size": 20,
+ "bookmarked": false,
+ "topic_timer": null,
+ "message_bus_last_id": 0,
+ "participant_count": 5,
+ "show_read_indicator": false,
+ "thumbnails": null,
+ "slow_mode_enabled_until": null,
+ "tags_disable_ads": false,
+ "related_topics": [
+  {
+   "fancy_title": "PGM-34: Appoint delegates to better represent our dapps in their respective ecosystem",
+   "id": 438,
+   "title": "PGM-34: Appoint delegates to better represent our dapps in their respective ecosystem",
+   "slug": "pgm-34-appoint-delegates-to-better-represent-our-dapps-in-their-respective-ecosystem",
+   "posts_count": 13,
+   "reply_count": 4,
+   "highest_post_number": 13,
+   "image_url": null,
+   "created_at": "2023-06-15T12:26:39.197Z",
+   "last_posted_at": "2023-08-01T11:59:00.029Z",
+   "bumped": true,
+   "bumped_at": "2023-08-07T12:42:25.394Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 14,
+   "views": 1417,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 151,
+      "username": "Kene_StableLab",
+      "name": "Kene_StableLab",
+      "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 179,
+      "username": "TokenLogic",
+      "name": "TokenLogic",
+      "avatar_template": "/user_avatar/gov.paladin.vote/tokenlogic/{size}/299_2.png",
+      "trust_level": 3
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 182,
+      "username": "MarcZeller",
+      "name": "Marc Zeller",
+      "avatar_template": "/user_avatar/gov.paladin.vote/marczeller/{size}/302_2.png",
+      "trust_level": 1
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "StableLab Delegate Profile",
+   "id": 369,
+   "title": "StableLab Delegate Profile",
+   "slug": "stablelab-delegate-profile",
+   "posts_count": 22,
+   "reply_count": 0,
+   "highest_post_number": 22,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/0de0bbdcdc664117f18e3201cb4aeab307818321_2_1024x576.jpeg",
+   "created_at": "2023-01-13T08:58:18.335Z",
+   "last_posted_at": "2024-03-26T13:08:58.976Z",
+   "bumped": true,
+   "bumped_at": "2024-03-26T13:08:58.976Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 8,
+   "views": 1326,
+   "category_id": 8,
+   "featured_link": null,
+   "op_like_count": 1,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": "latest single",
+     "description": "Original Poster, Most Recent Poster",
+     "user": {
+      "id": 151,
+      "username": "Kene_StableLab",
+      "name": "Kene_StableLab",
+      "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Delegate Intros",
+   "id": 21,
+   "title": "Delegate Intros",
+   "slug": "delegate-intros",
+   "posts_count": 19,
+   "reply_count": 5,
+   "highest_post_number": 21,
+   "image_url": null,
+   "created_at": "2021-11-12T19:17:59.355Z",
+   "last_posted_at": "2023-10-22T18:58:12.416Z",
+   "bumped": true,
+   "bumped_at": "2023-10-22T18:58:12.416Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": true,
+   "unpinned": null,
+   "excerpt": "Where delegates can introduce themselves.",
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 87,
+   "views": 3228,
+   "category_id": 8,
+   "featured_link": null,
+   "op_like_count": 6,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 81,
+      "username": "Starny",
+      "name": "Starny",
+      "avatar_template": "/user_avatar/gov.paladin.vote/starny/{size}/350_2.png",
+      "admin": true,
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 187,
+      "username": "alex_eth",
+      "name": "alex_eth",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alex_eth/{size}/323_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 188,
+      "username": "0xmemorygrinder",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xmemorygrinder/{size}/325_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 160,
+      "username": "0xtekgrinder",
+      "name": "0xtekgrinder",
+      "avatar_template": "/user_avatar/gov.paladin.vote/0xtekgrinder/{size}/235_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "Welcome to the Realm!",
+   "id": 7,
+   "title": "Welcome to the Realm!",
+   "slug": "welcome-to-the-realm",
+   "posts_count": 3,
+   "reply_count": 0,
+   "highest_post_number": 8,
+   "image_url": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/ab29e2c25eae2b7abdf1a0429264b60ddcb2ddcd_2_1024x537.png",
+   "created_at": "2021-11-10T13:23:41.688Z",
+   "last_posted_at": "2021-11-15T16:23:24.915Z",
+   "bumped": true,
+   "bumped_at": "2021-11-15T16:24:07.982Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": true,
+   "unpinned": null,
+   "excerpt": "Welcome to the Paladin\u2019s Realm traveler! \nHere, you can find thought provoking, engaging discussion on dGov (decentralized governance), DeFi (decentralized finance), and everything related to the (Paladin) Realm! \nYou wi&hellip;",
+   "visible": true,
+   "closed": true,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 3,
+   "views": 1082,
+   "category_id": 24,
+   "featured_link": null,
+   "op_like_count": 3,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": -1,
+      "username": "system",
+      "name": "system",
+      "avatar_template": "https://europe1.discourse-cdn.com/flex005/uploads/paladin/original/1X/9df1ecd4bf9effb48d46a79a3a40b57f360e5372.png",
+      "admin": true,
+      "moderator": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 2,
+      "username": "AlejandroPaladin",
+      "name": "Alejandro ",
+      "avatar_template": "/user_avatar/gov.paladin.vote/alejandropaladin/{size}/8_2.png",
+      "trust_level": 4
+     }
+    }
+   ]
+  },
+  {
+   "fancy_title": "PGM-33 : Allocating PAL to incentivize delegates",
+   "id": 427,
+   "title": "PGM-33 : Allocating PAL to incentivize delegates",
+   "slug": "pgm-33-allocating-pal-to-incentivize-delegates",
+   "posts_count": 34,
+   "reply_count": 18,
+   "highest_post_number": 34,
+   "image_url": null,
+   "created_at": "2023-05-08T12:35:40.863Z",
+   "last_posted_at": "2023-09-27T10:14:46.578Z",
+   "bumped": true,
+   "bumped_at": "2023-09-27T10:14:46.578Z",
+   "archetype": "regular",
+   "unseen": false,
+   "pinned": false,
+   "unpinned": null,
+   "visible": true,
+   "closed": false,
+   "archived": false,
+   "bookmarked": null,
+   "liked": null,
+   "tags": [],
+   "tags_descriptions": {},
+   "like_count": 48,
+   "views": 1933,
+   "category_id": 28,
+   "featured_link": null,
+   "op_like_count": 4,
+   "has_accepted_answer": false,
+   "posters": [
+    {
+     "extras": null,
+     "description": "Original Poster",
+     "user": {
+      "id": 1,
+      "username": "Figue",
+      "name": "Romain",
+      "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+      "admin": true,
+      "trust_level": 4
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 98,
+      "username": "FrenchTony",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/frenchtony/{size}/238_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": null,
+     "description": "Frequent Poster",
+     "user": {
+      "id": 177,
+      "username": "Baptiste",
+      "name": "Baptiste",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/cab0a1/{size}.png",
+      "trust_level": 1
+     }
+    },
+    {
+     "extras": null,
+     "description": "Recent Poster",
+     "user": {
+      "id": 151,
+      "username": "Kene_StableLab",
+      "name": "Kene_StableLab",
+      "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+      "trust_level": 2
+     }
+    },
+    {
+     "extras": "latest",
+     "description": "Most Recent Poster",
+     "user": {
+      "id": 31,
+      "username": "Dydymoon",
+      "name": "",
+      "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+      "trust_level": 2
+     }
+    }
+   ]
+  }
+ ],
+ "summarizable": false,
+ "has_cached_summary": false,
+ "valid_reactions": [
+  "heart",
+  "+1",
+  "laughing",
+  "open_mouth",
+  "clap",
+  "confetti_ball",
+  "hugs"
+ ],
+ "has_accepted_answer": false,
+ "can_create_shared_issue": false,
+ "shared_issue_visible": false,
+ "discourse_zendesk_plugin_zendesk_id": null,
+ "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+ "details": {
+  "can_edit": false,
+  "notification_level": 1,
+  "participants": [
+   {
+    "id": 1,
+    "username": "Figue",
+    "name": "Romain",
+    "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png",
+    "post_count": 2,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "admin": true,
+    "trust_level": 4
+   },
+   {
+    "id": 31,
+    "username": "Dydymoon",
+    "name": "",
+    "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 151,
+    "username": "Kene_StableLab",
+    "name": "Kene_StableLab",
+    "avatar_template": "/user_avatar/gov.paladin.vote/kene_stablelab/{size}/255_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 2
+   },
+   {
+    "id": 179,
+    "username": "TokenLogic",
+    "name": "TokenLogic",
+    "avatar_template": "/user_avatar/gov.paladin.vote/tokenlogic/{size}/299_2.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 3
+   },
+   {
+    "id": 183,
+    "username": "benhoneill",
+    "name": "Ben",
+    "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/35a633/{size}.png",
+    "post_count": 1,
+    "primary_group_name": null,
+    "flair_name": null,
+    "flair_url": null,
+    "flair_color": null,
+    "flair_bg_color": null,
+    "flair_group_id": null,
+    "trust_level": 0
+   }
+  ],
+  "created_by": {
+   "id": 1,
+   "username": "Figue",
+   "name": "Romain",
+   "avatar_template": "/user_avatar/gov.paladin.vote/figue/{size}/38_2.png"
+  },
+  "last_poster": {
+   "id": 31,
+   "username": "Dydymoon",
+   "name": "",
+   "avatar_template": "/user_avatar/gov.paladin.vote/dydymoon/{size}/85_2.png"
+  },
+  "links": [
+   {
+    "url": "https://signal.paladin.vote/#/proposal/0x64c238c11aa5d470cb1973d3a690b1b7948573daf9535f22f5a523e564565b75",
+    "title": "Snapshot",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 9,
+    "user_id": 1,
+    "domain": "signal.paladin.vote",
+    "root_domain": "paladin.vote"
+   },
+   {
+    "url": "https://governance.aave.com/t/paladin-dao-is-looking-for-aave-delegate/13900/3",
+    "title": "Paladin DAO is looking for Aave delegate - #3 by benhoneill - Other - Aave",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 3,
+    "user_id": 183,
+    "domain": "governance.aave.com",
+    "root_domain": "aave.com"
+   },
+   {
+    "url": "https://gov.paladin.vote/t/pgm-34-appoint-delegates-to-better-represent-our-dapps-in-their-respective-ecosystem/438",
+    "title": "PGM-34: Appoint delegates to better represent our dapps in their respective ecosystem",
+    "internal": true,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 3,
+    "user_id": 1,
+    "domain": "gov.paladin.vote",
+    "root_domain": "paladin.vote"
+   },
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing",
+    "title": "Paladin DAO Quorums & Gov + Quest Fees Frameworks - Google Sheets",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 2,
+    "user_id": 31,
+    "domain": "docs.google.com",
+    "root_domain": "google.com"
+   },
+   {
+    "url": "https://governance.aave.com/t/discussion-safety-module/12029/9?u=dydymoon",
+    "title": "[Discussion] Safety Module - #9 by Llamaxyz - Governance - Aave",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 179,
+    "domain": "governance.aave.com",
+    "root_domain": "aave.com"
+   },
+   {
+    "url": "https://github.com/defijesus",
+    "title": "defijesus (defi jesus) \u00b7 GitHub",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 179,
+    "domain": "github.com",
+    "root_domain": "github.com"
+   },
+   {
+    "url": "https://app.aave.com/governance/",
+    "title": "Aave - Open Source Liquidity Protocol",
+    "internal": false,
+    "attachment": false,
+    "reflection": false,
+    "clicks": 1,
+    "user_id": 179,
+    "domain": "app.aave.com",
+    "root_domain": "aave.com"
+   }
+  ]
+ },
+ "bookmarks": []
+}

@@ -1,0 +1,1395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP-22: Multisigs rotations framework update — Paladin Governance</title>
+<meta name="description" content="Summary Update the framework for future multisig signers rotations. Context The Paladin DAO manages 4 multisigs on different chains: Main Treasury on Ethereum (Active since July 20">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/paladin-improvement-protocol-pip/22/">Paladin Improvement Protocol (PIP)</a>
+      <span class="code mono">PIP-22</span>
+    </div>
+    <h1>PIP-22: Multisigs rotations framework update</h1>
+    <p class="tmeta mono">
+      24 January 2024 &middot;
+      47 posts &middot;
+      1860 views &middot;
+      7 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2024-01-24T15:46:17.465Z">24 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><h1><a name="p-1712-summary-1" class="anchor" href="#p-1712-summary-1"></a>Summary</h1>
+<p>Update the framework for future multisig signers rotations.</p>
+<h1><a name="p-1712-context-2" class="anchor" href="#p-1712-context-2"></a>Context</h1>
+<p>The Paladin DAO manages 4 multisigs on different chains:</p>
+<ul>
+<li>Main Treasury on Ethereum (Active since July 2022)</li>
+<li>Strategic Assets on Ethereum (Active since July 2022)</li>
+<li>Treasury on Arbitrum (Active since May 2023)</li>
+<li>Treasury on Polygon (Active from January to September 2023)</li>
+</ul>
+<p>The first signers were elected in PIP-4 (July 2022) and were rotated twice in PIP-9 (Jan 2023) &amp; PIP-15 (September 2023). However, rotation currently happens once a signer has been unavailable for a long period and aims to replace him only.</p>
+<h1><a name="p-1712-rationale-3" class="anchor" href="#p-1712-rationale-3"></a>Rationale</h1>
+<h2><a name="p-1712-current-rules-4" class="anchor" href="#p-1712-current-rules-4"></a>Current rules</h2>
+<ul>
+<li>Threshold 5/9 signers</li>
+<li>Any member unable to sign during 5 weeks should be excluded from the multisigs.</li>
+</ul>
+<p>This proposal aims to improve the efficiency of signing sessions by fixing a rotation period, and changing the method to renew signers based on their participation rate in order to evaluate them all. This is inspired from the method used in Jarvis DAO rotations.</p>
+<h3><a name="p-1712-introduce-a-rotation-period-5" class="anchor" href="#p-1712-introduce-a-rotation-period-5"></a>Introduce a rotation period</h3>
+<p>Instead of proposing a rotation when someone is inactive during 5 weeks in a row, the rotations could be done periodically. I’d propose 3 months but from the previous rotations, 6 months seems to be the approximate period already used so will update with the feedback.</p>
+<h3><a name="p-1712-base-rotations-on-signers-participation-rates-6" class="anchor" href="#p-1712-base-rotations-on-signers-participation-rates-6"></a>Base rotations on signers participation rates</h3>
+<p>This method defines the amount of transactions to watch since the last rotation across all multisigs and calculates the % of the total transactions signed / signer.</p>
+<ul>
+<li>The top 3 signers (best participation rate) are auto renewed for the next period if they agree.</li>
+<li>The middle 4 signers must re-candidate, alongside with potential new candidates</li>
+<li>The bottom 2 signers (worst participation rate) must leave their place for at least one period</li>
+</ul>
+<p>Note: The signer ranked in 7th spot might be added in the bottom 3 if the rate is below 50%. In that case, only 3 will be in the middle category. If above 50%, he’s included in middle 4 and must re-candidate for the next period.</p>
+<p>If this proposal is approved, another PIP will be submitted for the next rotation with an analysis of the signing stats of the current period.</p>
+<h2><a name="p-1712-new-rules-proposed-7" class="anchor" href="#p-1712-new-rules-proposed-7"></a>New rules proposed</h2>
+<ul>
+<li>Threshold: 5/9 signers</li>
+<li>Top 3: Auto-renewed if they agree</li>
+<li>Middle 4 (or 3): Must re-candidate for the next period</li>
+<li>Bottom 2 (or 3): Must leave their place for at least one period</li>
+</ul>
+<h1><a name="p-1712-means-8" class="anchor" href="#p-1712-means-8"></a>Means</h1>
+<p>None</p>
+<h1><a name="p-1712-technical-implementation-9" class="anchor" href="#p-1712-technical-implementation-9"></a>Technical Implementation</h1>
+<p>Stats can be obtained easily with OnChainDen which doesn’t require extra implementation.</p>
+<h1><a name="p-1712-voting-options-10" class="anchor" href="#p-1712-voting-options-10"></a>Voting Options</h1>
+<ul>
+<li>Yes, Implement new framework</li>
+<li>No, Rework proposal</li>
+<li>Abstain</li>
+</ul>
+<h1><a name="p-1712-poll-11" class="anchor" href="#p-1712-poll-11"></a>Poll</h1>
+<div class="poll" data-poll-charttype="bar" data-poll-name="poll" data-poll-public="true" data-poll-results="always" data-poll-status="open" data-poll-type="regular">
+<div class="poll-container">
+<div class="poll-title">Should we update the multisigs rotation framework ?</div>
+<ul>
+<li data-poll-option-id="277962ea3b8227e06ed3eb378fbdba0d">Yes</li>
+<li data-poll-option-id="720aa6324194f0ccd395b3cd0ed76f0e">No</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/dd64b8b04e-335_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Bozo</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2024-01-24T19:32:51.303Z">24 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I endorse the proposal. This would enable more community members to actively participate in the DAO. However, we should consider implementing safeguards, such as retaining a few trusted team members in multisigs—perhaps 1 or 2.</p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2024-01-24T19:48:08.630Z">24 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I don’t think this should be fixed, if core team becomes irrelevant then so be it<br>
+resilience &gt; all</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2024-01-25T15:38:38.713Z">25 Jan 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Another thing popping to my mind on this topic: a 6 person rotation is too much of a risk in a 5/9 MS. Imo we do have 4-7 really active signers, and I agree we need to rotate the 1-2-3 least active ones, but more would be abusive and create too much political plays on a quarterly basis. Also, if we end up having a perfectly functional MS why kick out the bottom 2 ?</p>
+<p>Imo, keep the top 5, and the other 4 have to be re-elected. Wdyt?</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2024-01-25T17:10:09.500Z">25 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Adding this poll to define which duration would be proposed for the rotation in this PIP (sorry forgot to add it before)</p>
+<div class="poll" data-poll-status="open" data-poll-public="true" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div class="poll-container"><div class="poll-title">What duration for signers rotation period ?</div><ul>
+<li data-poll-option-id="073559f4cb80a56b2832a9b0b574cad6">1 month</li>
+<li data-poll-option-id="40a4d8ac9d2ca82b8ea5869943a6d149">3 months</li>
+<li data-poll-option-id="8d83998bd6c88048596290c10e569703">6 months</li>
+<li data-poll-option-id="cf9f42f519117b5ab87ec852f83ba246">Other (propose in comments)</li>
+</ul>
+</div>
+<div class="poll-info">
+<div class="poll-info_counts">
+<div class="poll-info_counts-count">
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</div>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2024-01-25T17:25:28.675Z">25 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Bozo" data-post="2" data-topic="528" data-full="true">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/ac36dc0f00-335_2.png" class="avatar"> Bozo:</div>
+<blockquote>
+<p>I endorse the proposal. This would enable more community members to actively participate in the DAO. However, we should consider implementing safeguards, such as retaining a few trusted team members in multisigs—perhaps 1 or 2.</p>
+</blockquote>
+</aside>
+<p>Make sense indeed, potentially at least one technical profile if emergency txs are needed for example.</p>
+<aside class="quote no-group" data-username="Figue" data-post="4" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>a 6 person rotation is too much of a risk in a 5/9 MS.</p>
+</blockquote>
+</aside>
+<p>It is very unlikely that a 6 person rotation ever happen in practice.</p>
+<p>Bottom 2/3 would be replaced for sure, but middle 3/4 could and would probably be reelected if they are great signers, even if additional new candidates show up.</p>
+<p>For this to happen it would either require to have 6 bad signers, or 3 bad signers + 3+ middle/top that want to leave.</p>
+<aside class="quote no-group" data-username="Figue" data-post="4" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Imo we do have 4-7 really active signers, and I agree we need to rotate the 1-2-3 least active ones, but more would be abusive and create too much political plays on a quarterly basis</p>
+</blockquote>
+</aside>
+<p>I doubt we’d have bigger rotations but can’t predict this</p>
+<p>Also on the duration, added a poll in the comments</p>
+<aside class="quote no-group" data-username="Figue" data-post="4" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Also, if we end up having a perfectly functional MS why kick out the bottom 2 ?</p>
+</blockquote>
+</aside>
+<p>Good question, it never happened in practice tbh, but if it happens &amp; all signers wanna stay, we can just push another PIP proposing to freeze current committee for its efficiency</p>
+<aside class="quote no-group" data-username="Figue" data-post="4" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Imo, keep the top 5, and the other 4 have to be re-elected. Wdyt?</p>
+</blockquote>
+</aside>
+<p>That can be a way to simplify it - can be added as a 2nd option - but this also force 4 rotations (min/max) when the other solution kicks min 2 /max 6 (unlikely imo)<br>
+Also we’re sometimes struggling to get 5 signers so deciding to keep 5 might not improve efficiency as much as we’d like</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2024-01-29T12:17:02.284Z">29 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for the participation on this topic !</p>
+<p>Please don’t forget to vote on the poll defining the rotation period proposed, currently 6 months: <a href="../../../t/pip-22-multisigs-rotations-framework-update/528/#post-5" class="inline-onebox">PIP-XX: Multisigs rotations framework update - #5 by Dydymoon</a></p>
+<p>If no additional comment arises, the vote will be published on snapshot tonight with the following options:</p>
+<ul>
+<li>
+<p>Yes, Implement Option 1<br>
+(Dydymoon Proposition: Auto-Renew Top3 if agree, Middle 3-4 must recandidate, Bottom 2-3 must leave their place for one rotation period - 6 months unless poll results changes)</p>
+</li>
+<li>
+<p>Yes, Implement Option 2<br>
+(Figue Proposition: Auto-Renew Top 5 if they agree, Bottom 4 must recandidate - 6 months rotation period unless poll results changes)</p>
+</li>
+<li>
+<p>No, Rework proposal<br>
+(Keep the current framework)</p>
+</li>
+<li>
+<p>Abstain</p>
+</li>
+</ul></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2024-01-29T13:16:36.778Z">29 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>It is very unlikely that a 6 person rotation ever happen in practice.</p>
+</blockquote>
+</aside>
+<p>Instead of saying it is unlikely, let’s make sure it doesn’t happen by rotating 4 people instead of 6 =)</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Good question, it never happened in practice tbh, but if it happens &amp; all signers wanna stay, we can just push another PIP proposing to freeze current committee for its efficiency</p>
+</blockquote>
+</aside>
+<p>More and more governance. Please, let’s just have ONE functional system:<br>
+If over XX% they stay if not, they leave. And we do this for the bottom 4.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="6" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Also we’re sometimes struggling to get 5 signers so deciding to keep 5 might not improve efficiency as much as we’d like</p>
+</blockquote>
+</aside>
+<p>Rotating will not change this. I am on several multisigs, and coordination is simply hard.</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2024-01-29T13:57:25.030Z">29 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="8" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Instead of saying it is unlikely, let’s make sure it doesn’t happen by rotating 4 people instead of 6 =)</p>
+</blockquote>
+</aside>
+<p>Your method removes a lot of flexibility so I prefer the initial one but added yours too as an option.</p>
+<aside class="quote no-group" data-username="Figue" data-post="8" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>More and more governance. Please, let’s just have ONE functional system:</p>
+</blockquote>
+</aside>
+<p>No,  not necessarily more governance, that’s a possibility if the case where “eveything run smoothly scenario” mentionned happens, but as you just said, coordination is simply hard.</p>
+<p>Also , are you insinuating that the initial proposal will be unfunctional without trying it ?</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2024-01-29T15:01:53.138Z">29 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="9" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Also , are you insinuating that the initial proposal will be unfunctional without trying it ?</p>
+</blockquote>
+</aside>
+<p>I am saying it creates a potential for major disruption inside of the ops of the DAO for no other legitimate reason than an arbitrary post with numbers you decided on. You can 100% argue there is a problem with the least active signers, but I disagree about the middle of the pack.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="9" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>Your method removes a lot of flexibility so I prefer the initial one but added yours too as an option.</p>
+</blockquote>
+</aside>
+<p>Flexibility for what?</p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2024-01-29T17:50:17.276Z">29 Jan 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Easier to just “kick” the last 3 or 4 signers and let them re-candidate with others candidates for the next period (every 3 months).</p>
+<p>Complexity isn’t the solution imo.</p></div>
+</li><li class="post" id="post-13">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-13">#13</a>
+      <time datetime="2024-01-29T18:24:17.255Z">29 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="10" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I am saying it creates a potential for major disruption inside of the ops of the DAO for no other legitimate reason than an arbitrary post with numbers you decided on.</p>
+</blockquote>
+</aside>
+<p>I don’t think so, and your solution to necessarily keep 5 ppl and kick for isn’t better, as it assumes the 5 will wanna stay, which you can’t guarantee.</p>
+<aside class="quote no-group" data-username="Figue" data-post="10" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>You can 100% argue there is a problem with the least active signers, but I disagree about the middle of the pack.</p>
+</blockquote>
+</aside>
+<p>This framework proposal is not only for the current situation but also for future ones. Until now we never had a rotation based on signers stats. We always ended up waiting for someone to become inactive &amp; block us for some time before reacting.</p>
+<p>I’m not saying there are issues with current middle signers, but imo all signers should be evaluated.</p>
+<aside class="quote no-group" data-username="Starny" data-post="11" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/456662a0fa-350_2.png" class="avatar"> Starny:</div>
+<blockquote>
+<p>Easier to just “kick” the last 3 or 4 signers and let them re-candidate with others candidates for the next period (every 3 months).</p>
+</blockquote>
+</aside>
+<p>Forcing to kick 4 signers every time has more risks to create an importante disruption in the DAO ops as it means we’d need to systematically find 4 new signers every 3 months. In my exemple only 2 or 3 max must leave for one period.</p></div>
+</li><li class="post" id="post-14">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-14">#14</a>
+      <time datetime="2024-01-29T18:24:38.084Z">29 Jan 2024</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I do agree that currently the responsiveness of the Multisigs ins’t great, and we do face time where it’s hard to find available Signers to carry on all the required transactions.<br>
+But I think a system where half of the Signers could be changed at once can create a dangerous situation where a takeover of the Multisigs could happen, which is something we absolutely don’t want to happen.</p>
+<p>I think a system were the bottom 3 or 4 Signers are replaced quarterly if not active enough is needed, but should be secured by a limitation of max 4 Signers replaced at once, to avoid any risks (counting the Signers not active enough, and the Signers wishing to step down from the role).<br>
+And I think in the case of Signers that are kicked out due to non participation in the Multisigs, if the percentage of signed transaction is under a defined threshold (like signed less than 10% in their first mandate or 2 first mandates), they should be forbidden to be re-appointed in the future, to prevent the same scenario to happen again were we have 1 or 2 fully absent Signers for a whole 3 to 6 months.</p>
+<p>And for the idea of a technical profile to be always on the Signers, I am surely biased but I think it makes sens since we want the creation of complex transaction (like the periodically Quest creations, or emergency transactions) to be quick, and not to rely on an external source to provide a payload to be executed by Signers having potentially a harder understanding of all the actions the payload would execute.</p></div>
+</li><li class="post" id="post-15">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-15">#15</a>
+      <time datetime="2024-01-29T18:34:54.530Z">29 Jan 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="14" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>I think a system were the bottom 3 or 4 Signers are replaced quarterly if not active enough is needed, but should be secured by a limitation of max 4 Signers replaced at once, to avoid any risks (counting the Signers not active enough, and the Signers wishing to step down from the role).</p>
+</blockquote>
+</aside>
+<p>I understand your point, but what happens if we have 3 inactive &amp; 2 that want to leave, we just refuse a departure or keep a bad signer ?</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="14" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>And I think in the case of Signers that are kicked out due to non participation in the Multisigs, if the percentage of signed transaction is under a defined threshold (like signed less than 10% in their first mandate or 2 first mandates), they should be forbidden to be re-appointed in the future, to prevent the same scenario to happen again were we have 1 or 2 fully absent Signers for a whole 3 to 6 months.</p>
+</blockquote>
+</aside>
+<p>Make sense, in favor of adding this rule.</p></div>
+</li><li class="post" id="post-16">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-16">#16</a>
+      <time datetime="2024-01-29T18:37:55.506Z">29 Jan 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="15" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>I understand your point, but what happens if we have 3 inactive &amp; 2 that want to leave, we just refuse a departure or keep a bad signer ?</p>
+</blockquote>
+</aside>
+<p>This still need more discussion to be decided, but either keep the bas signers, or simply make the signers wanting to step out to wait for the next period (in which case, new onboarded signers should in theory be active enough to cover the future inactivity of the signers wanting to step down, which would be smoother during the next signer change)</p></div>
+</li><li class="post" id="post-17">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-17">#17</a>
+      <time datetime="2024-01-30T07:44:15.141Z">30 Jan 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group quote-modified" data-username="Dydymoon" data-post="13" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<aside class="quote no-group" data-username="Starny" data-post="11" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/456662a0fa-350_2.png" class="avatar"> Starny:</div>
+<blockquote>
+<p>Easier to just “kick” the last 3 or 4 signers and let them re-candidate with others candidates for the next period (every 3 months).</p>
+</blockquote>
+</aside>
+<p>Forcing to kick 4 signers every time has more risks to create an importante disruption in the DAO ops as it means we’d need to systematically find 4 new signers every 3 months. In my exemple only 2 or 3 max must leave for one period.</p>
+</blockquote>
+</aside>
+<p>“3 or 4 signers and <strong>let them re-candidate</strong>”<br>
+I never said to exclude them indefinitely.</p>
+<p>Edit: I want to say, <strong>UP to 3/4 signers</strong>, depending on their activity.</p></div>
+</li><li class="post" id="post-18">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-18">#18</a>
+      <time datetime="2024-01-30T08:34:23.997Z">30 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="15" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>I understand your point, but what happens if we have 3 inactive &amp; 2 that want to leave, we just refuse a departure or keep a bad signer ?</p>
+</blockquote>
+</aside>
+<p>If more than half of the MS needs to leave then we have some serious problem. I Don’t see how not wanting to enable a majority rotation is controversial tbh.</p></div>
+</li><li class="post" id="post-19">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-19">#19</a>
+      <time datetime="2024-01-30T09:40:31.843Z">30 Jan 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="16" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>This still need more discussion to be decided, but either keep the bas signers, or simply make the signers wanting to step out to wait for the next period (in which case, new onboarded signers should in theory be active enough to cover the future inactivity of the signers wanting to step down, which would be smoother during the next signer change)</p>
+</blockquote>
+</aside>
+<p>It doesn’t seems like the most efficient option imo, we should be able to remove inactive signers &amp; let the ppl that wanna stop to do it, but I get your point.</p>
+<aside class="quote no-group" data-username="Starny" data-post="17" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/456662a0fa-350_2.png" class="avatar"> Starny:</div>
+<blockquote>
+<p>“3 or 4 signers and <strong>let them re-candidate</strong>”<br>
+I never said to exclude them indefinitely.</p>
+</blockquote>
+</aside>
+<p>You said let them recandidate for the next period, I understood you meant the second after the one where they got kicked.</p>
+<aside class="quote no-group" data-username="Figue" data-post="18" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>If more than half of the MS needs to leave then we have some serious problem.</p>
+</blockquote>
+</aside>
+<p>Yes, hopefully it won’t but we never know, that’s why framework proposals try to take into account worst scenarios, but it doesn’t mean it will happen in practice.</p>
+<aside class="quote no-group" data-username="Figue" data-post="18" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I Don’t see how not wanting to enable a majority rotation is controversial tbh.</p>
+</blockquote>
+</aside>
+<p>You’re requesting a higher rotation than me so idk.<br>
+In my exemple the Middle 3-4 would most likey be reelected even if they recandidate, except if they are really bad/want to leave + if we have solid replacement candidates.</p>
+<hr>
+<p>Also we’re now at 2 votes for 3 months &amp; 2 votes for 6 months, don’t forget to vote on this poll: <a href="../../../t/pip-22-multisigs-rotations-framework-update/528/#post-5" class="inline-onebox">PIP-XX: Multisigs rotations framework update - #5 by Dydymoon</a></p></div>
+</li><li class="post" id="post-20">
+  <div class="post-head">
+    <img class="av" src="../../../assets/ea925da77f-323_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">alex_eth</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-20">#20</a>
+      <time datetime="2024-01-30T19:40:06.311Z">30 Jan 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I support the idea of the proposal:</p>
+<ul>
+<li>
+<p>A 6 month rotation seems more simple and it avoid the hassle to renew every quarter. In case the msig isn’t responsive and it threatens the activity DAO maybe let’s say that any delegates can ask only in this case for a forced renewal. Imo delegates are of good faith so this shouldn’t be used to harm the DAO.</p>
+</li>
+<li>
+<p>I support having a technical profile at all time in the msig</p>
+</li>
+<li>
+<p>I understand that the design sparks debate but imo both options would work fine in practice. Still not sure what would be the most efficient. Do you have any examples of other DAOs using one or the other set-ups ? and some learning from them ?</p>
+</li>
+</ul></div>
+</li><li class="post" id="post-21">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-21">#21</a>
+      <time datetime="2024-02-07T16:10:02.297Z">07 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>The vote has been <a href="https://snapshot.org/#/palvote.eth/proposal/0xc57f58f97aac5cf76317f5fe85c286cb0297cb8b8e3bd8a6330f77b60ca92bd9" rel="noopener nofollow ugc">submitted on snapshot</a> with the two options proposed &amp; 6 months duration for the rotation according to the poll.</p>
+<p>Quorum PIP-22: 1 026 470 votes</p>
+<p><img src="../../../assets/cef4e7cf0f-0b34d16f569ff9bd93408aa0650227239a820dbb.png" alt="image" data-base62-sha1="1B8pH7rsOMzcO0WZLPM6KwZ7xJV" width="484" height="180"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,5 132 349,87
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,513 235
+PGM,15,00%,769 852
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li><li class="post" id="post-22">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-22">#22</a>
+      <time datetime="2024-02-07T16:38:21.790Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I’m still puzzled as why the bottom 4 has to leave whatever happens? Can’t it be bottom 2 ? Or even none? Here it means we have to find 4 new signers every six months. This sounds absurd (talking about Option 2). I am personally against Option 1, but Option 2 sounds even worse…</p>
+<p>How did we get to this</p></div>
+</li><li class="post" id="post-23">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-23">#23</a>
+      <time datetime="2024-02-07T16:55:42.170Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="22" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>How did we get to this</p>
+</blockquote>
+</aside>
+<aside class="quote no-group" data-username="Figue" data-post="4" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Imo, keep the top 5, and the other 4 have to be re-elected. Wdyt?</p>
+</blockquote>
+</aside>
+<p>You were the one who proposed it…</p></div>
+</li><li class="post" id="post-24">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-24">#24</a>
+      <time datetime="2024-02-07T16:59:13.599Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Glad to you paraphrase. Now here is your interpretation</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/c2c86b6614-4a6c56c935330ec9db6a21a0106de7ae874eec0d.jpeg" data-download-href="../../../assets/c78ad6f988-aCnrMmQ3uDrAuHcH2Ri8wE93t0x.jpeg" title="1000030935"><img src="../../../assets/a70b8255bc-4a6c56c935330ec9db6a21a0106de7ae874eec0d_2_690x282.jpeg" alt="1000030935" data-base62-sha1="aCnrMmQ3uDrAuHcH2Ri8wE93t0x" width="690" height="282" srcset="../../../assets/a70b8255bc-4a6c56c935330ec9db6a21a0106de7ae874eec0d_2_690x282.jpeg, https://europe1.discourse-cdn.com/flex005/uploads/paladin/optimized/1X/4a6c56c935330ec9db6a21a0106de7ae874eec0d_2_1035x423.jpeg 1.5x, ../../../assets/c2c86b6614-4a6c56c935330ec9db6a21a0106de7ae874eec0d.jpeg 2x" data-dominant-color="25242A"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">1000030935</span><span class="informations">1080×442 81.1 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>There was no mention of kicking everyone.</p></div>
+</li><li class="post" id="post-25">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-25">#25</a>
+      <time datetime="2024-02-07T16:59:59.803Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Your counter proposal wasn’t so much detailled, and what’s the point of it if we’re not kicking inactive signers ?</p>
+<p>Feel free to reformulate your suggestion properly &amp; I’ll repost if needed</p></div>
+</li><li class="post" id="post-26">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-26">#26</a>
+      <time datetime="2024-02-07T17:04:22.666Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>First of all snapshot proposal are not editable.<br>
+Second of all i am trying to say that kicking for the sake of kicking doesn’t make sense.</p>
+<p>Bottom 4 are not necessarily inactive. What if we have 8 good signers ? Do we kick 3 just for the sake of kicking? So we have to pray the new 4 are as good.</p>
+<p>Asking for bottom 4 to be re-elected would be better no? If you really want to kick people, maybe the bottom one?</p></div>
+</li><li class="post" id="post-27">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-27">#27</a>
+      <time datetime="2024-02-07T17:08:30.858Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="26" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>First of all snapshot proposal are not editable.</p>
+</blockquote>
+</aside>
+<p>I can delete &amp; repost since you’re saying its incorrect.</p>
+<aside class="quote no-group" data-username="Figue" data-post="26" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Second of all i am trying to say that kicking for the sake of kicking doesn’t make sense.</p>
+</blockquote>
+</aside>
+<p>It’s not, especially not in option 1 which evaluates every signer on the full period &amp; removes the bad ones.</p>
+<aside class="quote no-group" data-username="Figue" data-post="26" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Bottom 4 are not necessarily inactive.</p>
+</blockquote>
+</aside>
+<p>They are quite often these days, but sure not always, and luckily.</p>
+<aside class="quote no-group" data-username="Figue" data-post="26" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>What if we have 8 good signers ? Do we kick 3 just for the sake of kicking? So we have to pray the new 4 are as good.</p>
+</blockquote>
+</aside>
+<p>As answered the first time you asked, if we find a committee so perfect that no one should leave, we can just update the framework with a PIP but seems unlikely.</p>
+<aside class="quote no-group" data-username="Figue" data-post="26" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>Asking for bottom 4 to be re-elected would be better no? If you really want to kick people, maybe the bottom one?</p>
+</blockquote>
+</aside>
+<p>So your proposal is keep top 4, middle 4 recandidate, and bottom one is kicked ?</p></div>
+</li><li class="post" id="post-28">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-28">#28</a>
+      <time datetime="2024-02-07T17:12:28.832Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="27" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>your proposal is keep top 4, middle 4 recandidate, and bottom one is kicked ?</p>
+</blockquote>
+</aside>
+<p>Yes it is. Thank you</p></div>
+</li><li class="post" id="post-29">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-29">#29</a>
+      <time datetime="2024-02-07T17:18:11.504Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Ok so very similar from the Option 1, except it doesn’t fit our current needs since you said yourself not later than today in msig chat that 2 should be kicked for sure, or am I missing something ?</p></div>
+</li><li class="post" id="post-30">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-30">#30</a>
+      <time datetime="2024-02-07T17:21:12.761Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I give up. Please leave the proposal as is. Each interaction is obviously a loss of time and energy here.</p></div>
+</li><li class="post" id="post-31">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-31">#31</a>
+      <time datetime="2024-02-07T17:24:34.596Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>I’m sorry, what ?<br>
+Trying my best to understand your point here.</p></div>
+</li><li class="post" id="post-32">
+  <div class="post-head">
+    <img class="av" src="../../../assets/d3442bedd2-272_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Frieeze_noot</span><span class="realname">Frieeze</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-32">#32</a>
+      <time datetime="2024-02-07T19:21:09.777Z">07 Feb 2024</time>
+      <span class="likes" title="3 likes">&hearts; 3</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I come a bit late, but as i agree we need to find the most efficient team to manage community multisigs, i have some concerns:</p>
+<h2><a name="p-1780-missing-context-1" class="anchor" href="#p-1780-missing-context-1"></a>Missing context</h2>
+<p>This proposal aims to change a system that little people outside of actual signers are aware of.<br>
+It would have been nice to have detailled statistics on the % of tx signed for each signer, the number of tx created, the average time a tx takes to be signed+executed, …</p>
+<h2><a name="p-1780-rotation-2" class="anchor" href="#p-1780-rotation-2"></a>Rotation</h2>
+<p>As others said before i don’t think allowing more than half of signers to be changed at once is a good idea, as it can lead to a takeover. Even if its very unlikely to happen i’d prefer it to be impossible.</p>
+<h2><a name="p-1780-ranking-3" class="anchor" href="#p-1780-ranking-3"></a>Ranking</h2>
+<p>Lets say the 3rd and 4th have the same sign rate, what happens ? both need to re-candidate ?<br>
+Is it the same with procedure with with the 7th and 8th ?</p>
+<h2><a name="p-1780-system-limits-4" class="anchor" href="#p-1780-system-limits-4"></a>System limits</h2>
+<p>This rotation system needs to be limited in case the “perfect enough team” has been found. If some/all sign rates are close to 100%, lets say over 80%, i don’t think it would be wise to “kick” someone, just because he missed a few txs.</p>
+<p>What happens if no one wants to replace the signer being kicked ? Do we operate a MS with less signers ?<br>
+If the technical profile is being kicked and not replaced, will the other signers be able to execute all the transactions ?</p>
+<h2><a name="p-1780-application-5" class="anchor" href="#p-1780-application-5"></a>Application</h2>
+<p>When do you plan to start this rotation ?</p>
+<p><strong>Overall i think a rotation system is a good idea, but this proposal is missing a lot of key points.</strong><br>
+<br><br></p>
+<p>To answer some of the points i propose a 3rd option</p>
+<p>At every period the commitee will:</p>
+<ul>
+<li>Post a short recap of the period ms activities and a ranking of the signers based on their sign rate (and time to sign ?)</li>
+<li>Call for new signers</li>
+</ul>
+<p>After those steps the community will vote how many signers are “at risk” and should re-candidate, starting from the bottom of the list.<br>
+By default only 3 signers can be replaced a once, with the possibility to increase to 4 in case we have a lot of applications.<br>
+Then a vote will be casted to replace missing seats.<br>
+<em>Note: signers wishing to quit will be at the end of the ranking</em></p></div>
+</li><li class="post" id="post-33">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-33">#33</a>
+      <time datetime="2024-02-07T21:25:31.561Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Gn, thanks for the detailled feedback !</p>
+<p>Considering it’s now clear that a consensus hasn’t been reached on this post despite being live for discussion since two weeks, I deleted the snapshot posted earlier so we can adjust with the right options.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="32" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>This proposal aims to change a system that little people outside of actual signers are aware of.<br>
+It would have been nice to have detailled statistics on the % of tx signed for each signer, the number of tx created, the average time a tx takes to be signed+executed, …</p>
+</blockquote>
+</aside>
+<p>Indeed, very good point. I calculated these before doing this proposal &amp; was aiming to post it once updated to date in the  next PIP, but I can share the draft here to give an idea (I did that on January 10 so results might be different now: <a href="https://docs.google.com/document/d/1rwagmPq5oWzg2oGxHyeWWsxSpTseqHxUXURJIt3MC6o/edit?usp=sharing" class="inline-onebox" rel="noopener nofollow ugc">PIP-XX: Multisigs Signers Rotation - Google Docs</a></p>
+<p>Also I didn’t posted because it follow the methodology proposed in this PIP so was waiting to see if it was approved.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="32" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<h2>Rotation</h2>
+<p>As others said before i don’t think allowing more than half of signers to be changed at once is a good idea, as it can lead to a takeover. Even if its very unlikely to happen i’d prefer it to be impossible.</p>
+</blockquote>
+</aside>
+<p>I get it, so you’re saying that there should never be more than 4 switch at the same time right ?<br>
+In this case it can be added as a rule in Option 1, which aims to rotate only 3 or 4, but had the possibility to change up to 6 in the event where there was 3 bad signers &amp; 3 that want to leave, or 4 bad &amp; 2 that want to leave, which I agree can be risky even if highly unlikely.</p>
+<p>Adding this rule could mean that if there is 4 bad signers, no one can resign (in theory as you can’t force ppl but they would just be inactive). &amp; if there is 3 bad signer, only one can resign.</p>
+<p>This prevents any possibility of takeover since the multisig requires 5 signers.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="32" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<h2>Ranking</h2>
+<p>Lets say the 3rd and 4th have the same sign rate, what happens ? both need to re-candidate ?<br>
+Is it the same with procedure with with the 7th and 8th ?</p>
+</blockquote>
+</aside>
+<p>For which option ? Again it is highly unlikely that delegate have the exact same rate up to decimals, so there is always a way.</p>
+<p>In option 1, only the 4th would need to recandidate (and would be most likely reelected), on option 2 he would be kept since if I understood right since the goal was keep 4, recandidate 4, kick 1.</p>
+<p>For 7th/8th, it’s mentioned in the proposal above for option 1, &amp; both need to recandidate in option two ig.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="32" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>If some/all sign rates are close to 100%, lets say over 80%, i don’t think it would be wise to “kick” someone, just because he missed a few txs.</p>
+</blockquote>
+</aside>
+<p>Agree, and as mentionned twice above, if this is found we can update the framework with a PIP.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="32" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>What happens if no one wants to replace the signer being kicked ? Do we operate a MS with less signers ?</p>
+</blockquote>
+</aside>
+<p>Iirc what was suggested since you can’t force ppl to participate, it would be to ask active signers to be more active, to compensate the ones that wanted to leave but couldn’t yet.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="32" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>If the technical profile is being kicked and not replaced, will the other signers be able to execute all the transactions ?</p>
+</blockquote>
+</aside>
+<p>The proposal was saying that there should always be a core team member with technical profile so it would not be kicked if there are no others.</p>
+<p>As for ability to create the transactions, I’m launching a good part of it, not all but shouldn’t be too complex so if explained any signer could do it.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="32" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>When do you plan to start this rotation ?</p>
+</blockquote>
+</aside>
+<p>As soon as this PIP was approved, as mentioned in the post (before means section)</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="32" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<ul>
+<li>Post a short recap of the period ms activities and a ranking of the signers based on their sign rate (and time to sign ?)</li>
+<li>Call for new signers</li>
+</ul>
+</blockquote>
+</aside>
+<p>Yes of course, that’s the goal for every rotation proposal as done in the gdoc.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="32" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>By default only 3 signers can be replaced a once, with the possibility to increase to 4 in case we have a lot of applications.</p>
+</blockquote>
+</aside>
+<p>This joins the rule I mentioned above in this comment, which can be implemented in option 1 without issue so no need to over complicate, we can even probably reduce to one option if we all agree on the above.</p>
+<p>Thanks again for the detailled msg, appreciated.</p></div>
+</li><li class="post" id="post-34">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-34">#34</a>
+      <time datetime="2024-02-07T21:40:26.490Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Seeing how the participation %age is calculated in your doc, there is a flaw, as this way of calculating the participation of signer will never bring a potential “best” signing team with 9 active signers, simply for the reason that 99% of the time we only sign the tx to reach the 5 signature threshold, and do not oversign them.<br>
+Which mean in a case were on 100 txs, if all signers participate in a best case scenario, we’d have all Signers around a 55% participation, which would not reflect how efficient each Signer would be.<br>
+Instead, we can consider a score based on what percentage each Signer signed vs the top Signer number of signature. So if the best Signer signs 50 txs, and the 2nd one signs 45, his score should be 90%, and if the 3rd one has 45, his core should be 84%.<br>
+That way, in a case were we find a configuration of Signers that is balanced enough and active around all timeslots we need, this scoring logic should show a good score for Signers, allowing to demonstrate the configuration is optimal for the moment, and prevent from having to kick/re-elect and risk the possibility of replacing an active signer by one less active.</p></div>
+</li><li class="post" id="post-35">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-35">#35</a>
+      <time datetime="2024-02-07T22:02:16.427Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="34" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>Seeing how the participation %age is calculated in your doc, there is a flaw, as this way of calculating the participation of signer will never bring a potential “best” signing team with 9 active signers, simply for the reason that 99% of the time we only sign the tx to reach the 5 signature threshold, and do not oversign them.<br>
+Which mean in a case were on 100 txs, if all signers participate in a best case scenario, we’d have all Signers around a 55% participation, which would not reflect how efficient each Signer would be.</p>
+</blockquote>
+</aside>
+<p>Not sure I understand why the calculation method is incorrect:<br>
+I took the total amount of txs executed over the period, extracted the total of transaction signed per signer &amp; calculated the % of tx signed for each based on the total.</p>
+<p>Ofc we don’t oversign but it’s normal, this way of calculating just takes into account who was the most reactive signers. I guess if there was really 9 active signers &amp; all were  at the same % it would mean that we’d never get stuck but not sure if it can happen in practice.</p>
+<aside class="quote no-group" data-username="Kogaroshi" data-post="34" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>Instead, we can consider a score based on what percentage each Signer signed vs the top Signer number of signature. So if the best Signer signs 50 txs, and the 2nd one signs 45, his score should be 90%, and if the 3rd one has 45, his core should be 84%.<br>
+That way, in a case were we find a configuration of Signers that is balanced enough and active around all timeslots we need, this scoring logic should show a good score for Signers, allowing to demonstrate the configuration is optimal for the moment, and prevent from having to kick/re-elect and risk the possibility of replacing an active signer by one less active.</p>
+</blockquote>
+</aside>
+<p>I get it &amp; see it as another method to calculate it but i think both are ok, and as I was curious about the results I just checked (if I understood it properly):</p>
+<p>It gives pretty similar results but exactly the same, probably because it assumes that the amount of tx of the first signer is 100% (which is not true) and which creates a small difference as we can see here:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/2302503b73-ec42cc2c3c94c869e92793a8c018f6ea3409e015.png" data-download-href="../../../assets/2be8f1cf5e-xI3NmgVzaScFEZVdyUUvfOApABn.png" title="image" rel="noopener nofollow ugc"><img src="../../../assets/2302503b73-ec42cc2c3c94c869e92793a8c018f6ea3409e015.png" alt="image" data-base62-sha1="xI3NmgVzaScFEZVdyUUvfOApABn" width="690" height="108" data-dominant-color="EEEEEE"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image</span><span class="informations">1439×226 13 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>So overall I think both methods are fine but I don’t think mine is wrong (or maybe I misunderstand something which is totally possible)</p></div>
+</li><li class="post" id="post-36">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-36">#36</a>
+      <time datetime="2024-02-07T22:06:56.401Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="35" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>So overall I think both methods are fine but I don’t think mine is wrong (or maybe I misunderstand something which is totally possible)</p>
+</blockquote>
+</aside>
+<p>Didn’t mean to call it wrong, just meant to say it would be the wrong way to estimate a real efficiency in Signers.<br>
+And ofc there is no miracle solution for this, but yeah we can use both calculation methods, as they would give a similar result in scenarios like this one were a few signers are highly more active than a few other ones, but might bring other interesting results in scenarios were Signers activity is more evenly distributed.</p></div>
+</li><li class="post" id="post-38">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-38">#38</a>
+      <time datetime="2024-02-07T22:20:35.270Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="36" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>but might bring other interesting results in scenarios were Signers activity is more evenly distributed.</p>
+</blockquote>
+</aside>
+<p>Not sure actually, because if I got it right the only difference between the two methods is that:</p>
+<ul>
+<li>Mine calculates the signing rate based on the exact amount of transactions executed by the committee</li>
+<li>Yours calculates the signing rate based on the amount of tx signed by the 1st signer, so it assumes that he is 100% when it will always be less, which creates a small difference</li>
+</ul>
+<p>But I also checked with a distribution of the same signing rate for each (50%) so perfectly evened. Since your method assumes the first is 100%, if he has 50% actual signing rate over the total executed (which is really bad for the best one), then all others will just assume 50% of tx signed is the total &amp; so they will all be at 100%.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/ba65608bb6-4b5be0e98d40eb6bb5ef37ad83fc9964ce4512f3.png" data-download-href="../../../assets/1847a2fa2e-aKEERXtN864HTrMr9ZP85Wkr5ej.png" title="image" rel="noopener nofollow ugc"><img src="../../../assets/ba65608bb6-4b5be0e98d40eb6bb5ef37ad83fc9964ce4512f3.png" alt="image" data-base62-sha1="aKEERXtN864HTrMr9ZP85Wkr5ej" width="690" height="41" data-dominant-color="E5E5E5"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image</span><span class="informations">1436×87 2.49 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>So overall might be your method that would prevent from finding the perfect signers set if things are more balanced no ? Even if in theory it’s not possible that all signers sign the same amount of txs since we’re not oversigning</p></div>
+</li><li class="post" id="post-39">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-39">#39</a>
+      <time datetime="2024-02-07T22:29:13.541Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="38" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>So overall might be your method that would prevent from finding the perfect signers set if things are more balanced no ? Even if in theory it’s not possible that all signers sign the same amount of txs since we’re not oversigning</p>
+</blockquote>
+</aside>
+<p>well, the method I proposed is aimed to show a set of Signers that have a balanced enough participation rate between all Signers. Coupled with the basic %age of total txs calculation method, it should show how effective a set of voters is during a given period, and would also allow to see the effectiveness of Signers between themselves in another scenario:<br>
+ → the case were 1 Signer out of the 9 is overly active (for example creating all the txs, so sure to be counted as signer on each tx for the period we observe), but the other 8 as evenly active between themselves, they would show a lower %age of participation on the global number of txs (~50% participation for each, and ofc 100% for the lead tx creator), but by excluding the Signer that was the tx creator for the period, the calculation method would show the 8 other signers were evenly active between themselves, and would present an “optimal enough” set of Signers (ofc based on the overall activity and responsiveness too).</p></div>
+</li><li class="post" id="post-40">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-40">#40</a>
+      <time datetime="2024-02-07T22:46:03.605Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>But since the base of the calcul is on an assumed (and wrong) data being that the first signer has 100% signing rate even if he has 50% effectively, all others will be at 100% with this method even if they are all at 50% effectively, and that’s the same with any effective %.</p>
+<p>Since the first one is biaised, all others are too. If effective rates are highly unbalanced, your method shows a small difference. But the more it gets balanced, the more it’s away from the effective data from my understanding.</p></div>
+</li><li class="post" id="post-41">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-41">#41</a>
+      <time datetime="2024-02-07T22:50:37.034Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>It depends, do we want a set were some Signers have the closest possible from 100% of participation on all txs, meaning some other Signers are close to non-active, and when the highly active Signers aren’t available, everything gets stuck (like we experienced lately).<br>
+Or do we want a set of Signers were there is no subset highly active, but rather a full set of 9 that is evenly active (and potentially with small reaction time), meaning all needed transaction can be passed at any needed time of the day or week, even if some are fully unavailable?</p>
+<p>My calculation method, and the example I gave after, is aimed to find that 2nd type of Signer set, which is imo the post efficient one we could have</p></div>
+</li><li class="post" id="post-42">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-42">#42</a>
+      <time datetime="2024-02-07T22:57:00.214Z">07 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Kogaroshi" data-post="41" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/c0b28db989-48.png" class="avatar"> Kogaroshi:</div>
+<blockquote>
+<p>Or do we want a set of Signers were there is no subset highly active, but rather a full set of 9 that is evenly active (and potentially with small reaction time), meaning all needed transaction can be passed at any needed time of the day or week, even if some are fully unavailable?</p>
+</blockquote>
+</aside>
+<p>That sounds highly theoritical and very complex to achieve imo, but it would be ideal for sure.</p>
+<p>I do believe we need a lead (&amp; potentially a co lead) in charge of managing most of the txs, and in this case it’s impossible that all are evenly active  (but that’s a topic for another proposal imo).</p>
+<p>It will always take more time to the people(s) that are creating the transactions rather than the ones verifying &amp; signing it, and it will never happen that everyone creates tx, most signers are passive on this front.</p></div>
+</li><li class="post" id="post-43">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-43">#43</a>
+      <time datetime="2024-02-09T19:13:45.533Z">09 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Hey <span class="mention" title="frieeze_noot">@Frieeze_noot</span>, does it look better with the proposed updates or do you have other feedback ?</p>
+<p>If all good I’ll make a recap of the final proposal before posting.</p></div>
+</li><li class="post" id="post-44">
+  <div class="post-head">
+    <img class="av" src="../../../assets/d3442bedd2-272_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Frieeze_noot</span><span class="realname">Frieeze</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-44">#44</a>
+      <time datetime="2024-02-09T20:08:58.044Z">09 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Thanks for the feedbacks and additional informations.</p>
+<p>It seems we all agree the goal is to have a balanced team of signers, and based on your datas there’s currently only 2 that are laying behind.</p>
+<p>The flaw here is as long as there’s 1 or 2 less efficient signers the rest will be average even if they are not reactive.<br>
+As koga mentionned the average time to sign could be a good metric to include (don’t know if it’s easy to get it tho).</p>
+<p>If we were to adopt your initial proposal I suggest to limit the rotation to:</p>
+<ul>
+<li>the 2 last are kicked and cannot re-candidate for a round if their sign rate is below 40%</li>
+<li>the 2 previous (6th-7th) can re-candidate</li>
+</ul>
+<p>If there is too much bad signers/quitters we can reduce the round duration from 6 to 3 months</p></div>
+</li><li class="post" id="post-45">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-45">#45</a>
+      <time datetime="2024-02-10T21:54:42.421Z">10 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Frieeze_noot" data-post="44" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>It seems we all agree the goal is to have a balanced team of signers, and based on your datas there’s currently only 2 that are laying behind.</p>
+</blockquote>
+</aside>
+<p>The data are outdated, will try to update it tomorrow before submitting.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="44" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>As koga mentionned the average time to sign could be a good metric to include (don’t know if it’s easy to get it tho).</p>
+</blockquote>
+</aside>
+<p>Not sure but at least it’s a great feature suggestion for Den.</p>
+<p>However, considering signers are rewarded (not much but still) checking time to sign could incentivize signers to not verify propoerly transactions (a problem already existing in many multisigs)</p>
+<p>Considering the discussion yesterday, I still believe my method to calculate is more accurate as it’s based on the real number of transactions executed, but the method of calcul will be a discussion for the next PIP anyway, it shouldn’t block this one.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="44" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>If we were to adopt your initial proposal I suggest to limit the rotation to:</p>
+<ul>
+<li>the 2 last are kicked and cannot re-candidate for a round if their sign rate is below 40%</li>
+<li>the 2 previous (6th-7th) can re-candidate</li>
+</ul>
+</blockquote>
+</aside>
+<p>So if I follow it would be first 3 auto renewed if ok, middle 4 recandidate &amp; bottom 2 are kicked and can’t recandidate for next period.</p>
+<p>If max rotation would be 4 per period as suggested above, and assuming 4 middle or some top want to leave, only two can resign during one period if bottom two are kicked.</p>
+<p>I’d still like keep the option to kick the 7th if his rate is below 50%, in which case 3 would be kicked. and with the same scenario as mentioned above, only one could resign.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="44" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>If there is too much bad signers/quitters we can reduce the round duration from 6 to 3 months</p>
+</blockquote>
+</aside>
+<p>I believe 3 months is better, especially if we’re limiting max kick, as it would enable shorter delay for resignations in worst scenarios but opinions on this are quite different from feedback on this poll: <a href="../../../t/pip-22-multisigs-rotations-framework-update/528/#post-5" class="inline-onebox">PIP-22: Multisigs rotations framework update - #5 by Dydymoon</a></p></div>
+</li><li class="post" id="post-46">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-46">#46</a>
+      <time datetime="2024-02-10T22:23:32.037Z">10 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="45" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>The data are outdated, will try to update it tomorrow before submitting.</p>
+</blockquote>
+</aside>
+<p>Updated Data based on last 249 transactions executed from last rotation to now (previously 204 transactions analysed until January 10th)</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="../../../assets/47018d736c-a4bdb984b7b02a282a8b351c2a4013cab388e92a.png" data-download-href="../../../assets/8dbbecb490-nvmMSDSY57PU9XWAvcVxKO3zYGS.png" title="image" rel="noopener nofollow ugc"><img src="../../../assets/47018d736c-a4bdb984b7b02a282a8b351c2a4013cab388e92a.png" alt="image" data-base62-sha1="nvmMSDSY57PU9XWAvcVxKO3zYGS" width="690" height="97" data-dominant-color="EFEFEF"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image</span><span class="informations">1437×204 11.5 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p></div>
+</li><li class="post" id="post-47">
+  <div class="post-head">
+    <img class="av" src="../../../assets/d3442bedd2-272_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Frieeze_noot</span><span class="realname">Frieeze</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-47">#47</a>
+      <time datetime="2024-02-12T11:17:35.287Z">12 Feb 2024</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Dydymoon" data-post="45" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>So if I follow it would be first 3 auto renewed if ok, middle 4 recandidate &amp; bottom 2 are kicked and can’t recandidate for next period.</p>
+</blockquote>
+</aside>
+<p>No it would be first 5 stay, last 4 needs to re-candidate (or are kicked if sign rate below 40%).<br>
+If there are resignations, they should be placed at the end of the list, so we don’t force people to stay.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="45" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>However, considering signers are rewarded (not much but still) checking time to sign could incentivize signers to not verify propoerly transactions (a problem already existing in many multisigs)</p>
+</blockquote>
+</aside>
+<p>As long as we rank signers, that’s a risk we have to deal with. But you’re right rating signers performance over time to sign can be too much of an incentive.</p>
+<p>Since the initial issue seems to be the time to time/execute, it would be nice to have an average of the whole MS over the period. So we can track the evolution of the efficiency.</p>
+<aside class="quote no-group" data-username="Dydymoon" data-post="45" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/12a38e8114-85_2.png" class="avatar"> Dydymoon:</div>
+<blockquote>
+<p>I believe 3 months is better, especially if we’re limiting max kick, as it would enable shorter delay for resignations in worst scenarios but opinions on this are quite different from feedback on this poll: <a href="../../../t/pip-22-multisigs-rotations-framework-update/528/#post-5">PIP-22: Multisigs rotations framework update - #5 by Dydymoon</a></p>
+</blockquote>
+</aside>
+<p>I agree with the poll 6 month should be the default rotation period. I only suggested to reduce it if the current team is inefficient enough or if there’s too much bad signer/resignations</p></div>
+</li><li class="post" id="post-48">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-48">#48</a>
+      <time datetime="2024-02-12T19:46:24.472Z">12 Feb 2024</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Frieeze_noot" data-post="47" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>No it would be first 5 stay, last 4 needs to re-candidate (or are kicked if sign rate below 40%).</p>
+</blockquote>
+</aside>
+<p>Ah yes my bad since we can’t rotate more than 4, then top 5 is auto renewed if agreed.</p>
+<p>40% is too low imo, as I was suggesting 50% let’s find a middle ground with below 45%.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="47" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>If there are resignations, they should be placed at the end of the list, so we don’t force people to stay.</p>
+</blockquote>
+</aside>
+<p>Yep ideally we don’t but if we’re kicking 3 signers &amp; 2 wanna resign, only 1 can during this period.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="47" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>it would be nice to have an average of the whole MS over the period.</p>
+</blockquote>
+</aside>
+<p>Not sure to understand what you mean or how to get that if you can specify.</p>
+<aside class="quote no-group" data-username="Frieeze_noot" data-post="47" data-topic="528">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/91319f31d5-272_2.png" class="avatar"> Frieeze_noot:</div>
+<blockquote>
+<p>I agree with the poll 6 month should be the default rotation period. I only suggested to reduce it if the current team is inefficient enough or if there’s too much bad signer/resignations</p>
+</blockquote>
+</aside>
+<p>Oh ok yes make sense</p>
+<p>Alright so if we agree let’s recap the new proposal so we can avoid splitting options &amp; over complicate.</p>
+<ul>
+<li>
+<p>Top 5 signers are auto renewed if they agree.</p>
+</li>
+<li>
+<p>Middle 6-7 must recandidate, so they could be changed if new candidates are elected</p>
+</li>
+<li>
+<p>Bottom 2 are auto kicked for at least one period if participation is below 45% (can be up to bottom 3)</p>
+</li>
+<li>
+<p>Max 4 signers can be rotated at the same time, both reasons included (kicked or resignation)</p>
+</li>
+<li>
+<p>If two are kicked, up to 2 can resign during the same period. If 3 are kicked, only one can resign.</p>
+</li>
+<li>
+<p>Rotation period will happen every 6 months but could be exceptionally reduced to 3 months for a period if all resignations can’t be done when required or if there are more than 4 bad signers.</p>
+</li>
+</ul>
+<p>If no additional comment arises, I’ll push the vote tomorrow morning.</p></div>
+</li><li class="post" id="post-49">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-49">#49</a>
+      <time datetime="2024-02-13T18:47:28.393Z">13 Feb 2024</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><a href="https://snapshot.org/#/palvote.eth/proposal/0x99d99947ab472ca7643d7099c7e27d064714b5bdb0316323ead36bbe3b49e952" rel="noopener nofollow ugc">Vote published</a> on Snapshot, voting starts in 15min.</p>
+<p>Quorum PIP-22: 1 027 670 votes</p>
+<p><img src="../../../assets/2d80e674a1-659668d3f2d980528ac4bec038fcbad2f6e5451a.png" alt="image" data-base62-sha1="euGtteVqSukSmfcrELvLM4X7Jge" width="485" height="181"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov + Quest Fees Frameworks</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,5 138 349,87
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,513 835
+PGM,15,00%,770 752
+PIP,20,00...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-46-renew-delegate-incentives-program/526/"><span class="pn-l">Previous</span>PGM-46: Renew delegate incentives program</a><a class="pn next" href="../../../t/pgp-47-allocate-390-000-pal-for-an-audit-of-the-vote-flywheel/529/"><span class="pn-l">Next</span>PGP-47: Allocate 390,000 PAL for an audit of the vote flywheel</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>

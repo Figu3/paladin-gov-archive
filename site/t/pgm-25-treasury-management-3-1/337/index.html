@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGM-25: Treasury Management #3.1 — Paladin Governance</title>
+<meta name="description" content="Summary: Update the CRV strategy Context: As mentioned in Treasury management #2 , most BAL &amp;amp; CRV holdings have been transferred to the Locked Tokens Multisig, with other strat">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../../fonts.css">
+<link rel="stylesheet" href="../../../style.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="bar">
+  <a class="home" href="../../../">Paladin Governance</a>
+  <span class="bar-tag mono">Archived &middot; read only</span>
+</header>
+<main id="main" class="wrap topic">
+  <article>
+    <div class="crumbs">
+      <a href="../../../c/pgm-approved/28/">PGM - Approved</a>
+      <span class="code mono">PGM-25</span>
+    </div>
+    <h1>PGM-25: Treasury Management #3.1</h1>
+    <p class="tmeta mono">
+      02 January 2023 &middot;
+      11 posts &middot;
+      1084 views &middot;
+      4 participants
+    </p>
+    <ol class="posts"><li class="post" id="post-1">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-1">#1</a>
+      <time datetime="2023-01-02T20:56:00.543Z">02 Jan 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p><strong>Summary:</strong> Update the CRV strategy</p>
+<p><strong>Context:</strong> As mentioned in <a href="../../../t/pgm-23-treasury-management-2-formerly-pgp-23/327/#post-9">Treasury management #2</a>, most BAL &amp; CRV holdings have been transferred to the Locked Tokens Multisig, with other strategic assets.</p>
+<p>While the CVX &amp; AURA have been locked already to avoid missing another round (considering that there are not a lot of possible strategies for these assets), some of the BAL &amp; CRV are already deployed but there might be better strategies.<br>
+The BAL strategy discussion can be found on the <a href="../../../t/pgm-27-treasury-management-3-2/338/">Treasury Management #3.2</a>.</p>
+<p><strong>Rationale:</strong> The current CRV holdings are the following:</p>
+<p><img src="../../../assets/14146a42f4-938407c1a55c8d4e05330959326a7d37f40d586a.png" alt="" data-base62-sha1="l2Z3PqA43fdrLIFHo3JGwJJ2fp0" width="572" height="70" role="presentation"><br>
+Breakdown of the 85.26K CRV:</p>
+<ul>
+<li>56.8K held on the Locked Tokens Msig</li>
+<li>9.93K + 18.20K Pending claim on Main Msig</li>
+<li>0,3K CRV on the fees Collector</li>
+</ul>
+<p>One of the long term goal is to get the ability to max lock CRV for veCRV, allowing to benefit from all veCRV features without additional restriction: Governance power, gauge weight power, veBoost, protocol fees and any potential airdrop to veCRV holders.</p>
+<p>However, we need to be whitelisted to lock CRV, and this can take time, so the DAO started by using wrappers and might continue before asking the veCRV whitelist directly depending on the result of this proposal.</p>
+<p>After <a href="../../../t/pgm-17-treasury-management-1-formerly-pgp-17/275/">PGP 17</a>, the Paladin DAO deposited 71981 CRV in the Stake DAO liquid lockers, which allowed the DAO to get earnings and part of the voting power.</p>
+<p><strong>Breakdown of sdCRV earnings:</strong></p>
+<ul>
+<li>719,17 + (88,17 pending claim) 3CRV on the Main multisig</li>
+<li>2479,84 (+35,58 pending claim) SDT from sdCRV bribes on the Main mutisig</li>
+<li>77,19 (+13.5 pending claim) CRV on the Main multisig</li>
+<li>17.66 3CRV + 12.32 SDT + 6.07 CRV pending claim to date on the Locked multisig (since the sdCRV have been sent recently)</li>
+</ul>
+<p><strong>sdCRV voting power:</strong> Since the treasury doesn’t hold veSDT, the voting power of the sdCRV is reduced. Even after the 30-Day TWAP period, the sdCRV voting power was always between x0.6 and x0.7, meaning that earnings are lower than holding &amp; voting with veCRV max locked.</p>
+<p><strong>Current voting power for 71981 sdCRV staked:</strong><br>
+<strong><img src="../../../assets/f532a7b0ad-2b38dd5fabcaf538050df8c40a8f26b213e9f8a7.png" alt="" data-base62-sha1="6ammwOtIIjxQ5ARsompbBR5qirR" width="404" height="87" role="presentation"></strong></p>
+<p><strong>Several options to optimize the strategy:</strong></p>
+<p><strong>1) sdCRV strategy:</strong> (Buy &amp; lock SDT or get veBoost)<br>
+The max boost is x1,57, so with current numbers, the voting power would increase to 113010 veCRV by holding 46090 veSDT (SDT locked 4 years). Otherwise we’d need to lock at least 29.3K veSDT to get 1:1 voting power.</p>
+<p><img src="../../../assets/2f28bf84e6-3e5e9c9baa33aaeb63f012f4330f3111671c8861.png" alt="" data-base62-sha1="8TKj5B4D70X77iI71ZLHP2L0rx7" width="421" height="61" role="presentation"></p>
+<p>Additionally, Paladin could release the veSDT market on Warden which would allow to consider the opportunity cost of buying veBoost on Warden.</p>
+<p>Not to mention that there are also 85.26K CRV not allocated yet, which would basically double the amount above if we were to allocate it there too. Also, the CRV holdings are constantly growing thanks to the POL Strategy and fees.</p>
+<p><strong>2) st-yCRV strategy:</strong> Yearn <a href="https://medium.com/iearn/yield-so-good-even-central-bankers-are-shilling-it-8ec6e4b41430" rel="noopener nofollow ugc">recently launched the yCRV</a> , which allows different options: st-yCRV, lp-yCRV &amp; soon vl-yCRV. While vl-yCRV is not out yet, the two other are, and st-yCRV can be interesting for us:</p>
+<ul>
+<li>2,21x boost on Curve Admin Fees (4.98% APR)</li>
+<li>Yearn 10M veCRV &amp; yveCRV/yvboost not migrated used to boost new users</li>
+<li>st-yCRV gauge weight power is used to get bribes</li>
+<li>Auto Compound bribes rewards into more CRV</li>
+<li>
+<a href="https://twitter.com/iearnfinance/status/1594703834357678088" rel="noopener nofollow ugc">MegaBoost (not permanent)</a>: Yearn is donating 1M yCRV to boost the yield (30k yCRV Weekly) 6,91% APR</li>
+<li>No lock or restrictions</li>
+<li>No buy &amp; lock of additional token (yet ?)</li>
+<li>Current st-yCRV APR: 36.72% (vs 20,53% APR on sdCRV).</li>
+</ul>
+<p><strong>3) Ask the veCRV whitelist directly &amp; max lock:</strong></p>
+<p>As one of the long term goals is to fully enjoy veCRV benefits by being able to max lock CRV (either part or all of it), we could make a proposal now and try to be whitelisted, but not sure if the vote would pass easily.</p>
+<p>In my opinion, the CRV should be migrated to Yearn with the st-yCRV strategy to benefit from the boosted yield (live since 1 month already), wait &amp; explore the vl-yCRV option once live, and start working on the Curve whitelist proposal.</p>
+<p><strong>Means:</strong> None outside gas costs</p>
+<p><strong>Technical implementation:</strong></p>
+<ul>
+<li>Claim pending CRV rewards on the Main Multisig, send to Locked tokens Multisig and start working on the Curve whitelist proposal</li>
+</ul>
+<p>Then:</p>
+<ul>
+<li>If sdCRV is voted: Deposit &amp; stake all CRV for sdCRV-gauge, buy &amp; lock SDT or get veBoost</li>
+<li>If st-yCRV is voted: Unstake sdCRV-Gauge for sdCRV, sell for CRV, approve &amp; Deposit all CRV for st-yCRV</li>
+<li>If veCRV is voted: Publish the whitelist proposal and migrate as soon as whitelisted</li>
+</ul>
+<p><strong>Voting options:</strong></p>
+<ul>
+<li>Keep the sdCRV strategy</li>
+<li>Migrate to st-yCRV strategy</li>
+<li>Try directly the veCRV strategy</li>
+<li>Explore other strategies</li>
+<li>Abstain</li>
+</ul>
+<div class="poll" data-poll-status="open" data-poll-results="always" data-poll-charttype="bar" data-poll-type="regular" data-poll-name="poll">
+<div>
+<div class="poll-container">
+<div class="poll-title">Which strategy for CRV holdings ?</div>
+<ul>
+<li data-poll-option-id="0eab2b83027f29581c834f1c3ca417e0">Keep the sdCRV strategy</li>
+<li data-poll-option-id="48ca93577909c6f6b9ae408ed747c875">Migrate to st-yCRV strategy</li>
+<li data-poll-option-id="af5b03af659701d59626cabd08ce341a">Try directly the veCRV strategy</li>
+<li data-poll-option-id="200a9350a856ea60a2d877b8a6836edd">Explore other strategies</li>
+<li data-poll-option-id="d28722ed31d2410f46a95e3b0f143f91">Abstain</li>
+</ul>
+</div>
+<div class="poll-info">
+<p>
+<span class="info-number">0</span>
+<span class="info-label">voters</span>
+</p>
+</div>
+</div>
+</div></div>
+</li><li class="post" id="post-2">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-2">#2</a>
+      <time datetime="2023-01-02T21:05:45.814Z">02 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I am totally in favor of going in the st-yCRV strategy first while waiting for the veCRV whitelist process ! <img src="../../../assets/fc3760a456-100.png" title=":100:" class="emoji" alt=":100:" loading="lazy" width="20" height="20"></p></div>
+</li><li class="post" id="post-3">
+  <div class="post-head">
+    <img class="av" src="../../../assets/71afd6210b-96.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Kogaroshi</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-3">#3</a>
+      <time datetime="2023-01-02T21:50:35.140Z">02 Jan 2023</time>
+      <span class="likes" title="4 likes">&hearts; 4</span>
+    </div>
+  </div>
+  <div class="cooked"><p>I’m in favor of going with the st-yCRV strategy, as it will allow us to quickly increase our CRV holding for now (biggest CRV yield + auto-componded), but also move aprt of those yCRV into the upcoming vl-yCRV system, allowing us to regain voting power over a part of our CRV treasury, to be used for Quests.<br>
+But I’m against trying to get he Whitelist for the current Locker Multisig, because having the tokens locked in this Multisig for a long period (here 4 year max to always have full voting power) will block us from sending those CRV to the Sister DAO when the initiative will be launched (update to come soon), and forcing us to wait the decay for that lock, losing voting power over time to unlock the tokens and send them to the subDAO (making it less efficient in term of controlled voting power).<br>
+For that reason, I’m more in favor of going with the yCRV strategy for now, and prepare the demand for a Whitelist when the subDAO will be launched instead.</p></div>
+</li><li class="post" id="post-4">
+  <div class="post-head">
+    <img class="av" src="../../../assets/9f8b28ac7f-350_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Starny</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-4">#4</a>
+      <time datetime="2023-01-03T09:12:17.901Z">03 Jan 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>That’s right, So yes 100% for the st-yCRV strategy !</p></div>
+</li><li class="post" id="post-5">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-5">#5</a>
+      <time datetime="2023-01-03T10:12:11.978Z">03 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Small precision: <em>all farmed tokens with POL are claimed at the end of the month for accounting reasons. As such, all CRV described above have already been harvested.</em></p>
+<p>I’m in favor of locking all our liquid CRV in sty-CRV but also don’t believe we should sell our sdCRV, at least until vlyCRV is out.<br>
+I would urge everyone to remember why we are locking assets in the first place: to provide a base of votes to Quest clients. Yield is only the secondary effect.</p>
+<p>A Curve whiteliste doesn’t seem appropriate for the time being.</p></div>
+</li><li class="post" id="post-6">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-6">#6</a>
+      <time datetime="2023-01-03T18:13:04.193Z">03 Jan 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><aside class="quote no-group" data-username="Figue" data-post="5" data-topic="337">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../../assets/665e05cb88-38_2.png" class="avatar"> Figue:</div>
+<blockquote>
+<p>I’m in favor of locking all our liquid CRV in sty-CRV but also don’t believe we should sell our sdCRV, at least until vlyCRV is out. I would urge everyone to remember why we are locking assets in the first place: to provide a base of votes to Quest clients. Yield is only the secondary effect.</p>
+</blockquote>
+</aside>
+<p>I’m against keep on using sdCRV because:</p>
+<ul>
+<li>It’s currently inefficient for us (45k veCRV voting power for 72k CRV deposited)</li>
+<li>45K votes is really low, it’s not as if we were able to cover the clients quests (we can fill up to 3.8% of T quest or 1.5% on the bLUSD quest)</li>
+<li>Even if not currently the case (as we voted for bLUSD), voting with sdCRV on Paladin pools would leads to PAL sold for SDT as all bribes are paid in this token.</li>
+</ul>
+<p>Additionally, the yield is also very important to grow our positions and prepare the locked ones.</p>
+<p>However, I agree that we need to get voting power to provide a base, and I also agree that it would be best for us to get an automated contract managing the assets before asking the whitelist and locking, so I have another solution that would optimize our position:</p>
+<p>We’re currently holding a total of 157250 CRV (sdCRV &amp; CRV taken into account), and we have 45000 veCRV votes with it.<br>
+Unlike CRV, we can lock CVX for 16 weeks and directly vote on Quests, and according to this <a href="https://dune.com/Marcov/Convex-Finance" rel="noopener nofollow ugc">Convex Dune dashboard</a>, 1 vlCVX controls 5.64 veCRV, so to reach 45k votes, we’d need to buy around 8k CVX locked for 16 weeks.</p>
+<p>According to Paraswap, there is a 6% slippage to buy 8k CVX with CRV, so it would cost 52k CRV (instead of 45K if looking at the fair price) We could ofc buy in several times or in OTC to reduce the price impact.<br>
+By doing this, we would control the same gauge power through the vlCVX holdings, and we could allocate 100k CRV+ in profitable farming on Yearn or Convex (didnt got the time to digg their update)</p>
+<p>Even if we might not prefer holding too much CVX for a long time, I think the trade is acceptable as it would allow us to vote with the same voting power that we currently have + farm with 100k+ CRV at the best rate to increase our positions.<br>
+The CVX could be sold back for CRV at the end of the period if the subDAO contract is ready to ask the whitelist and lock.</p>
+<p>Wdyt ?</p></div>
+</li><li class="post" id="post-7">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-7">#7</a>
+      <time datetime="2023-01-04T17:06:22.994Z">04 Jan 2023</time>
+      <span class="likes" title="2 likes">&hearts; 2</span>
+    </div>
+  </div>
+  <div class="cooked"><p>More efficient ways like buying CVX, if more vote efficient could be the way to go, but I’m not sure a direct transition would benefit us because we would lose money on slippage as well as voting power for a period of time.</p>
+<p>Optimal idea would to sell 25% sdCRV → buy 2k CVX with 13k CRV → lock it and repeat over 4 rounds (of two weeks) on the Wednesday, when sdCRV peg is at its best, and before the new Convex gauge vote, so we benefit from next to no slippage and boosted voting power thanks to Stake’s TWAP methodology.</p>
+<p>Everything else would be locked on Yearn (~100k CRV)/</p></div>
+</li><li class="post" id="post-8">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-8">#8</a>
+      <time datetime="2023-01-06T18:58:34.822Z">06 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Most of the slippage issue is coming from the CVX swap, I couldn’t find whales for an otc deal in my contacts, so if anyone in the community wants to swap CVX for CRV in OTC with the DAO, please comment this post !<br>
+Otherwise, yes DCA is the best option, however 2 months seems a lot, 1 month should be enough:</p>
+<ul>
+<li>Week 1: Buy &amp; lock 2k CVX with CRV (atm 11667 CRV)</li>
+<li>Week 2: Buy &amp; lock 2k CVX with CRV + Sell 50% of sdCRV &amp; add in st-yCRV: 60 CRV of slippage on 36K swap atm (+ still all sdCRV VP)</li>
+<li>Week 3: Buy &amp; lock 2k CVX with CRV (+ still part of sdCRV VP)</li>
+<li>Week 4: Buy &amp; lock 2k CVX with CRV + Sell 50% of sdCRV &amp; add in st-yCRV (+ still part of sdCRV VP for some time)</li>
+</ul>
+<p>Based on the current price, we’d pay around 1,5k CRV of slippage for the cvx (46700 instead of 45200) + 400 of slippage for selling sdCRV as the slippage is low for 72k atm.<br>
+Also, the sdCRV peg is currently better than after the buy back (180 vs 700 CRV of slippage), but makes sense to do it every Wednesday to benefit from the new gauge vote on Convex</p></div>
+</li><li class="post" id="post-9">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-9">#9</a>
+      <time datetime="2023-01-10T11:04:17.401Z">10 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Ok, so let’s offer the following options for vote since it seems the debate has made its round:</p>
+<ul>
+<li>Migrate all to st-yCRV strategy;</li>
+<li>Migrate liquid CRV to st-yCRV and sdCRV to CVX with a one month DCA;</li>
+<li>Go back to drawing board;</li>
+</ul>
+<p>Additional feedback: <a href="https://buycvxcorrect.netlify.app/">Dashboard to follow if a CVX buy is worth it</a> - Current discount on CRV buy is ~8%</p></div>
+</li><li class="post" id="post-10">
+  <div class="post-head">
+    <img class="av" src="../../../assets/daacfcf1c4-38_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Figue</span><span class="realname">Romain</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-10">#10</a>
+      <time datetime="2023-01-10T11:33:28.429Z">10 Jan 2023</time>
+      <span class="likes" title="1 likes">&hearts; 1</span>
+    </div>
+  </div>
+  <div class="cooked"><p>Vote is now live: <a href="https://snapshot.org/#/palvote.eth/proposal/0x3a8964e9a54d8bdb1816b08e2a90f86c6f8fbc356d10cbe4e873abd8489e2eb1" class="inline-onebox">Snapshot</a></p></div>
+</li><li class="post" id="post-11">
+  <div class="post-head">
+    <img class="av" src="../../../assets/de2369e6ee-85_2.png" alt="" width="40" height="40" loading="lazy">
+    <div class="who"><span class="user mono">Dydymoon</span></div>
+    <div class="when">
+      <a class="permalink mono" href="#post-11">#11</a>
+      <time datetime="2023-01-10T11:59:46.767Z">10 Jan 2023</time>
+      
+    </div>
+  </div>
+  <div class="cooked"><p>Quorum for PGM-25: 474314 hPAL votes</p>
+<p><img src="../../../assets/82ed95f122-90c3e51e5bc30544424c573609d01069c618e709.png" alt="image" data-base62-sha1="kEEsrL9BqI8gqI2h7LHwU1HiFPb" width="408" height="157"></p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing">
+  <header class="source">
+
+      <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-sheets-logo"></span></a>
+
+<h3><a href="https://docs.google.com/spreadsheets/d/1xWri8_wlZ2MSkSe-1XG8iOLLWad5nQDVhBU2DP8FaA8/edit?usp=sharing" target="_blank" rel="noopener nofollow ugc">Paladin DAO Quorums &amp;amp; Gov Framework</a></h3>
+
+<p>Quorum / Category
+
+
+https://etherscan.io/token/0x624d822934e87d3534e435b83ff5c19769efd9f6
+hPAL Supply,3162095,583
+Proposal Category,Quorum %,hPAL Needed for Quorum 
+PIR,10,00%,316 210
+PGM,15,00%,474 314
+PIP,20,00%...</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+</div>
+</li></ol>
+  </article>
+  <nav class="prevnext"><a class="pn prev" href="../../../t/pgm-23-treasury-management-2-formerly-pgp-23/327/"><span class="pn-l">Previous</span>PGM-23 : Treasury Management #2 (Formerly PGP-23)</a><a class="pn next" href="../../../t/pgm-27-treasury-management-3-2/338/"><span class="pn-l">Next</span>PGM-27: Treasury Management #3.2</a></nav>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>Paladin Governance</strong> Forum archive. Frozen mirror of
+       <span class="mono">gov.paladin.vote</span>, captured
+       06 August 2026.</p>
+    <p class="dim">173 topics &middot;
+       1645 posts &middot; static, no tracking, no cookies.</p>
+  </div>
+</footer>
+</body>
+</html>
